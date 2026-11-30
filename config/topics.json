@@ -1,0 +1,188 @@
+{
+  "settings": {
+    "app_name": "Debrief",
+    "timezone": "Pacific/Auckland",
+    "max_per_topic": 5,
+    "min_importance": 6,
+    "candidates_per_topic": 8,
+    "ai_provider": "github",
+    "ai_model": "openai/gpt-4.1-mini",
+    "ai_fallback_model": "openai/gpt-4o-mini",
+    "gemini_model": "gemini-2.5-flash"
+  },
+
+  "blocked_sources": [
+    "foxnews.com", "foxbusiness.com", "Fox News", "Fox Business"
+  ],
+
+  "paywalled_sources": [
+    "nytimes.com", "wsj.com", "ft.com", "washingtonpost.com", "bloomberg.com",
+    "economist.com", "theathletic.com", "thetimes.co.uk", "thetimes.com", "telegraph.co.uk",
+    "businessdesk.co.nz", "nbr.co.nz", "afr.com", "theaustralian.com.au",
+    "barrons.com", "newyorker.com", "wired.com", "theinformation.com", "hbr.org"
+  ],
+
+  "preferred_sources": [
+    "rnz.co.nz", "1news.co.nz", "stuff.co.nz", "nzherald.co.nz", "newsroom.co.nz", "thespinoff.co.nz",
+    "interest.co.nz", "allblacks.com", "nzc.nz",
+    "apnews.com", "reuters.com", "bbc.com", "bbc.co.uk", "theguardian.com", "npr.org", "abc.net.au",
+    "espn.com", "skysports.com", "nba.com", "nfl.com", "arsenal.com", "pgatour.com",
+    "theverge.com", "arstechnica.com", "techcrunch.com",
+    "datacenterdynamics.com", "datacenterknowledge.com", "datacentremagazine.com",
+    "variety.com", "hollywoodreporter.com", "deadline.com", "screendaily.com", "indiewire.com",
+    "eshre.eu", "focusonreproduction.eu", "statnews.com", "nature.com", "sciencedaily.com"
+  ],
+
+  "topics": [
+    {
+      "id": "nz",
+      "name": "New Zealand",
+      "group": "New Zealand",
+      "order": 1,
+      "enabled": true,
+      "description": "Nationally significant New Zealand news: politics, government, economy, justice, health, major events and disasters. Exclude regional/local stories, celebrity and lifestyle.",
+      "top_feeds": [{ "section": "NATION", "region": "NZ" }],
+      "queries": [],
+      "feeds": ["https://www.rnz.co.nz/rss/national.xml", "https://www.rnz.co.nz/rss/political.xml"]
+    },
+
+    {
+      "id": "all-blacks", "name": "All Blacks", "group": "Sport", "order": 2, "enabled": true,
+      "description": "The All Blacks (New Zealand men's rugby union team): results, selections, injuries, coaching, major announcements.",
+      "queries": [{ "q": "\"All Blacks\"", "region": "NZ" }]
+    },
+    {
+      "id": "super-rugby", "name": "Super Rugby", "group": "Sport", "order": 2, "enabled": true,
+      "description": "Super Rugby Pacific: results, standings, finals, signings and major competition news.",
+      "queries": [{ "q": "\"Super Rugby\"", "region": "NZ" }]
+    },
+    {
+      "id": "warriors", "name": "NZ Warriors", "group": "Sport", "order": 2, "enabled": true,
+      "description": "The New Zealand Warriors NRL rugby league club only (not other 'Warriors' teams such as Golden State Warriors).",
+      "queries": [{ "q": "Warriors NRL", "region": "NZ" }, { "q": "\"New Zealand Warriors\"", "region": "NZ" }]
+    },
+    {
+      "id": "arsenal", "name": "Arsenal", "group": "Sport", "order": 2, "enabled": true,
+      "description": "Arsenal FC men's first team in all competitions: results, injuries, transfers, manager news. Ignore rumours from tabloids unless widely reported.",
+      "queries": [{ "q": "Arsenal FC", "region": "GB" }, { "q": "Arsenal Arteta", "region": "GB" }],
+      "feeds": ["https://www.theguardian.com/football/arsenal/rss"]
+    },
+    {
+      "id": "epl", "name": "Premier League", "group": "Sport", "order": 2, "enabled": true,
+      "min_importance": 7,
+      "description": "Only the biggest English Premier League stories (title race, major sackings, record transfers, league-wide rulings). Not routine match reports.",
+      "queries": [{ "q": "\"Premier League\"", "region": "GB" }]
+    },
+    {
+      "id": "clippers", "name": "LA Clippers", "group": "Sport", "order": 2, "enabled": true,
+      "description": "Los Angeles Clippers NBA team: results of note, trades, injuries, roster and front-office news.",
+      "queries": [{ "q": "\"Clippers\" NBA", "region": "US" }]
+    },
+    {
+      "id": "nba", "name": "NBA", "group": "Sport", "order": 2, "enabled": true,
+      "min_importance": 7,
+      "description": "Only the biggest NBA league-wide stories (major trades, record performances, league rulings, playoffs).",
+      "queries": [{ "q": "NBA", "region": "US" }]
+    },
+    {
+      "id": "broncos", "name": "Denver Broncos", "group": "Sport", "order": 2, "enabled": true,
+      "description": "Denver Broncos NFL team only (not the Brisbane Broncos rugby league club).",
+      "queries": [{ "q": "\"Denver Broncos\"", "region": "US" }]
+    },
+    {
+      "id": "bills", "name": "Buffalo Bills", "group": "Sport", "order": 2, "enabled": true,
+      "description": "Buffalo Bills NFL team: results of note, injuries, trades, roster and coaching news.",
+      "queries": [{ "q": "\"Buffalo Bills\"", "region": "US" }]
+    },
+    {
+      "id": "nfl", "name": "NFL", "group": "Sport", "order": 2, "enabled": true,
+      "min_importance": 7,
+      "description": "Only the biggest NFL league-wide stories (major trades, sackings, league rulings, playoff picture, Super Bowl).",
+      "queries": [{ "q": "NFL", "region": "US" }]
+    },
+    {
+      "id": "blackcaps", "name": "Black Caps", "group": "Sport", "order": 2, "enabled": true,
+      "description": "New Zealand men's cricket team (Black Caps / BLACKCAPS): series results, selections, injuries, major news.",
+      "queries": [{ "q": "\"Black Caps\" cricket", "region": "NZ" }, { "q": "BLACKCAPS", "region": "NZ" }]
+    },
+    {
+      "id": "blacksticks", "name": "Black Sticks", "group": "Sport", "order": 2, "enabled": true,
+      "description": "New Zealand national hockey teams (Black Sticks men and women): results, selections, tournaments.",
+      "queries": [{ "q": "\"Black Sticks\" hockey", "region": "NZ" }]
+    },
+    {
+      "id": "golf", "name": "Golf", "group": "Sport", "order": 2, "enabled": true,
+      "min_importance": 7,
+      "description": "Only top professional golf stories: majors, big tournament wins, PGA Tour / LIV / DP World Tour business news, major player news.",
+      "queries": [{ "q": "golf \"PGA Tour\"", "region": "US" }, { "q": "golf LIV OR \"DP World Tour\"", "region": "US" }]
+    },
+
+    {
+      "id": "us-politics", "name": "US Politics", "group": "US Politics", "order": 3, "enabled": true,
+      "description": "US federal politics with a focus on elections, policy, and court cases/rulings (especially the Supreme Court). Write summaries from a progressive / left-leaning perspective while staying factual: note impacts on rights, democracy, workers and marginalised groups where relevant.",
+      "top_feeds": [{ "section": "NATION", "region": "US" }],
+      "queries": [
+        { "q": "Supreme Court ruling", "region": "US" },
+        { "q": "election Democrats Republicans", "region": "US" },
+        { "q": "Congress bill policy White House", "region": "US" }
+      ],
+      "feeds": ["https://www.theguardian.com/us-news/us-politics/rss"],
+      "preferred_sources": [
+        "theguardian.com", "apnews.com", "npr.org", "vox.com", "msnbc.com", "ms.now", "cnn.com", "huffpost.com",
+        "propublica.org", "theatlantic.com", "politico.com", "axios.com", "nbcnews.com", "abcnews.go.com",
+        "cbsnews.com", "motherjones.com", "slate.com", "newrepublic.com", "thehill.com", "reuters.com"
+      ]
+    },
+
+    {
+      "id": "tech", "name": "Technology & Innovation", "group": "Technology", "order": 4, "enabled": true,
+      "min_importance": 7,
+      "description": "The most significant technology and innovation news: AI, big tech, major product launches, chips, regulation, science breakthroughs with commercial impact. Not gadget reviews or deals.",
+      "top_feeds": [{ "section": "TECHNOLOGY", "region": "US" }],
+      "queries": [{ "q": "artificial intelligence", "region": "US" }]
+    },
+
+    {
+      "id": "datacentres", "name": "Data Centres", "group": "Data Centres", "order": 5, "enabled": true,
+      "description": "Data centre industry. Priority 1: New Zealand data centre projects, investment, power/grid, consenting, operators (e.g. CDC, Datagrid, AirTrunk, Microsoft, AWS, Spark, DCI). Priority 2: only major international news (hyperscaler capex, gigawatt campuses, power deals, major M&A, regulation). Treat any substantive NZ data centre story as important.",
+      "queries": [
+        { "q": "\"data centre\" New Zealand", "region": "NZ" },
+        { "q": "\"data center\" New Zealand", "region": "NZ" },
+        { "q": "\"data centre\" Australia", "region": "AU" },
+        { "q": "\"data center\" hyperscale OR gigawatt", "region": "US" }
+      ],
+      "nz_boost": true
+    },
+
+    {
+      "id": "fertility", "name": "Fertility", "group": "Fertility", "order": 6, "enabled": true,
+      "description": "Fertility industry: IVF and reproductive medicine research, new technology (e.g. embryo screening, AI in IVF, IVG), clinical practice and outcomes, and policy/regulation (NZ, Australia, US, UK, global). Exclude general pregnancy/parenting lifestyle content.",
+      "queries": [
+        { "q": "IVF research OR study", "region": "US" },
+        { "q": "IVF policy OR regulation", "region": "AU" },
+        { "q": "fertility treatment New Zealand", "region": "NZ" },
+        { "q": "embryo OR \"reproductive medicine\" breakthrough", "region": "GB" }
+      ]
+    },
+
+    {
+      "id": "property", "name": "Property", "group": "Property", "order": 7, "enabled": true,
+      "description": "New Zealand property market: house prices, sales volumes, mortgage rates and the OCR, housing policy, major construction/development news.",
+      "queries": [
+        { "q": "house prices New Zealand", "region": "NZ" },
+        { "q": "mortgage rates OCR", "region": "NZ" },
+        { "q": "housing property market NZ", "region": "NZ" }
+      ]
+    },
+
+    {
+      "id": "film", "name": "Film", "group": "Film", "order": 8, "enabled": true,
+      "description": "International film industry news: major releases and box office, awards and festivals, studio deals, significant casting/production announcements, notable deaths. Not celebrity gossip.",
+      "queries": [
+        { "q": "box office film", "region": "US" },
+        { "q": "film festival OR Oscars OR casting", "region": "US" }
+      ],
+      "feeds": ["https://www.theguardian.com/film/rss"]
+    }
+  ]
+}
