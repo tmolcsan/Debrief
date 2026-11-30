@@ -60,6 +60,15 @@ report reports reported first one two three year years day days week weeks get g
 """.split())
 
 
+JUNK = re.compile(r"\b(how to watch|where to watch|live stream|streaming|tv channel|what time|kick-?off time|highlights?|"
+                  r"preview|prediction|predictions|odds|betting|best bets?|picks|tickets|free games|deals?|discount|"
+                  r"review:|quiz|horoscope|player ratings|ratings:|live updates?|live:|live blog|as it happened|"
+                  r"podcast|newsletter|sponsored|photos:|in pictures|watch:|video:)\b", re.I)
+OUTLET_NAMES = {"rnz.co.nz": "RNZ", "1news.co.nz": "1News", "stuff.co.nz": "Stuff", "nzherald.co.nz": "NZ Herald",
+                "theguardian.com": "The Guardian", "bbc.co.uk": "BBC", "bbc.com": "BBC", "apnews.com": "AP News",
+                "newsroom.co.nz": "Newsroom", "thespinoff.co.nz": "The Spinoff"}
+
+
 def log(*a):
     print(*a, file=sys.stderr, flush=True)
 
@@ -74,12 +83,29 @@ def http_get(url: str, timeout: int = 20, max_bytes: int = 3_000_000, headers: d
         return r.read(max_bytes)
 
 
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *a, **k):
+        return None
+
+
+_POST_OPENER = urllib.request.build_opener(_NoRedirect)
+
+
 def http_post(url: str, data: bytes, headers: dict, timeout: int = 60) -> bytes:
+    """POST that re-sends the body on redirects (urllib would silently turn it into a GET)."""
     h = {"User-Agent": UA}
     h.update(headers)
-    req = urllib.request.Request(url, data=data, headers=h, method="POST")
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    for _ in range(4):
+        req = urllib.request.Request(url, data=data, headers=h, method="POST")
+        try:
+            with _POST_OPENER.open(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (301, 302, 303, 307, 308) and e.headers.get("Location"):
+                url = urllib.parse.urljoin(url, e.headers["Location"])
+                continue
+            raise
+    raise RuntimeError("too many redirects")
 
 
 # Indirection so tests can replace network calls.
@@ -237,8 +263,9 @@ def parse_feed(xml_bytes: bytes, kind: str) -> list[dict]:
                     related.append((rt, ro))
             snippet = ""
         else:
-            outlet = outlet or feed_title.split(" | ")[0].split(" - ")[0].strip() or domain_of(link)
             outlet_dom = outlet_dom or domain_of(link)
+            outlet = (OUTLET_NAMES.get(outlet_dom) or outlet or
+                      feed_title.split(" | ")[0].split(" - ")[0].strip() or outlet_dom)
             snippet = strip_tags(desc)[:600]
         out.append({
             "title": title, "url": link, "outlet": outlet or outlet_dom, "domain": outlet_dom or domain_of(link),
@@ -291,9 +318,16 @@ def collect_topic(topic: dict, cfg: dict) -> list[dict]:
 # --------------------------------------------------------------------------- clustering
 def cluster_articles(arts: list[dict]) -> list[dict]:
     arts = sorted(arts, key=lambda a: a["published"], reverse=True)
+    # Words that appear in a large share of this topic's headlines (e.g. "arsenal") say nothing about
+    # which story an article is about, so ignore them when grouping.
+    df: dict[str, int] = {}
+    for a in arts:
+        for w in tokens(a["title"]):
+            df[w] = df.get(w, 0) + 1
+    common = {w for w, n in df.items() if len(arts) >= 10 and n / len(arts) > 0.2}
     clusters: list[dict] = []
     for a in arts:
-        tk = tokens(a["title"])
+        tk = tokens(a["title"]) - common
         if len(tk) < 2:
             continue
         best, best_sim = None, 0.0
@@ -360,7 +394,9 @@ def heuristic_score(c: dict, topic: dict, cfg: dict) -> float:
         s += 1.5
     age_h = (NOW - c["last_seen"]).total_seconds() / 3600
     s -= min(age_h / 72, 1.0) * 0.5
-    return round(min(s, 9.0), 2)
+    if JUNK.search(c["rep"]["title"]) or sum(bool(JUNK.search(t)) for t, _ in c["variants"]) > len(c["variants"]) / 2:
+        s -= 3
+    return round(min(s, 8.5), 2)
 
 
 # --------------------------------------------------------------------------- article text
@@ -534,14 +570,21 @@ def ai_call(prompt: str, cfg: dict) -> dict:
     if not token:
         raise AIUnavailable("GITHUB_TOKEN not set")
     last = None
-    for model in (s.get("ai_model", "openai/gpt-4.1-mini"), s.get("ai_fallback_model", "openai/gpt-4o-mini")):
+    attempts = [(s.get("ai_model", "openai/gpt-4.1-mini"), True), (s.get("ai_model", "openai/gpt-4.1-mini"), False),
+                (s.get("ai_fallback_model", "openai/gpt-4o-mini"), False)]
+    for model, json_mode in attempts:
         body = {"model": model, "temperature": 0.2, "max_tokens": 2500,
-                "response_format": {"type": "json_object"},
                 "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}]}
+        if json_mode:
+            body["response_format"] = {"type": "json_object"}
         try:
             raw = _post_json_retry("https://models.github.ai/inference/chat/completions", body,
-                                   {"Authorization": f"Bearer {token}"})
-            return _parse_json(raw["choices"][0]["message"]["content"])
+                                   {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
+                                    "X-GitHub-Api-Version": "2022-11-28"})
+            content = ((raw.get("choices") or [{}])[0].get("message") or {}).get("content") or ""
+            if not content.strip():
+                raise RuntimeError(f"empty reply: {json.dumps(raw)[:200]}")
+            return _parse_json(content)
         except AIUnavailable:
             raise
         except Exception as e:  # noqa: BLE001
@@ -555,7 +598,11 @@ def _post_json_retry(url, body, headers, tries=3):
     h.update(headers)
     for attempt in range(tries):
         try:
-            return json.loads(POST(url, json.dumps(body).encode(), h, timeout=90))
+            raw = POST(url, json.dumps(body).encode(), h, timeout=90)
+            try:
+                return json.loads(raw)
+            except json.JSONDecodeError:
+                raise RuntimeError(f"non-JSON response ({len(raw)} bytes): {raw[:200]!r}")
         except urllib.error.HTTPError as e:
             detail = e.read()[:300].decode("utf-8", "ignore")
             if e.code in (401, 403):

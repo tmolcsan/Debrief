@@ -6,6 +6,9 @@ on:
     #            22:45 UTC = 11:45am NZDT / 10:45am NZST (midday refresh)
     - cron: "15 16 * * *"
     - cron: "45 22 * * *"
+  push:                        # re-run when topics or the collector change
+    branches: [main]
+    paths: ["config/topics.json", "pipeline/**"]
   workflow_dispatch: {}        # "Update news now" button in the app, or Actions tab > Run workflow
 
 permissions:
