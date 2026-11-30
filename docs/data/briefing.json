@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T22:56:08Z",
+ "generated_at": "2026-11-30T23:26:12Z",
  "ai": {
   "provider": "auto",
   "calls": 0,
@@ -178,27 +178,46 @@
    "ai": false
   },
   {
-   "id": "4f130febf9bc",
+   "id": "c6ec3d44d91a",
    "topic": "us-politics",
-   "headline": "Congress strains to finish lame-duck business",
-   "outlet": "Politico",
-   "url": "https://www.politico.com/newsletters/inside-congress/2026/11/30/congress-strains-to-finish-lame-duck-business-01184710",
+   "headline": "Melania Trump covers the White House in blooms for Christmas — and there's a hologram tree",
+   "outlet": "AP News",
+   "url": "https://apnews.com/article/melania-trump-white-house-holiday-decor-christmas-fde461c90507a37757dc1c4a2fdb8b03",
    "paywalled": false,
-   "summary": "Also reported as “Capitol agenda: Congress strains to finish lame-duck business” (Politico) and “The lame duck crunch” (Punchbowl News).",
+   "summary": "Also reported as “Analysis | Melania Trump’s holiday decor features a hologram tree. Talk among yourselves.” (The Washington Post) and “Watch: Melania Trump unveils White House Christmas decorations” (BBC).",
    "importance": 8.1,
    "outlets": [
-    "WHYY",
-    "Chronicle of Philanthropy",
-    "Politico",
-    "NBC News",
-    "CBS News",
-    "Punchbowl News",
-    "The Hill",
-    "AOL.com"
+    "AP News",
+    "BBC",
+    "The Washington Post",
+    "The White House (.gov)",
+    "CNN",
+    "Drezner’s World"
    ],
-   "n_outlets": 8,
-   "first_seen": "2026-11-25T14:45:10Z",
-   "last_seen": "2026-11-30T19:09:06Z",
+   "n_outlets": 6,
+   "first_seen": "2026-11-29T12:05:34Z",
+   "last_seen": "2026-11-30T20:55:00Z",
+   "ai": false
+  },
+  {
+   "id": "b903136ddb21",
+   "topic": "nz",
+   "headline": "Has El Niño peaked or are we still in for an extreme summer?",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/01/has-el-nino-peaked-or-are-we-still-in-for-an-extreme-summer/",
+   "paywalled": false,
+   "summary": "Summer has officially arrived – and much of New Zealand is in for a hotter and drier season. But not everywhere.",
+   "importance": 7.7,
+   "outlets": [
+    "1News",
+    "NZ Herald",
+    "RNZ",
+    "Newstalk ZB",
+    "Earth Sciences New Zealand | NIWA"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-11-30T22:13:58Z",
+   "last_seen": "2026-11-30T22:13:58Z",
    "ai": false
   },
   {
@@ -244,27 +263,6 @@
    "ai": false
   },
   {
-   "id": "13beb86ebe54",
-   "topic": "nz",
-   "headline": "Awarua wetlands blaze held at 690ha as firefighters halt spread",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/11/30/awarua-wetlands-blaze-held-at-690ha-as-firefighters-halt-spread/",
-   "paywalled": false,
-   "summary": "Ten helicopters and five ground crews were working to contain the blaze, which was not an immediate threat to people, homes or the nearby Tiwai Point aluminium smelter.",
-   "importance": 7.7,
-   "outlets": [
-    "1News",
-    "RNZ",
-    "NZ Herald",
-    "The Press",
-    "ODT"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-11-30T21:38:25Z",
-   "last_seen": "2026-11-30T21:38:25Z",
-   "ai": false
-  },
-  {
    "id": "a117a51280a6",
    "topic": "nz",
    "headline": "Mayor's plan to end Auckland power dividend moots $7000 lump sum",
@@ -286,24 +284,28 @@
    "ai": false
   },
   {
-   "id": "3188f8dcd577",
-   "topic": "nz",
-   "headline": "Super El Niño summer: Forecaster warns to 'expect the unexpected' as weather event hits",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/nz/super-el-nino-summer-new-zealanders-warned-to-expect-the-unexpected-as-weather-event-hits/EEBER4HC3NBSRLJGAYYK4IMFJA/",
+   "id": "65943fb11675",
+   "topic": "broncos",
+   "headline": "Broncos DL coach Jamar Cain dies at age of 46",
+   "outlet": "NFL.com",
+   "url": "https://www.nfl.com/news/broncos-dl-coach-jamar-cain-dies-at-age-of-46",
    "paywalled": false,
-   "summary": "What will a Super El Niño summer mean for New Zealand?",
+   "summary": "The Denver Broncos announced on Monday that defensive line coach Jamar Cain has died at the age of 46.",
    "importance": 7.7,
    "outlets": [
-    "NZ Herald",
-    "1News",
-    "RNZ",
-    "Newstalk ZB",
-    "Earth Sciences New Zealand | NIWA"
+    "The New York Times",
+    "The Guardian",
+    "Yahoo Sports",
+    "WHIO TV",
+    "CBS News",
+    "NFL.com",
+    "FOX 8 Live WVUE",
+    "The Denver Post",
+    "ESPN"
    ],
-   "n_outlets": 5,
-   "first_seen": "2026-11-30T20:03:04Z",
-   "last_seen": "2026-11-30T20:03:04Z",
+   "n_outlets": 9,
+   "first_seen": "2026-11-30T18:51:56Z",
+   "last_seen": "2026-11-30T20:49:41Z",
    "ai": false
   },
   {
@@ -313,18 +315,39 @@
    "outlet": "AP News",
    "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-443201f980dbeb3b5a81c2230861853b",
    "paywalled": false,
-   "summary": "Also reported as “Judge approves Fort Hood shooter's request for stay of execution” (USA Today) and “Judge Delays Execution of Fort Hood Shooter” (The New York Times).",
+   "summary": "Also reported as “Fort Hood shooter's execution pushed back by at least six months” (Axios) and “Hegseth Is Eager to Bring Back Firing Squads. In 1945, the Army Hid One.” (The New York Times).",
    "importance": 7.7,
    "outlets": [
     "AP News",
-    "CNN",
     "The New York Times",
-    "ABC News - Breaking News, Latest News and Videos",
-    "USA Today"
+    "Axios",
+    "Yahoo",
+    "Reuters"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-11-30T22:42:00Z",
-   "last_seen": "2026-11-30T22:42:00Z",
+   "first_seen": "2026-11-30T22:45:00Z",
+   "last_seen": "2026-11-30T22:45:00Z",
+   "ai": false
+  },
+  {
+   "id": "1bd8b8e8af8c",
+   "topic": "us-politics",
+   "headline": "Macron to Trump: Don’t ‘interfere’ in French elections",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/news/2026/11/30/macron-trump-interfere-french-presidential-election-01185163",
+   "paywalled": false,
+   "summary": "Also reported as “Macron: \"Trump must not interfere in the French elections.\"” (Agenzia Nova) and “Macron Urges Trump to Stay Out of France's 2027 Election” (cwibc.co.id).",
+   "importance": 7.7,
+   "outlets": [
+    "Politico",
+    "Yahoo",
+    "Agenzia Nova",
+    "cwibc.co.id",
+    "Breakingthenews.net"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-11-30T20:54:00Z",
+   "last_seen": "2026-11-30T20:54:00Z",
    "ai": false
   },
   {
@@ -334,7 +357,7 @@
    "outlet": "CBS News",
    "url": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/",
    "paywalled": false,
-   "summary": "Also reported as “Schumer, Van Hollen face off in Senate Democratic leadership vote Tuesday” (The Washington Post) and “Chuck Schumer Should Lead the Senate — And Then Leave It” (Rolling Stone).",
+   "summary": "Also reported as “Van Hollen memo lays out reforms he would make as Senate majority leader” (The Hill) and “Schumer, Van Hollen face off in Senate Democratic leadership vote Tuesday” (The Washington Post).",
    "importance": 7.7,
    "outlets": [
     "CBS News",
@@ -349,24 +372,66 @@
    "ai": false
   },
   {
-   "id": "04120fa7a2da",
+   "id": "3438d5a356f6",
    "topic": "us-politics",
-   "headline": "Powerful Alaska earthquake prompts brief tsunami warning",
-   "outlet": "BBC",
-   "url": "https://www.bbc.com/news/articles/cq39g7dxl293o",
+   "headline": "EPA says no detectable lead found in air samples after Iowa detonation",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/epa-no-lead-air-samples-iowa-detonation-rcna611957",
    "paywalled": false,
-   "summary": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
-   "importance": 7.6,
+   "summary": "The Army last week blew up nearly 10,000 pounds of lead azide, a toxic and unstable explosive. Early tests suggest the worst-case scenario many had feared did not come to pass.",
+   "importance": 7.7,
    "outlets": [
-    "BBC",
-    "CNN",
-    "The Seattle Times",
-    "USGS (.gov)",
-    "KOMO"
+    "NBC News",
+    "KCRG",
+    "The Guardian",
+    "Bulletin of the Atomic Scientists",
+    "NPR"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-11-30T17:15:54Z",
-   "last_seen": "2026-11-30T17:15:54Z",
+   "first_seen": "2026-11-30T19:03:05Z",
+   "last_seen": "2026-11-30T19:03:05Z",
+   "ai": false
+  },
+  {
+   "id": "c0375b24bdcc",
+   "topic": "us-politics",
+   "headline": "ICE agent dragged man from California grocery store like ‘a dog’, witness says",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/nov/30/ice-dragged-man-california",
+   "paywalled": false,
+   "summary": "Witnesses say ICE agent sprayed them with chemical substance as they tried to stop grocery store worker’s arrest",
+   "importance": 7.7,
+   "outlets": [
+    "The Guardian",
+    "The New York Times",
+    "WRAL",
+    "23ABC News Bakersfield",
+    "Los Angeles Times"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-11-30T18:56:00Z",
+   "last_seen": "2026-11-30T18:56:00Z",
+   "ai": false
+  },
+  {
+   "id": "e85855807458",
+   "topic": "tech",
+   "headline": "Valve cancels its next Steam Next Fest amid a glut of AI-aided demos",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+   "paywalled": false,
+   "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+   "importance": 7.7,
+   "outlets": [
+    "Ars Technica",
+    "Aftermath",
+    "Kotaku",
+    "GameSpot",
+    "DualShockers"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-11-30T22:19:21Z",
+   "last_seen": "2026-11-30T22:19:21Z",
    "ai": false
   },
   {
@@ -391,27 +456,45 @@
    "ai": false
   },
   {
-   "id": "78307f1f0468",
-   "topic": "film",
-   "headline": "Box Office: 'Hunger Games: Sunrise on the Reaping' to Beat 'Hexed'",
-   "outlet": "Variety",
-   "url": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-hunger-games-prequel-hexed-previews-1236958028/",
+   "id": "b10981209024",
+   "topic": "us-politics",
+   "headline": "What's at stake in the Supreme Court's review of AR-15 bans",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans",
    "paywalled": false,
-   "summary": "Lionsgate's \"Hunger Games\" prequel \"Sunrise on the Reaping\" continues to power the domestic box office, earning a leading $15.98 million on Tuesday.",
+   "summary": "Also reported as “Should AR-15s be banned? Debate rages in a big week for the Supreme Court.” (NBC News) and “Advocates of CT’s AR-15 ban rally before Supreme Court arguments” (CT Mirror).",
    "importance": 7.5,
    "outlets": [
-    "IMDb",
-    "SlashFilm",
-    "Arise News",
-    "Forbes",
-    "CNBC",
-    "Variety",
-    "Deadline",
-    "The Hollywood Reporter"
+    "Axios",
+    "NBC News",
+    "NPR",
+    "WFSB",
+    "CT Mirror",
+    "Yahoo"
    ],
-   "n_outlets": 8,
-   "first_seen": "2026-11-25T16:33:00Z",
-   "last_seen": "2026-11-30T19:49:10Z",
+   "n_outlets": 6,
+   "first_seen": "2026-11-30T21:20:21Z",
+   "last_seen": "2026-11-30T22:05:05Z",
+   "ai": false
+  },
+  {
+   "id": "a356dffaeb9b",
+   "topic": "nz",
+   "headline": "Probe launched into giant wetlands blaze cause",
+   "outlet": "NZ Herald",
+   "url": "https://www.nzherald.co.nz/nz/awarua-wetlands-fire-doubles-in-size-to-600ha-as-crews-battle-blaze-for-second-day/CZ7T7PGZXVFSNL2MFPVKQXMBYM/",
+   "paywalled": false,
+   "summary": "Investigators are working to establish what caused the fire.",
+   "importance": 7.2,
+   "outlets": [
+    "NZ Herald",
+    "RNZ",
+    "1News",
+    "The Press"
+   ],
+   "n_outlets": 4,
+   "first_seen": "2026-11-30T22:52:30Z",
+   "last_seen": "2026-11-30T22:52:30Z",
    "ai": false
   },
   {
@@ -435,128 +518,68 @@
    "ai": false
   },
   {
-   "id": "1bd8b8e8af8c",
+   "id": "ef0be91a2217",
    "topic": "us-politics",
-   "headline": "Macron to Trump: Don’t ‘interfere’ in French elections",
-   "outlet": "Politico",
-   "url": "https://www.politico.com/news/2026/11/30/macron-trump-interfere-french-presidential-election-01185163",
-   "paywalled": false,
-   "summary": "Also reported as “Macron warns Trump against interfering in election” (Breakingthenews.net) and “Macron Urges Trump: Stay Out of France's 2027 Presidential Election” (Yahoo).",
+   "headline": "Alabama settles with DOJ over allegations of widespread prison abuse",
+   "outlet": "The Washington Post",
+   "url": "https://www.washingtonpost.com/national-security/2026/11/30/alabama-settles-with-doj-over-allegations-widespread-prison-abuse/",
+   "paywalled": true,
+   "summary": "Also reported as “U.S. Department of Justice reaches settlement with Alabama over prison conditions lawsuit” (WHNT.com) and “Alabama settles federal case alleging abuses in its prison system, hours before trial was set to begin” (CBS News).",
    "importance": 7.2,
    "outlets": [
-    "Politico",
-    "Yahoo",
-    "Breakingthenews.net",
-    "cwibc.co.id"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-11-30T20:54:00Z",
-   "last_seen": "2026-11-30T20:54:00Z",
-   "ai": false
-  },
-  {
-   "id": "d987e0fab1f4",
-   "topic": "us-politics",
-   "headline": "DOJ reaches settlement with Alabama as historic prison trial set to begin",
-   "outlet": "AL.com",
-   "url": "https://www.al.com/news/2026/11/long-awaited-showdown-over-alabamas-cruel-prisons-set-to-kick-off-in-federal-court.html",
-   "paywalled": false,
-   "summary": "Also reported as “DOJ, Alabama Department of Corrections reach settlement ahead of expected multi-week trial” (WSFA) and “US Department of Justice reaches settlement with Alabama Department of Corrections” (WHNT.com).",
-   "importance": 7.2,
-   "outlets": [
-    "AL.com",
     "The Washington Post",
     "WHNT.com",
+    "AL.com",
     "WSFA",
     "CBS News"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-11-30T18:10:00Z",
-   "last_seen": "2026-11-30T18:10:00Z",
+   "first_seen": "2026-11-30T23:12:24Z",
+   "last_seen": "2026-11-30T23:12:24Z",
    "ai": false
   },
   {
-   "id": "c4f341fd569b",
-   "topic": "nz",
-   "headline": "Former MP and deputy mayor faces fraud charges",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/crime-and-justice/2922351/former-mp-and-deputy-mayor-faces-fraud-charges",
+   "id": "4d18fd5e4051",
+   "topic": "film",
+   "headline": "Thanksgiving Box Office: ‘Focker In-Law’ and Disney’s ‘Hexed’ Vie for No. 2 Behind ‘Sunrise on the Reaping’",
+   "outlet": "Variety",
+   "url": "https://variety.com/2026/film/box-office/thanksgiving-box-office-projections-sunrise-on-the-reaping-focker-in-law-disney-hexed-1236956070/",
    "paywalled": false,
-   "summary": "The Serious Fraud Office has charged Tahere Paul Eagle over allegedly forging documents submitted to Audit NZ and the Officer of the Auditor General.",
+   "summary": "Theater owners are hoping for a Thanksgiving box office feast, with \"Hunger Games: Sunrise on the Reaping\" poised to dominate over the holiday.",
+   "importance": 7.2,
+   "outlets": [
+    "Bleeding Cool News",
+    "Popped News",
+    "NBC News",
+    "CNBC",
+    "Polygon.com",
+    "Variety",
+    "Deadline"
+   ],
+   "n_outlets": 7,
+   "first_seen": "2026-11-24T14:51:00Z",
+   "last_seen": "2026-11-30T23:16:10Z",
+   "ai": false
+  },
+  {
+   "id": "1c3d60336082",
+   "topic": "nz",
+   "headline": "Former Labour MP accused of faking builder quotes over nearly $500k home reno",
+   "outlet": "Stuff",
+   "url": "https://www.stuff.co.nz/politics/361065719/former-labour-mp-accused-faking-builder-quotes-over-500k-home-reno",
+   "paywalled": false,
+   "summary": "The Serious Fraud Office alleges Paul Eagle submitted false documents to public auditors scrutinising council spending. He denies all 10 charges.",
    "importance": 7.1,
    "outlets": [
-    "RNZ",
-    "NZ Herald",
-    "The Post NZ",
     "Stuff",
+    "NZ Herald",
+    "RNZ",
+    "The Post NZ",
     "1News"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-11-30T20:42:30Z",
-   "last_seen": "2026-11-30T20:42:30Z",
-   "ai": false
-  },
-  {
-   "id": "c89cb9dc14fe",
-   "topic": "us-politics",
-   "headline": "GOP governors pitch conservative Texans to relocate after blue wave",
-   "outlet": "USA Today",
-   "url": "https://www.usatoday.com/story/news/state/texas/2026/11/30/ron-desantis-tommy-tuberville-split-on-gop-texans-leaving-blue-texas/93015862007/",
-   "paywalled": false,
-   "summary": "Also reported as “Mover’s Remorse: Conservatives Rethink Leaving California for Texas” (The New York Times) and “They Fled Democratic States for Texas Before It Went Blue. Next Stop, Oklahoma?” (WSJ).",
-   "importance": 7.1,
-   "outlets": [
-    "USA Today",
-    "The New York Times",
-    "KHOU",
-    "WSJ",
-    "The Hill"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-11-30T16:04:00Z",
-   "last_seen": "2026-11-30T16:04:00Z",
-   "ai": false
-  },
-  {
-   "id": "e1c051b57fd3",
-   "topic": "us-politics",
-   "headline": "EPA releases more test results on lead levels in air after Iowa detonation",
-   "outlet": "FOX Carolina News",
-   "url": "https://www.foxcarolina.com/2026/11/30/epa-releases-test-results-lead-levels-air-after-iowa-detonation/",
-   "paywalled": false,
-   "summary": "The EPA has released a new set of test results days after the U.S. Army’s controlled detonation of lead azide in Iowa.",
-   "importance": 7.1,
-   "outlets": [
-    "FOX Carolina News",
-    "KCRG",
-    "The Guardian",
-    "Bulletin of the Atomic Scientists",
-    "NPR"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-11-30T10:24:00Z",
-   "last_seen": "2026-11-30T10:24:00Z",
-   "ai": false
-  },
-  {
-   "id": "6b61a530b39e",
-   "topic": "tech",
-   "headline": "Google stock jumps amid plan to make Search a 'personal knowledge agent'",
-   "outlet": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/article/google-stock-jumps-amid-plan-to-make-search-a-personal-knowledge-agent-171646969.html",
-   "paywalled": false,
-   "summary": "Google stock was outpacing the rest of the \"Magnificent Seven\" on Monday as tech stocks rebounded.",
-   "importance": 7.1,
-   "outlets": [
-    "Yahoo Finance",
-    "Business Insider",
-    "Search Engine Journal",
-    "Search Engine Roundtable",
-    "ZDNET"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-11-30T17:16:46Z",
-   "last_seen": "2026-11-30T17:16:46Z",
+   "first_seen": "2026-11-30T20:35:34Z",
+   "last_seen": "2026-11-30T20:35:34Z",
    "ai": false
   },
   {
@@ -587,14 +610,14 @@
    "outlet": "Forbes",
    "url": "https://www.forbes.com/sites/paultassi/2026/11/30/gta-6-will-have-sideways-expansion-not-just-gta-6-online/",
    "paywalled": false,
-   "summary": "Also reported as “Rockstar Plans Faster GTA 6 Content Expansions” (cwibc.co.id) and “Liberty City may appear in GTA 6 as part of a major expansion.” (GameGPU).",
+   "summary": "Also reported as “Rockstar says the GTA VI map was designed for the long term” (Instant Gaming News) and “Rockstar purposely left spaces in GTA 6's map to fill in later” (TweakTown).",
    "importance": 7.1,
    "outlets": [
     "Forbes",
-    "cwibc.co.id",
     "GameGPU",
-    "OpenCritic",
-    "TweakTown"
+    "TweakTown",
+    "Instant Gaming News",
+    "Make Tech Easier"
    ],
    "n_outlets": 5,
    "first_seen": "2026-11-30T14:37:29Z",
@@ -644,6 +667,30 @@
    "ai": false
   },
   {
+   "id": "dca9995bb0ee",
+   "topic": "golf",
+   "headline": "Cameron Smith keen on PGA return following LIV collapse",
+   "outlet": "ABC News (AU)",
+   "url": "https://www.abc.net.au/news/2026-11-24/cameron-smith-pga-liv-golf-australia/107420594",
+   "paywalled": false,
+   "summary": "Former British Open winner Cameron Smith has revealed a burning desire to return to the PGA Tour following the collapse of LIV Golf.",
+   "importance": 7.0,
+   "outlets": [
+    "Yahoo Sports",
+    "Golfweek",
+    "Sky Sports",
+    "The Straits Times",
+    "AP News",
+    "AFP.com",
+    "ABC News (AU)",
+    "ABC News & Headlines – Australian Broadcasting Corporation"
+   ],
+   "n_outlets": 8,
+   "first_seen": "2026-11-24T01:29:15Z",
+   "last_seen": "2026-11-24T21:28:17Z",
+   "ai": false
+  },
+  {
    "id": "71976459477d",
    "topic": "tech",
    "headline": "Google backtracks on controversial AI training policy",
@@ -656,8 +703,8 @@
     "TechCrunch",
     "blog.google",
     "Brief IA",
-    "Business Insider",
-    "Engadget"
+    "explainx.ai",
+    "Business Insider"
    ],
    "n_outlets": 5,
    "first_seen": "2026-11-30T16:44:41Z",
@@ -665,91 +712,48 @@
    "ai": false
   },
   {
-   "id": "f2ac55dd16cd",
-   "topic": "tech",
-   "headline": "GTA VI just got a gigantic update with all kinds of fixes",
-   "outlet": "The Verge",
-   "url": "https://www.theverge.com/entertainment/1046322/gta-6-update-november-30",
+   "id": "d09e022cfbfe",
+   "topic": "datacentres",
+   "headline": "Anthropic-backed data centre in Queensland put on pause",
+   "outlet": "ABC News (AU)",
+   "url": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382",
    "paywalled": false,
-   "summary": "The patch notes are a long read.",
-   "importance": 7.0,
+   "summary": "Deputy Queensland Premier Jarrod Bleijie says the Western Downs Digital Park is a \"complex and significant project\" with a great demand for power and water.",
+   "importance": 6.9,
    "outlets": [
-    "The Verge",
-    "Mashable",
-    "Forbes",
-    "Digital Foundry",
-    "Kotaku"
+    "AFR",
+    "ABC News (AU)",
+    "ABC News & Headlines – Australian Broadcasting Corporation",
+    "shattered.io",
+    "Traders Union",
+    "MLQ.ai"
    ],
-   "n_outlets": 5,
-   "first_seen": "2026-11-30T13:40:28Z",
-   "last_seen": "2026-11-30T13:40:28Z",
+   "n_outlets": 6,
+   "first_seen": "2026-11-30T05:26:48Z",
+   "last_seen": "2026-11-30T22:55:00Z",
    "ai": false
   },
   {
-   "id": "ab01130472f2",
-   "topic": "clippers",
-   "headline": "Pelicans 105, Clippers 104 | NBA Cup group stage postgame wrap",
-   "outlet": "NBA.com",
-   "url": "https://www.nba.com/pelicans/news/pelicans-105-clippers-104-nba-cup-group-stage-postgame-wrap",
+   "id": "0eea61720b57",
+   "topic": "arsenal",
+   "headline": "Who will be on the Arsenal touchline at Brentford after Arteta ban?",
+   "outlet": "London Evening Standard",
+   "url": "https://www.standard.co.uk/sport/football/mikel-arteta-arsenal-fc-touchline-ban-brentford-b1306980.html",
    "paywalled": false,
-   "summary": "Behind 25 points apiece from Trey Murphy and Zion Williamson – as well as some key, disruptive defense from Murphy – the Pelicans ended a losing streak.",
-   "importance": 6.8,
-   "outlets": [
-    "myMotherLode.com",
-    "NBA.com",
-    "Toronto Star",
-    "The Killeen Daily Herald",
-    "Herald Bulletin",
-    "WV News",
-    "Yahoo News New Zealand"
-   ],
-   "n_outlets": 7,
-   "first_seen": "2026-11-28T05:04:00Z",
-   "last_seen": "2026-11-28T05:46:46Z",
-   "ai": false
-  },
-  {
-   "id": "dca9995bb0ee",
-   "topic": "golf",
-   "headline": "Cameron Smith keen on PGA return following LIV collapse",
-   "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "url": "https://www.abc.net.au/news/2026-11-24/cameron-smith-pga-liv-golf-australia/107420594",
-   "paywalled": false,
-   "summary": "Former British Open winner Cameron Smith has revealed a burning desire to return to the PGA Tour following the collapse of LIV Golf.",
+   "summary": "Gunners boss won’t be in the dugout at Brentford after picking up his third yellow card of the season against Man City",
    "importance": 6.7,
    "outlets": [
-    "Yahoo Sports",
-    "Golfweek",
-    "Sky Sports",
-    "The Straits Times",
-    "AP News",
-    "AFP.com",
-    "ABC News & Headlines – Australian Broadcasting Corporation"
+    "Nigerian Voice",
+    "RealGM",
+    "The Independent",
+    "SABC Sport",
+    "RFI",
+    "Punch Newspapers",
+    "London Evening Standard"
    ],
    "n_outlets": 7,
-   "first_seen": "2026-11-24T01:29:15Z",
-   "last_seen": "2026-11-24T21:28:17Z",
-   "ai": false
-  },
-  {
-   "id": "907898f872b6",
-   "topic": "nba",
-   "headline": "Miami to host NBA All-Star 2028",
-   "outlet": "NBA.com",
-   "url": "https://www.nba.com/news/nba-all-star-2028-miami-heat-announcement",
-   "paywalled": false,
-   "summary": "NBA All-Star 2028 will be Miami's second NBA All-Star after hosting the event in 1990.",
-   "importance": 6.5,
-   "outlets": [
-    "NBA.com",
-    "AP News",
-    "ABC News - Breaking News, Latest News and Videos",
-    "Miami Herald",
-    "WPLG Local 10"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-11-30T19:42:10Z",
-   "last_seen": "2026-11-30T22:10:05Z",
+   "first_seen": "2026-11-30T10:17:58Z",
+   "last_seen": "2026-11-30T17:05:00Z",
    "ai": false
   },
   {
@@ -764,53 +768,13 @@
    "outlets": [
     "Polygon.com",
     "The Washington Post",
-    "PC Gamer",
+    "TechPowerUp",
     "Digg",
     "Yahoo Tech"
    ],
    "n_outlets": 5,
    "first_seen": "2026-11-30T16:21:31Z",
    "last_seen": "2026-11-30T16:21:31Z",
-   "ai": false
-  },
-  {
-   "id": "8d4bbbe56c20",
-   "topic": "broncos",
-   "headline": "Jamar Cain: NFL's Denver Broncos 'shocked' by 'sudden' death of defensive line coach",
-   "outlet": "BBC",
-   "url": "https://www.bbc.com/sport/american-football/articles/crp3ed8qq32vo",
-   "paywalled": false,
-   "summary": "The Denver Broncos are in mourning after the \"sudden\" death of defensive line coach Jamar Cain aged 46.",
-   "importance": 6.0,
-   "outlets": [
-    "BBC",
-    "TheGrio",
-    "KOTA Territory News",
-    "Yahoo Sports"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-11-30T18:51:56Z",
-   "last_seen": "2026-11-30T21:06:40Z",
-   "ai": false
-  },
-  {
-   "id": "d09e022cfbfe",
-   "topic": "datacentres",
-   "headline": "Anthropic-backed data centre in Queensland put on pause",
-   "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "url": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382",
-   "paywalled": false,
-   "summary": "Deputy Queensland Premier Jarrod Bleijie says the Western Downs Digital Park is a \"complex and significant project\" with a great demand for power and water.",
-   "importance": 6.0,
-   "outlets": [
-    "ABC News & Headlines – Australian Broadcasting Corporation",
-    "shattered.io",
-    "Traders Union",
-    "MLQ.ai"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-11-30T05:26:48Z",
-   "last_seen": "2026-11-30T20:28:21Z",
    "ai": false
   },
   {
@@ -821,16 +785,38 @@
    "url": "https://variety.com/2026/film/box-office/the-hunger-games-sunrise-on-the-reaping-ramayana-uk-ireland-box-office-1236956785/",
    "paywalled": false,
    "summary": "'The Hunger Games: Sunrise on the Reaping' opens at No. 1 at the U.K. and Ireland box office as 'Ramayana' becomes the top Indian release ever.",
-   "importance": 6.0,
+   "importance": 6.5,
    "outlets": [
     "Screen Daily",
     "IMDb",
     "Film-Book.com",
+    "Deadline",
     "Variety"
    ],
-   "n_outlets": 4,
+   "n_outlets": 5,
    "first_seen": "2026-11-24T08:25:00Z",
    "last_seen": "2026-11-30T18:09:45Z",
+   "ai": false
+  },
+  {
+   "id": "f2ac55dd16cd",
+   "topic": "tech",
+   "headline": "GTA VI just got a gigantic update with all kinds of fixes",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/entertainment/1046322/gta-6-update-november-30",
+   "paywalled": false,
+   "summary": "The patch notes are a long read.",
+   "importance": 6.4,
+   "outlets": [
+    "The Verge",
+    "Mashable",
+    "Game Informer",
+    "Forbes",
+    "Digital Foundry"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-11-30T13:40:28Z",
+   "last_seen": "2026-11-30T13:40:28Z",
    "ai": false
   },
   {
@@ -841,7 +827,7 @@
    "url": "https://www.indiewire.com/news/box-office/hexed-flops-disney-original-animation-struggles-1235231372/",
    "paywalled": false,
    "summary": "'Hexed' flops with $32 million over Thanksgiving. Why are Disney's original animated movies struggling?",
-   "importance": 6.0,
+   "importance": 5.9,
    "outlets": [
     "25YearsLaterSite.com",
     "IGN",
@@ -854,45 +840,23 @@
    "ai": false
   },
   {
-   "id": "2e650a6e960b",
-   "topic": "clippers",
-   "headline": "NBA roundup: Warriors rally, edge Clippers at buzzer",
-   "outlet": "San Luis Obispo Tribune",
-   "url": "https://www.sanluisobispo.com/sports/nba/article318312757.html",
+   "id": "481cea28ff95",
+   "topic": "broncos",
+   "headline": "Breaking News: Broncos Announce Sudden Death Of Defensive Line Coach Jamar Cain",
+   "outlet": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/breaking-news-broncos-announce-sudden-185640737.html",
    "paywalled": false,
-   "summary": "",
-   "importance": 5.9,
+   "summary": "The Denver Broncos are mourning the sudden death of defensive line coach Jamar Cain, who joined the organization in 2023 and made a lasting impact on the team both on and off the field.",
+   "importance": 5.5,
    "outlets": [
-    "SRN News",
-    "The Daily News | Texas' Oldest Newspaper",
-    "San Luis Obispo Tribune",
-    "Merced Sun-Star",
-    "Bellingham Herald"
+    "Sports Illustrated",
+    "Denver Broncos",
+    "Mile High Report",
+    "Yahoo Sports"
    ],
-   "n_outlets": 5,
-   "first_seen": "2026-11-30T08:19:00Z",
-   "last_seen": "2026-11-30T09:32:43Z",
-   "ai": false
-  },
-  {
-   "id": "c7df40672bd0",
-   "topic": "datacentres",
-   "headline": "GS Breaks Ground on Gigawatt-Scale AIDC in Donghae",
-   "outlet": "매일경제",
-   "url": "https://www.mk.co.kr/en/business/12220680",
-   "paywalled": false,
-   "summary": "GS Group held the groundbreaking ceremony for the Donghae GS AI Data Center at the Bukpyeong 2nd General Industrial Complex in Donghae City, Gangwon State, with President Lee Jae-myung in attendance, ..",
-   "importance": 5.8,
-   "outlets": [
-    "CPG Click Oil and Gas",
-    "Korea JoongAng Daily",
-    "Superpower Daily",
-    "Chosunbiz",
-    "매일경제"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-11-28T03:27:56Z",
-   "last_seen": "2026-11-30T02:15:00Z",
+   "n_outlets": 4,
+   "first_seen": "2026-11-30T18:56:40Z",
+   "last_seen": "2026-11-30T19:48:20Z",
    "ai": false
   },
   {
@@ -950,60 +914,79 @@
    "ai": false
   },
   {
-   "id": "3c37e9f5f9ad",
-   "topic": "nba",
-   "headline": "Defending champ Knicks won't visit White House, sources say",
-   "outlet": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50646922/defending-champ-knicks-visit-white-house-sources-say",
+   "id": "dcc5b32d4492",
+   "topic": "clippers",
+   "headline": "Gui Santos’ buzzer-beater lifts Warriors past Clippers",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/sports/basketball/gui-santos-buzzer-beater-lifts-warriors-past-clippers--flm-2026-11-30/",
    "paywalled": false,
-   "summary": "Also reported as “Knicks Won’t Visit White House In December After NBA Championship Win, Report Says” (Yahoo Sports) and “NBA champion New York Knicks won’t visit White House, reports say” (NBC News).",
-   "importance": 5.4,
-   "outlets": [
-    "NBC News",
-    "Yahoo Sports",
-    "ESPN"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-11-30T19:27:31Z",
-   "last_seen": "2026-11-30T20:59:24Z",
-   "ai": false
-  },
-  {
-   "id": "67aa832f6ded",
-   "topic": "nfl",
-   "headline": "Broncos defensive line coach Jamar Cain dies at 46",
-   "outlet": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50646697/broncos-defensive-line-coach-jamar-cain-dies-46",
-   "paywalled": false,
-   "summary": "Also reported as “Broncos DL coach Jamar Cain dies at age of 46” (NFL.com).",
+   "summary": "Also reported as “Gui Santos beats Clippers at buzzer as Warriors rally” (TalkBasket.net) and “NBA roundup: Gui Santos buzzer-beater lifts Warriors past Clippers as Wembanyama, Doncic and Barnes star” (Sportstar).",
    "importance": 5.3,
    "outlets": [
-    "NFL.com",
-    "CBS Sports",
-    "ESPN"
+    "Sportstar",
+    "TalkBasket.net",
+    "Reuters"
    ],
    "n_outlets": 3,
-   "first_seen": "2026-11-30T18:57:00Z",
-   "last_seen": "2026-11-30T19:18:54Z",
+   "first_seen": "2026-11-30T04:17:00Z",
+   "last_seen": "2026-11-30T09:56:02Z",
    "ai": false
   },
   {
-   "id": "dc7dcd9a6721",
-   "topic": "epl",
-   "headline": "Arsenal and Manchester City's problems analysed as both set to meet in bumper Premier League clash this weekend",
-   "outlet": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13616234/arsenal-and-manchester-citys-problems-analysed-as-both-set-to-meet-in-bumper-premier-league-clash-this-weekend",
+   "id": "54d51739f844",
+   "topic": "film",
+   "headline": "‘Hunger Games: Sunrise on the Reaping’ Flies to $83M Thanksgiving Weekend as ‘Hexed’ Quieted",
+   "outlet": "The Hollywood Reporter",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/",
    "paywalled": false,
-   "summary": "Arsenal and Man City both slipped up in the Champions League in midweek ahead of their big Premier League meeting this weekend; watch Arsenal vs Man City live on Sky Sports Premier League this Sunday, kick-off 4.30pm",
-   "importance": 5.2,
+   "summary": "Lionsgate's latest offering in its dystopian franchise adds $54.5 million internationally for the five-day holiday frame, outpacing 'Focker-in-Law' and Disney's pricey 'Hexed.'",
+   "importance": 5.3,
    "outlets": [
-    "BBC",
-    "The Guardian",
-    "Sky Sports"
+    "Arise News",
+    "Forbes",
+    "The Hollywood Reporter"
    ],
    "n_outlets": 3,
-   "first_seen": "2026-11-25T08:16:05Z",
-   "last_seen": "2026-11-29T20:00:10Z",
+   "first_seen": "2026-11-29T16:48:34Z",
+   "last_seen": "2026-11-30T10:16:02Z",
+   "ai": false
+  },
+  {
+   "id": "dff9587a6c8c",
+   "topic": "warriors",
+   "headline": "Audacious plan to base NRL team, the Southern Sea Lions, in Dunedin",
+   "outlet": "Stuff",
+   "url": "https://www.stuff.co.nz/sport/361063933/audacious-plan-base-nrl-team-southern-sea-lions-dunedin",
+   "paywalled": false,
+   "summary": "Move over Wellington, Hamilton and Christchurch, a new city has emerged as a contender for NRL expansion: enter the Southern Sea Lions.",
+   "importance": 5.2,
+   "outlets": [
+    "NZ Herald",
+    "RNZ",
+    "Stuff"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-11-27T02:04:49Z",
+   "last_seen": "2026-11-29T21:53:36Z",
+   "ai": false
+  },
+  {
+   "id": "efedbb42149b",
+   "topic": "clippers",
+   "headline": "LA Clippers vs Golden State Warriors Nov 29, 2026 NBA Blueprint",
+   "outlet": "NBA.com",
+   "url": "https://www.nba.com/game/lac-vs-gsw-0022600310/blueprint",
+   "paywalled": false,
+   "summary": "LA Clippers vs Golden State Warriors Nov 29, 2026 game NBA Blueprint",
+   "importance": 5.2,
+   "outlets": [
+    "NBA.com",
+    "USA Today",
+    "Heavy.com"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-11-29T16:18:28Z",
+   "last_seen": "2026-11-30T03:55:22Z",
    "ai": false
   },
   {
@@ -1026,41 +1009,22 @@
    "ai": false
   },
   {
-   "id": "a070365af12b",
-   "topic": "film",
-   "headline": "Jogja-Netpac Asian Film Festival Opens With Lawrence Fajardo’s ‘Silenced Nights’ and a Call to Face Reality",
-   "outlet": "Variety",
-   "url": "https://variety.com/2026/film/festivals/jogja-netpac-festival-opens-lawrence-fajardo-silenced-nights-1236960014/",
-   "paywalled": false,
-   "summary": "The 21st Jogja-Netpac Asian Film Festival opened in Yogyakarta with 'Silenced Nights' and a call for festivals to face reality.",
-   "importance": 5.0,
-   "outlets": [
-    "Yahoo",
-    "Variety",
-    "www.wtyefm.com"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-11-28T08:00:00Z",
-   "last_seen": "2026-11-28T16:16:24Z",
-   "ai": false
-  },
-  {
-   "id": "7ba083ae907f",
+   "id": "cce5e60124bb",
    "topic": "broncos",
-   "headline": "Broncos announce the passing of Defensive Line Coach Jamar Cain",
-   "outlet": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/broncos-announce-passing-defensive-line-190627162.html",
+   "headline": "Broncos vs. Steelers Black Friday Recap | NFL Daily",
+   "outlet": "NFL.com",
+   "url": "https://www.nfl.com/videos/broncos-vs-steelers-black-friday-recap-nfl-daily",
    "paywalled": false,
-   "summary": "Rest in peace, Jamar Cain.",
+   "summary": "Gregg Rosenthal reacts to the Steelers beating the Broncos on Black Friday.",
    "importance": 4.9,
    "outlets": [
-    "Yahoo Sports",
-    "Sports Illustrated",
-    "Mile High Report"
+    "NFL.com",
+    "The Oklahoman",
+    "Broncos Wire"
    ],
    "n_outlets": 3,
-   "first_seen": "2026-11-30T19:06:27Z",
-   "last_seen": "2026-11-30T20:55:31Z",
+   "first_seen": "2026-11-27T12:03:00Z",
+   "last_seen": "2026-11-28T00:48:02Z",
    "ai": false
   },
   {
@@ -1083,60 +1047,41 @@
    "ai": false
   },
   {
-   "id": "046568f4170b",
-   "topic": "film",
-   "headline": "Mike Plante, Sundance Film Festival Shorts Programmer, Dies at 56",
-   "outlet": "IndieWire",
-   "url": "https://www.indiewire.com/news/obituary/mike-plante-sundance-shorts-programmer-dead-at-56-1235230914/",
+   "id": "2e650a6e960b",
+   "topic": "clippers",
+   "headline": "NBA roundup: Warriors rally, edge Clippers at buzzer",
+   "outlet": "The Daily News",
+   "url": "https://www.galvnews.com/news_reuters/sports/nba-roundup-warriors-rally-edge-clippers-at-buzzer/article_b3bea199-0102-5878-9715-6e972f4b44aa.html",
    "paywalled": false,
-   "summary": "Mike Plante, Sundance Film Festival shorts programmer and filmmaker, had died after a brief illness. He was 56.",
-   "importance": 4.9,
+   "summary": "Gui Santos beat the final horn with a layup off a Yaxel Lendeborg assist for a game-winning basket as the Golden State Warriors rallied from 16 points down to defeat",
+   "importance": 4.8,
    "outlets": [
-    "Los Angeles Times",
-    "Variety",
-    "IndieWire"
+    "SRN News",
+    "The Daily News",
+    "The Daily News | Texas' Oldest Newspaper"
    ],
    "n_outlets": 3,
-   "first_seen": "2026-11-24T21:30:08Z",
-   "last_seen": "2026-11-25T19:43:34Z",
+   "first_seen": "2026-11-30T08:20:02Z",
+   "last_seen": "2026-11-30T09:32:43Z",
    "ai": false
   },
   {
-   "id": "6018f767a8d3",
-   "topic": "fertility",
-   "headline": "Wonder IVF Makes Its Mumbai Debut With Grand Inauguration In The Presence Of Malaika Arora",
-   "outlet": "ABP Live English",
-   "url": "https://news.abplive.com/brand-wire/wonder-ivf-makes-its-mumbai-debut-with-grand-inauguration-in-the-presence-of-malaika-arora-1877678",
+   "id": "bbedbb0aac01",
+   "topic": "datacentres",
+   "headline": "GS Group breaks ground on planned 2.4-gigawatt AI campus in South Korea",
+   "outlet": "Superpower Daily",
+   "url": "https://superpowerdaily.com/posts/gs-group-breaks-ground-on-planned-2-4-gigawatt-ai-campus-in-south-korea",
    "paywalled": false,
-   "summary": "Wonder IVF marks its Mumbai debut with Malaika Arora at the inauguration, outlining plans to expand its fertility healthcare network to 50 centres across India.",
-   "importance": 4.8,
+   "summary": "GS estimates the overall project at up to 120 trillion won, including computing hardware. Its two planned phases would each provide 1.2 gigawatts of capacity.",
+   "importance": 4.7,
    "outlets": [
-    "The Economic Times",
-    "Times Now",
-    "ABP Live English"
+    "CPG Click Oil and Gas",
+    "Korea JoongAng Daily",
+    "Superpower Daily"
    ],
    "n_outlets": 3,
-   "first_seen": "2026-11-26T18:38:58Z",
-   "last_seen": "2026-11-30T08:49:45Z",
-   "ai": false
-  },
-  {
-   "id": "aa419f101059",
-   "topic": "film",
-   "headline": "Disney's Hexed Couldn't Eliminate Hunger Games At The Thanksgiving Box Office",
-   "outlet": "Polygon.com",
-   "url": "https://www.polygon.com/hexed-opening-weekend-box-office/",
-   "paywalled": false,
-   "summary": "Disney's latest animated movie did worse than the latest Hunger Games and even Focker In-Law over Thanksgiving",
-   "importance": 4.8,
-   "outlets": [
-    "Popped News",
-    "NBC News",
-    "Polygon.com"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-11-29T17:18:26Z",
-   "last_seen": "2026-11-30T09:00:00Z",
+   "first_seen": "2026-11-28T11:21:07Z",
+   "last_seen": "2026-11-30T02:15:00Z",
    "ai": false
   },
   {
@@ -1178,39 +1123,39 @@
    "ai": false
   },
   {
-   "id": "bea05c5f267d",
-   "topic": "arsenal",
-   "headline": "Transfer Talk: Do Arsenal need to sign an 'X-factor' attacker in the January transfer window?",
-   "outlet": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13618455/transfer-talk-do-arsenal-need-to-sign-an-x-factor-attacker-in-the-january-transfer-window",
+   "id": "2f3887baee03",
+   "topic": "all-blacks",
+   "headline": "Jordie Barrett named World Rugby Men's XV Player of the Year",
+   "outlet": "All Blacks",
+   "url": "https://www.allblacks.com/news/all-blacks/jordie-barrett-named-world-rugby-men-s-xv-player-of-the-year",
    "paywalled": false,
-   "summary": "Speaking on the Transfer Talk podcast, Sam Tighe and Julien Laurens discuss Antonio Nusas rising stock and whether Arsenal should make a move during the winter window for the 21-year-old winger.",
+   "summary": "Jordie Barrett has been named World Rugby’s Men’s 15s Player of the Year, becoming the seventh All Black to receive the prestigious honour.",
    "importance": 4.5,
    "outlets": [
-    "Sky Sports",
-    "Football London"
+    "1News",
+    "All Blacks"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-11-25T12:43:52Z",
-   "last_seen": "2026-11-30T17:04:12Z",
+   "first_seen": "2026-11-30T12:13:26Z",
+   "last_seen": "2026-11-30T23:19:26Z",
    "ai": false
   },
   {
-   "id": "9a0c9f50dab1",
-   "topic": "broncos",
-   "headline": "Pittsburgh Steelers cornerback Daylen Everette snatches Denver Broncos quarterback Bo Nix pass for 20-yard return",
-   "outlet": "NFL.com",
-   "url": "https://www.nfl.com/videos/everette-snatches-bo-nix-pass-for-20-yard-return",
+   "id": "d1748859b73d",
+   "topic": "all-blacks",
+   "headline": "England name side for third-place play-off",
+   "outlet": "All Blacks",
+   "url": "https://www.allblacks.com/news/england-name-side-for-third-place-play-off",
    "paywalled": false,
-   "summary": "Pittsburgh Steelers cornerback Daylen Everette intercepts pass from Denver Broncos quarterback Bo Nix and makes 20-yard return.",
+   "summary": "England have made five changes to their starting side for the Nations Championship third-place play-off against the All Blacks.",
    "importance": 4.5,
    "outlets": [
-    "Denver Sports 104.3 The Fan",
-    "NFL.com"
+    "All Blacks",
+    "RNZ"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-11-27T22:53:40Z",
-   "last_seen": "2026-11-30T17:32:57Z",
+   "first_seen": "2026-11-25T19:21:28Z",
+   "last_seen": "2026-11-30T18:31:29Z",
    "ai": false
   },
   {
@@ -1249,39 +1194,39 @@
    "ai": false
   },
   {
-   "id": "2ee3fb1e48ae",
-   "topic": "clippers",
-   "headline": "Pelicans vs. Clippers (Nov 27, 2026) Pregame",
-   "outlet": "ESPN",
-   "url": "https://www.espn.com/nba/preview/_/gameId/401909335",
+   "id": "54e8d196f93e",
+   "topic": "film",
+   "headline": "‘Elsinore’ Star Andrew Scott To Receive Hammond Cinema Vanguard Award At Santa Barbara Film Festival",
+   "outlet": "Deadline",
+   "url": "https://deadline.com/2026/11/andrew-scott-hammond-cinema-vanguard-award-santa-barbara-1237235387/",
    "paywalled": false,
-   "summary": "Also reported as “Game Recap: Pelicans 105, Clippers 104 (Nov. 27)” (NBA.com) and “Game Recap: Warriors 105, Clippers 103 (Nov. 29)” (NBA.com).",
-   "importance": 4.4,
+   "summary": "Acclaimed actor Andrew Scott has been named to receive the Santa Barbara Film Festival's Hammond Cinema Vanguard Award for his performance in 'Elsinore'",
+   "importance": 4.5,
    "outlets": [
-    "NBA.com",
-    "ESPN"
+    "Mezha.net",
+    "Deadline"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-11-26T07:11:22Z",
-   "last_seen": "2026-11-30T05:13:32Z",
+   "first_seen": "2026-11-30T20:45:00Z",
+   "last_seen": "2026-11-30T20:50:16Z",
    "ai": false
   },
   {
-   "id": "dcc5b32d4492",
-   "topic": "clippers",
-   "headline": "Gui Santos’ buzzer-beater lifts Warriors past Clippers",
-   "outlet": "Reuters",
-   "url": "https://www.reuters.com/sports/basketball/gui-santos-buzzer-beater-lifts-warriors-past-clippers--flm-2026-11-30/",
+   "id": "339354290eaa",
+   "topic": "arsenal",
+   "headline": "Premier League: 10 things to look out for this weekend",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/nov/27/premier-league-10-things-to-look-out-for-this-weekend",
    "paywalled": false,
-   "summary": "Also reported as “Yaxel Lendeborg dime sets up Gui Santos, Warriors for stunning buzzer-beater to top Clippers” (Yahoo Sports).",
+   "summary": "Liam Delap can exploit Chelsea’s defensive woes while Senne Lammens is under pressure against Brentford",
    "importance": 4.4,
    "outlets": [
-    "Reuters",
-    "Yahoo Sports"
+    "The Guardian",
+    "TNT Sports"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-11-30T03:59:00Z",
-   "last_seen": "2026-11-30T04:17:00Z",
+   "first_seen": "2026-11-27T00:00:48Z",
+   "last_seen": "2026-11-30T08:00:33Z",
    "ai": false
   },
   {
@@ -1322,30 +1267,11 @@
    "ai": false
   },
   {
-   "id": "475a86d55a2c",
+   "id": "766f92307758",
    "topic": "fertility",
-   "headline": "Frontiers in Science: Fertility technology alone won’t reverse global fertility decline, experts warn",
-   "outlet": "Frontiers",
-   "url": "https://www.frontiersin.org/news/2026/11/24/frontiers-in-science-fertility-technology-alone-wont-reverse-global-fertility-decline-experts-warn",
-   "paywalled": false,
-   "summary": "International review finds that systemic social, economic, biological, and environmental barriers affecting both women and men must be tackled to help people wh",
-   "importance": 4.4,
-   "outlets": [
-    "FemTech World",
-    "Wisevoter",
-    "Frontiers"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-11-24T17:52:18Z",
-   "last_seen": "2026-11-26T09:04:52Z",
-   "ai": false
-  },
-  {
-   "id": "e3ad81aa5bed",
-   "topic": "fertility",
-   "headline": "Monash IVF Group Announces FY26 Revenue of $269.5M, Projects Significant Drop in FY27 Underlying NPAT at 2026 AGM",
-   "outlet": "Kalkine Media",
-   "url": "https://kalkinemedia.com/au/news/announcements/monash-ivf-group-announces-fy26-revenue-of-2695m-projects-significant-drop-in-fy27-underlying-npat-at-2026-agm",
+   "headline": "Monash IVF Group Reports FY26 Revenue of $269.5m, Flags FY27 Underlying NPAT Materially Below FY26 at 2026 AGM",
+   "outlet": "Kalkine",
+   "url": "https://kalkine.com.au/news/announcements/monash-ivf-group-reports-fy26-revenue-of-2695m-flags-fy27-underlying-npat-materially-below-fy26-at-2026-agm",
    "paywalled": false,
    "summary": "Also reported as “Monash IVF Group 2026 AGM Presentation” (TipRanks) and “Monash IVF Group Reports FY26 Revenue of $269.5m at 2026 Annual General Meeting” (Kalkine).",
    "importance": 4.4,
@@ -1360,57 +1286,75 @@
    "ai": false
   },
   {
-   "id": "c193e788ef36",
-   "topic": "film",
-   "headline": "‘House Of The Wind’ wins top prize at Marrakech film festival",
-   "outlet": "Screen Daily",
-   "url": "https://www.screendaily.com/news/house-of-the-wind-wins-top-prize-at-marrakech-film-festival/5222878.article",
+   "id": "baa8320b9aab",
+   "topic": "arsenal",
+   "headline": "Timber earns Arsenal dramatic draw with Manchester City before late VAR controversy",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report",
    "paywalled": false,
-   "summary": "The Cameroonian film is about a woman trying to convince her children to move home from abroad.",
-   "importance": 4.4,
-   "outlets": [
-    "Screen Daily",
-    "DNE Africa"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-11-28T21:05:32Z",
-   "last_seen": "2026-11-30T09:39:41Z",
-   "ai": false
-  },
-  {
-   "id": "dff9587a6c8c",
-   "topic": "warriors",
-   "headline": "Audacious plan to base NRL team, the Southern Sea Lions, in Dunedin",
-   "outlet": "Stuff",
-   "url": "https://www.stuff.co.nz/sport/361063933/audacious-plan-base-nrl-team-southern-sea-lions-dunedin",
-   "paywalled": false,
-   "summary": "Move over Wellington, Hamilton and Christchurch, a new city has emerged as a contender for NRL expansion: enter the Southern Sea Lions.",
+   "summary": "Jurriën Timber scored Arsenal’s second equaliser in an entertaining 2-2 draw with Manchester City with the visitors denied a late penalty by VAR",
    "importance": 4.3,
    "outlets": [
-    "RNZ",
-    "Stuff"
+    "The Guardian",
+    "Goal.com"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-11-27T02:04:49Z",
-   "last_seen": "2026-11-29T20:36:51Z",
+   "first_seen": "2026-11-29T18:42:40Z",
+   "last_seen": "2026-11-30T02:30:00Z",
    "ai": false
   },
   {
-   "id": "b93fae2df36e",
-   "topic": "broncos",
-   "headline": "Broncos-Steelers on Black Friday: What We Learned from Pittsburgh's 27-5 win over Denver",
-   "outlet": "NFL.com",
-   "url": "https://www.nfl.com/news/broncos-steelers-on-black-friday-what-we-learned-from-pittsburgh-s-27-5-win-over-denver",
+   "id": "96f69f93735b",
+   "topic": "all-blacks",
+   "headline": "Jordie Barrett to captain All Blacks for first time against England",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/11/27/jordie-barrett-to-captain-all-blacks-for-first-time-against-england/",
    "paywalled": false,
-   "summary": "NFL.com's Nick Shook breaks down the Pittsburgh Steelers' win over the Denver Broncos on Black Friday.",
-   "importance": 4.1,
+   "summary": "All Blacks head coach Dave Rennie made six changes as he named his team to play England at Allianz Stadium in Twickenham on Sunday.",
+   "importance": 4.2,
    "outlets": [
-    "Behind the Steel Curtain",
-    "NFL.com"
+    "Rugbypass.com",
+    "1News"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-11-27T22:52:48Z",
-   "last_seen": "2026-11-28T11:00:00Z",
+   "first_seen": "2026-11-26T20:29:37Z",
+   "last_seen": "2026-11-28T23:06:54Z",
+   "ai": false
+  },
+  {
+   "id": "e9ccb8ea822e",
+   "topic": "arsenal",
+   "headline": "Arsenal's Mikel Arteta hails impact of 'phenomenal' Ezri Konsa",
+   "outlet": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50625979/arsenal-mikel-arteta-ezri-konsa",
+   "paywalled": false,
+   "summary": "Also reported as “‘Phenomenal’: Mikel Arteta makes Ezri Konsa admission as William Saliba Arsenal return delayed” (London Evening Standard).",
+   "importance": 4.2,
+   "outlets": [
+    "ESPN",
+    "London Evening Standard"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-11-28T22:32:50Z",
+   "last_seen": "2026-11-28T22:49:00Z",
+   "ai": false
+  },
+  {
+   "id": "a6da9f6bc4aa",
+   "topic": "arsenal",
+   "headline": "Mikel Arteta press conference: Arsenal vs Man City",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq36gjyze4djo",
+   "paywalled": false,
+   "summary": "Mikel Arteta press conference: Arsenal vs Man City",
+   "importance": 4.1,
+   "outlets": [
+    "Arsenal.com",
+    "BBC"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-11-27T15:32:48Z",
+   "last_seen": "2026-11-28T12:09:49Z",
    "ai": false
   },
   {
@@ -1432,57 +1376,147 @@
    "ai": false
   },
   {
-   "id": "c476fefc739a",
-   "topic": "broncos",
-   "headline": "NFL: Pittsburgh Steelers shock Denver Broncos 27-5 after Aaron Rodgers drama dominates build-up following Mike McCarthy claims",
-   "outlet": "Sky Sports",
-   "url": "https://www.skysports.com/nfl/news/13617341/nfl-pittsburgh-steelers-shock-denver-broncos-27-5-after-aaron-rodgers-drama-dominates-build-up-following-mike-mccarthy-claims",
+   "id": "21410d498e02",
+   "topic": "all-blacks",
+   "headline": "All Blacks wing Will Jordan ruled out of England test in London",
+   "outlet": "Stuff",
+   "url": "https://www.stuff.co.nz/sport/361063295/all-blacks-wing-will-jordan-ruled-out-england-test-london",
    "paywalled": false,
-   "summary": "The Pittsburgh Steelers stun the Denver Broncos 27-5 in their first game since releasing four-time MVP quarterback Aaron Rodgers following his remarkable comments regarding head coach Mike McCarthy; Rodgers had accused McCarthy of falling asleep in meetings",
+   "summary": "All Blacks outside back Will Jordan has been ruled out of the Nations Championship finals clash against England in London on Sunday (NZT) because of a recurring hamstring strain.",
    "importance": 4.0,
    "outlets": [
-    "Sky Sports",
-    "KDVR"
+    "All Blacks",
+    "Stuff"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-11-27T23:11:38Z",
-   "last_seen": "2026-11-28T03:33:37Z",
+   "first_seen": "2026-11-24T18:04:02Z",
+   "last_seen": "2026-11-24T23:33:19Z",
    "ai": false
   },
   {
-   "id": "a878588c056c",
-   "topic": "broncos",
-   "headline": "Jamar Cain, former Fresno State football coach currently with Denver Broncos, dies at 46",
-   "outlet": "ABC30 Fresno",
-   "url": "https://abc30.com/story/jamar-cain-former-fresno-state-football-coach-denver-broncos-dies-46/20103779/",
+   "id": "4f63d3a5060f",
+   "topic": "warriors",
+   "headline": "Sam Walker signs with PNG Chiefs for 2028 NRL season",
+   "outlet": "ABC News (AU)",
+   "url": "https://www.abc.net.au/news/2026-11-27/sam-walker-png-chiefs-sydney-roosters-nrl/107435422",
    "paywalled": false,
-   "summary": "Jamar Cain, a former defensive line coach for the Fresno State Bulldogs, died Monday at the age of 46.",
+   "summary": "PNG Chiefs have landed yet another big name with Queensland and Sydney Roosters halfback Sam Walker signing with the expansion club for the 2028 season.",
    "importance": 4.0,
    "outlets": [
-    "KMPH Fox 26",
-    "ABC30 Fresno"
+    "ABC News (AU)",
+    "ABC News & Headlines – Australian Broadcasting Corporation"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-11-30T20:25:40Z",
-   "last_seen": "2026-11-30T22:33:18Z",
+   "first_seen": "2026-11-27T03:46:08Z",
+   "last_seen": "2026-11-27T03:46:08Z",
    "ai": false
   },
   {
-   "id": "0dc32b85bd2b",
-   "topic": "bills",
-   "headline": "Buffalo Bills 13-10 Kansas City Chiefs: Tyler Bass hits 57-yard field goal in final seconds to snatch victory over NFL rivals",
-   "outlet": "Sky Sports",
-   "url": "https://www.skysports.com/nfl/news/13617052/buffalo-bills-13-10-kansas-city-chiefs-tyler-bass-hits-57-yard-field-goal-in-final-seconds-to-snatch-victory-over-nfl-rivals",
+   "id": "0fc59b51f986",
+   "topic": "warriors",
+   "headline": "NRL scraps All Stars game for 2027 preseason citing player burnout concerns",
+   "outlet": "ABC News (AU)",
+   "url": "https://www.abc.net.au/news/2026-11-26/nrl-scraps-all-stars-game-for-2027-preseason/107430180",
    "paywalled": false,
-   "summary": "Buffalo Bills beat rivals Kansas City Chiefs thanks to a 57-yard field goal from Tyler Bass; he also hit a 54-yard field goal to level the game with 12 minutes remaining",
+   "summary": "The NRL will not launch the 2027 season with the All Stars match, but the game could still be played if room can be found in rugby league's increasingly congested calendar.",
    "importance": 4.0,
    "outlets": [
-    "Sky Sports",
-    "Buffalo Rumblings"
+    "ABC News (AU)",
+    "ABC News & Headlines – Australian Broadcasting Corporation"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-11-27T04:36:00Z",
-   "last_seen": "2026-11-27T06:38:01Z",
+   "first_seen": "2026-11-26T02:55:14Z",
+   "last_seen": "2026-11-26T02:55:14Z",
+   "ai": false
+  },
+  {
+   "id": "ab3733226cf0",
+   "topic": "clippers",
+   "headline": "New Orleans Pelicans vs LA Clippers Nov 27, 2026 Game Summary",
+   "outlet": "NBA.com",
+   "url": "https://www.nba.com/game/nop-vs-lac-0022600073",
+   "paywalled": false,
+   "summary": "New Orleans Pelicans vs LA Clippers Nov 27, 2026 game result including recap, highlights and game information",
+   "importance": 4.0,
+   "outlets": [
+    "NBA.com",
+    "USA Today"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-11-27T08:00:00Z",
+   "last_seen": "2026-11-28T05:33:00Z",
+   "ai": false
+  },
+  {
+   "id": "cd6d2bdc3ace",
+   "topic": "broncos",
+   "headline": "Broncos' Sean Payton: J.K. Dobbins suspended one game for detrimental conduct",
+   "outlet": "ESPN",
+   "url": "https://www.espn.com/nfl/story/_/id/50586087/broncos-payton-says-rb-dobbins-suspended-one-game",
+   "paywalled": false,
+   "summary": "Also reported as “Broncos HC Sean Payton announces that the team has suspended RB J.K. Dobbins for one game” (Yahoo Sports).",
+   "importance": 4.0,
+   "outlets": [
+    "Yahoo Sports",
+    "ESPN"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-11-24T21:49:00Z",
+   "last_seen": "2026-11-24T21:59:50Z",
+   "ai": false
+  },
+  {
+   "id": "d30662e84601",
+   "topic": "fertility",
+   "headline": "Catholic takeover of 14 hospitals approved as IVF workaround announced",
+   "outlet": "ABC News (AU)",
+   "url": "https://www.abc.net.au/news/2026-11-25/continued-access-for-hunter-ivf-services/107423658",
+   "paywalled": false,
+   "summary": "The NSW government will support surgical theatre access for Hunter IVF patients to fill the threatened gap ahead of a proposed Catholic hospital takeover.",
+   "importance": 4.0,
+   "outlets": [
+    "ABC News (AU)",
+    "ABC News & Headlines – Australian Broadcasting Corporation"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-11-25T00:10:02Z",
+   "last_seen": "2026-11-25T00:10:02Z",
+   "ai": false
+  },
+  {
+   "id": "3febb0da48d9",
+   "topic": "film",
+   "headline": "What Sunrise On The Reaping's Box Office Means For The Future Of The Hunger Games",
+   "outlet": "SlashFilm",
+   "url": "https://www.slashfilm.com/2331232/sunrise-on-the-reaping-box-office-the-hunger-games-future-meaning/",
+   "paywalled": false,
+   "summary": "Sunrise on the Reaping continues to thrive at the box office. Does that mean more Hunger Games movies are imminent? It depends on another factor entirely.",
+   "importance": 4.0,
+   "outlets": [
+    "IMDb",
+    "SlashFilm"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-11-30T18:18:45Z",
+   "last_seen": "2026-11-30T23:15:07Z",
+   "ai": false
+  },
+  {
+   "id": "046568f4170b",
+   "topic": "film",
+   "headline": "Mike Plante, Sundance Film Festival Shorts Programmer, Dies at 56",
+   "outlet": "IndieWire",
+   "url": "https://www.indiewire.com/news/obituary/mike-plante-sundance-shorts-programmer-dead-at-56-1235230914/",
+   "paywalled": false,
+   "summary": "Mike Plante, Sundance Film Festival shorts programmer and filmmaker, had died after a brief illness. He was 56.",
+   "importance": 4.0,
+   "outlets": [
+    "Variety",
+    "IndieWire"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-11-24T21:30:08Z",
+   "last_seen": "2026-11-25T16:52:00Z",
    "ai": false
   }
  ]

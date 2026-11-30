@@ -1,53 +1,53 @@
 {
- "generated_at": "2026-11-30T22:56:08Z",
+ "generated_at": "2026-11-30T23:26:12Z",
  "items": [
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Congress strains to finish lame-duck business",
-   "outlet": "Politico",
-   "url": "https://www.politico.com/newsletters/inside-congress/2026/11/30/congress-strains-to-finish-lame-duck-business-01184710",
+   "headline": "Melania Trump covers the White House in blooms for Christmas — and there's a hologram tree",
+   "outlet": "AP News",
+   "url": "https://apnews.com/article/melania-trump-white-house-holiday-decor-christmas-fde461c90507a37757dc1c4a2fdb8b03",
    "importance": 8.1
   },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "'We can’t leave it for chance': Electoral Commission prepping for round two",
+   "headline": "Has El Niño peaked or are we still in for an extreme summer?",
    "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/11/30/we-cant-leave-it-for-chance-electoral-commission-prepping-for-round-two/",
+   "url": "https://www.1news.co.nz/2026/12/01/has-el-nino-peaked-or-are-we-still-in-for-an-extreme-summer/",
+   "importance": 7.7
+  },
+  {
+   "group": "Sport",
+   "topic": "Denver Broncos",
+   "headline": "Broncos DL coach Jamar Cain dies at age of 46",
+   "outlet": "NFL.com",
+   "url": "https://www.nfl.com/news/broncos-dl-coach-jamar-cain-dies-at-age-of-46",
+   "importance": 7.7
+  },
+  {
+   "group": "Technology",
+   "topic": "Technology & Innovation",
+   "headline": "Valve cancels its next Steam Next Fest amid a glut of AI-aided demos",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
    "importance": 7.7
   },
   {
    "group": "Film",
    "topic": "Film",
-   "headline": "Box Office: 'Hunger Games: Sunrise on the Reaping' to Beat 'Hexed'",
+   "headline": "Thanksgiving Box Office: ‘Focker In-Law’ and Disney’s ‘Hexed’ Vie for No. 2 Behind ‘Sunrise on the Reaping’",
    "outlet": "Variety",
-   "url": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-hunger-games-prequel-hexed-previews-1236958028/",
-   "importance": 7.5
-  },
-  {
-   "group": "Technology",
-   "topic": "Technology & Innovation",
-   "headline": "Google stock jumps amid plan to make Search a 'personal knowledge agent'",
-   "outlet": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/article/google-stock-jumps-amid-plan-to-make-search-a-personal-knowledge-agent-171646969.html",
-   "importance": 7.1
-  },
-  {
-   "group": "Sport",
-   "topic": "Denver Broncos",
-   "headline": "Jamar Cain: NFL's Denver Broncos 'shocked' by 'sudden' death of defensive line coach",
-   "outlet": "BBC",
-   "url": "https://www.bbc.com/sport/american-football/articles/crp3ed8qq32vo",
-   "importance": 6.0
+   "url": "https://variety.com/2026/film/box-office/thanksgiving-box-office-projections-sunrise-on-the-reaping-focker-in-law-disney-hexed-1236956070/",
+   "importance": 7.2
   },
   {
    "group": "Data Centres",
    "topic": "Data Centres",
    "headline": "Anthropic-backed data centre in Queensland put on pause",
-   "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "outlet": "ABC News (AU)",
    "url": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382",
-   "importance": 6.0
+   "importance": 6.9
   }
  ]
 }
