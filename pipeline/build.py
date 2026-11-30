@@ -561,15 +561,27 @@ def ai_call(prompt: str, cfg: dict) -> dict:
     if provider == "gemini" or (provider == "auto" and os.environ.get("GEMINI_API_KEY")):
         key = os.environ.get("GEMINI_API_KEY")
         if not key:
-            raise AIUnavailable("GEMINI_API_KEY not set")
-        model = s.get("gemini_model", "gemini-2.5-flash")
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
-        body = {"systemInstruction": {"parts": [{"text": SYSTEM}]},
-                "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}
-        raw = _post_json_retry(url, body, {})
-        text = raw["candidates"][0]["content"]["parts"][0]["text"]
-        return _parse_json(text)
+            raise AIUnavailable("GEMINI_API_KEY not set - add it under Settings > Secrets and variables > Actions")
+        models = [s.get("gemini_model", "gemini-flash-latest"), "gemini-flash-latest", "gemini-flash-lite-latest",
+                  "gemini-2.5-flash", "gemini-2.5-flash-lite"]
+        last = None
+        for model in dict.fromkeys(models):
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+            body = {"systemInstruction": {"parts": [{"text": SYSTEM}]},
+                    "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                    "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}
+            try:
+                raw = _post_json_retry(url, body, {"x-goog-api-key": key})
+                text = raw["candidates"][0]["content"]["parts"][0]["text"]
+                return _parse_json(text)
+            except AIUnavailable:
+                raise
+            except Exception as e:  # noqa: BLE001
+                last = e
+                log(f"   gemini {model} failed: {str(e)[:200]}")
+        raise RuntimeError(f"all Gemini models failed: {last}")
+    if provider == "auto" and not os.environ.get("GITHUB_TOKEN"):
+        raise AIUnavailable("no AI key configured")
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_MODELS_TOKEN")
     if not token:
         raise AIUnavailable("GITHUB_TOKEN not set")
@@ -590,6 +602,8 @@ def ai_call(prompt: str, cfg: dict) -> dict:
                                    {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
                                     "X-GitHub-Api-Version": "2022-11-28"})
             content = ((raw.get("choices") or [{}])[0].get("message") or {}).get("content") or ""
+            if raw.get("_not_json"):
+                raise AIUnavailable("GitHub Models returned no AI answer (service not available)")
             if not content.strip():
                 raise RuntimeError(f"empty reply: {json.dumps(raw)[:200]}")
             if attempts[0] != (endpoint, model, json_mode):
@@ -612,10 +626,12 @@ def _post_json_retry(url, body, headers, tries=3):
             try:
                 return json.loads(raw)
             except json.JSONDecodeError:
+                if raw.strip() == b"OK":
+                    return {"_not_json": True}
                 raise RuntimeError(f"non-JSON response ({len(raw)} bytes): {raw[:200]!r}")
         except urllib.error.HTTPError as e:
             detail = e.read()[:300].decode("utf-8", "ignore")
-            if e.code in (401, 403):
+            if e.code in (400, 401, 403) and "API key" in detail or e.code in (401, 403):
                 raise AIUnavailable(f"HTTP {e.code}: {detail}")
             if e.code == 429:
                 wait = int(e.headers.get("Retry-After", "0") or 0)
@@ -741,7 +757,7 @@ def build():
                         else:
                             v["duplicate_of"] = None
                         verdicts[need_idx[k - 1]] = v
-                time.sleep(4.5)  # stay under free-tier requests/minute
+                time.sleep(7)  # stay under free-tier requests/minute
             except AIUnavailable as e:
                 ai_ok = False
                 ai_errors.append(str(e)[:200])

@@ -5,10 +5,10 @@
     "max_per_topic": 5,
     "min_importance": 6,
     "candidates_per_topic": 8,
-    "ai_provider": "github",
+    "ai_provider": "auto",
     "ai_model": "openai/gpt-4.1-mini",
     "ai_fallback_model": "openai/gpt-4o-mini",
-    "gemini_model": "gemini-2.5-flash"
+    "gemini_model": "gemini-flash-latest"
   },
 
   "blocked_sources": [
