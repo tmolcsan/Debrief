@@ -1,5 +1,5 @@
 // Debrief service worker: app shell works offline; news data is always fetched fresh when online.
-const CACHE = "debrief-v1";
+const CACHE = "debrief-v2";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.json", "icons/icon-180.png", "icons/icon-192.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener("activate", (e) => {

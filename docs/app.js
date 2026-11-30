@@ -20,7 +20,7 @@
   const defaults = () => ({
     hidden: [], orderMode: "importance", strictness: "strict", maxPerTopic: 5,
     saved: [], learn: { topicOpen: {}, topicLess: {}, terms: {}, hiddenIds: [] },
-    lastVisit: null, lastPeriod: null, gh: { owner: "", repo: "", token: "" },
+    lastVisit: null, lastPeriod: null, collapsed: {}, gh: { owner: "", repo: "", token: "" },
   });
   let S = load();
   function load() {
@@ -180,7 +180,13 @@
 
     for (const g of groups) {
       const multi = g.topics.length > 1;
-      html += `<section class="group"><h2>${esc(g.name)}</h2>`;
+      const gKey = "g:" + g.name;
+      const nStories = g.topics.reduce((a, t) => a + t.stories.length, 0);
+      const gClosed = !!S.collapsed[gKey];
+      html += `<section class="group ${gClosed ? "closed" : ""}">
+        <h2><button class="fold" data-fold="${esc(gKey)}" aria-expanded="${!gClosed}">
+          <span>${esc(g.name)}</span><span class="fold-meta">${nStories ? `${nStories} ${nStories === 1 ? "story" : "stories"}` : "Quiet"}<i class="chev-d" aria-hidden="true"></i></span>
+        </button></h2><div class="fold-body">`;
       if (!multi) {
         const t = g.topics[0];
         html += t.stories.length ? t.stories.map((s) => (storyIndex[s.id] = s, storyHTML(s))).join("")
@@ -190,15 +196,36 @@
         const quiet = g.topics.filter((t) => !t.stories.length).map((t) => t.name);
         if (S.orderMode === "importance") withNews.sort((a, b) => b.stories[0].score - a.stories[0].score);
         for (const t of withNews) {
-          html += `<div class="subtopic">${esc(t.name)}</div>` + t.stories.map((s) => (storyIndex[s.id] = s, storyHTML(s))).join("");
+          const tKey = "t:" + t.id;
+          const tClosed = !!S.collapsed[tKey];
+          html += `<div class="sub ${tClosed ? "closed" : ""}">
+            <button class="fold subtopic" data-fold="${esc(tKey)}" aria-expanded="${!tClosed}">
+              <span>${esc(t.name)}</span><span class="fold-meta">${t.stories.length}<i class="chev-d" aria-hidden="true"></i></span>
+            </button><div class="fold-body">` +
+            t.stories.map((s) => (storyIndex[s.id] = s, storyHTML(s))).join("") + `</div></div>`;
         }
         if (!withNews.length) html += `<p class="nothing">Nothing significant reported in this period.</p>`;
         else if (quiet.length) html += `<p class="quiet">Nothing significant: ${esc(quiet.join(", "))}.</p>`;
       }
+      html += `</div>`;
       html += `</section>`;
     }
     if (!groups.length) html += `<p class="empty-state">All topics are hidden. Turn some on in Settings.</p>`;
+    const anyOpen = groups.some((g) => !S.collapsed["g:" + g.name]);
+    if (groups.length) html = html.replace('<div class="brief-meta">', `<div class="brief-meta"><button class="link-btn" id="foldAll">${anyOpen ? "Roll up all" : "Expand all"}</button>`);
     $app.innerHTML = html;
+    $app.querySelectorAll(".fold").forEach((b) => b.addEventListener("click", () => {
+      const k = b.dataset.fold, wrap = b.closest(".group, .sub");
+      const closed = wrap.classList.toggle("closed");
+      b.setAttribute("aria-expanded", String(!closed));
+      if (closed) S.collapsed[k] = 1; else delete S.collapsed[k];
+      save();
+    }));
+    const fa = document.getElementById("foldAll");
+    if (fa) fa.onclick = () => {
+      groups.forEach((g) => { if (anyOpen) S.collapsed["g:" + g.name] = 1; else delete S.collapsed["g:" + g.name]; });
+      save(); renderBriefing(period.id);
+    };
     $app.querySelectorAll(".seg button").forEach((b) => b.addEventListener("click", () => openBriefing(b.dataset.period)));
   }
 

@@ -67,7 +67,7 @@ JUNK = re.compile(r"(?<!\w)(how to watch|where to watch|live stream|streaming|tv
                   r"performance analysis|here[’']s what[’']s new|everything we know)(?!\w)", re.I)
 OUTLET_NAMES = {"rnz.co.nz": "RNZ", "1news.co.nz": "1News", "stuff.co.nz": "Stuff", "nzherald.co.nz": "NZ Herald",
                 "theguardian.com": "The Guardian", "bbc.co.uk": "BBC", "bbc.com": "BBC", "apnews.com": "AP News",
-                "newsroom.co.nz": "Newsroom", "thespinoff.co.nz": "The Spinoff"}
+                "newsroom.co.nz": "Newsroom", "thespinoff.co.nz": "The Spinoff", "abc.net.au": "ABC News (AU)"}
 
 
 def log(*a):
@@ -271,6 +271,7 @@ def parse_feed(xml_bytes: bytes, kind: str) -> list[dict]:
             outlet = (OUTLET_NAMES.get(outlet_dom) or outlet or
                       feed_title.split(" | ")[0].split(" - ")[0].strip() or outlet_dom)
             snippet = strip_tags(desc)[:600]
+        outlet = OUTLET_NAMES.get(outlet_dom) or re.split(r"\s+[–|-]\s+", outlet or "")[0].strip()
         out.append({
             "title": title, "url": link, "outlet": outlet or outlet_dom, "domain": outlet_dom or domain_of(link),
             "published": pub, "snippet": snippet, "rank": rank, "kind": kind, "related": related,
