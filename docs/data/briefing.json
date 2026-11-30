@@ -1,15 +1,11 @@
 {
- "generated_at": "2026-11-30T22:53:03Z",
+ "generated_at": "2026-11-30T22:56:08Z",
  "ai": {
-  "provider": "github",
+  "provider": "auto",
   "calls": 0,
-  "available": true,
+  "available": false,
   "errors": [
-   "all models failed: <urlopen error [Errno -2] Name or service not known>",
-   "all models failed: <urlopen error [Errno -2] Name or service not known>",
-   "all models failed: <urlopen error [Errno -2] Name or service not known>",
-   "all models failed: <urlopen error [Errno -2] Name or service not known>",
-   "all models failed: <urlopen error [Errno -2] Name or service not known>"
+   "GitHub Models returned no AI answer (service not available)"
   ]
  },
  "default_min_importance": 6,
@@ -158,13 +154,37 @@
  ],
  "stories": [
   {
+   "id": "068753f7a1b1",
+   "topic": "datacentres",
+   "headline": "Meridian invests in massive Southland data centre project",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/business/2784887/meridian-invests-in-massive-southland-data-centre-project",
+   "paywalled": false,
+   "summary": "Meridian Energy is investing around $55 million in Datagrid, the company behind a large 300MW data centre development in Southland.",
+   "importance": 8.5,
+   "outlets": [
+    "Dealroom",
+    "What’s On Invers",
+    "Kalkine",
+    "Chris Lynch Media",
+    "Reseller News",
+    "RNZ",
+    "The Southland App",
+    "The Southland Tribune"
+   ],
+   "n_outlets": 8,
+   "first_seen": "2026-11-25T19:56:27Z",
+   "last_seen": "2026-11-26T13:07:05Z",
+   "ai": false
+  },
+  {
    "id": "4f130febf9bc",
    "topic": "us-politics",
    "headline": "Congress strains to finish lame-duck business",
    "outlet": "Politico",
    "url": "https://www.politico.com/newsletters/inside-congress/2026/11/30/congress-strains-to-finish-lame-duck-business-01184710",
    "paywalled": false,
-   "summary": "Also reported as “Priorities for the lame duck congress?” (WHYY) and “History shows Trump's lame duck period could lead to major policy changes, clashes with Congress” (AOL.com).",
+   "summary": "Also reported as “Capitol agenda: Congress strains to finish lame-duck business” (Politico) and “The lame duck crunch” (Punchbowl News).",
    "importance": 8.1,
    "outlets": [
     "WHYY",
@@ -195,7 +215,7 @@
     "Stuff",
     "RNZ",
     "Newstalk ZB",
-    "The Post NZ"
+    "The Press"
    ],
    "n_outlets": 5,
    "first_seen": "2026-11-30T21:58:29Z",
@@ -293,13 +313,13 @@
    "outlet": "AP News",
    "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-443201f980dbeb3b5a81c2230861853b",
    "paywalled": false,
-   "summary": "Also reported as “Judge approves Fort Hood shooter's request for stay of execution” (USA Today) and “Hegseth Is Eager to Bring Back Firing Squads. In 1945, the Army Hid One.” (The New York Times).",
+   "summary": "Also reported as “Judge approves Fort Hood shooter's request for stay of execution” (USA Today) and “Judge Delays Execution of Fort Hood Shooter” (The New York Times).",
    "importance": 7.7,
    "outlets": [
     "AP News",
-    "The New York Times",
-    "The Guardian",
     "CNN",
+    "The New York Times",
+    "ABC News - Breaking News, Latest News and Videos",
     "USA Today"
    ],
    "n_outlets": 5,
@@ -314,43 +334,18 @@
    "outlet": "CBS News",
    "url": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/",
    "paywalled": false,
-   "summary": "Also reported as “The first skirmish over the Democrats’ future” (The Economist) and “Chuck Schumer Should Lead the Senate — And Then Leave It” (Rolling Stone).",
+   "summary": "Also reported as “Schumer, Van Hollen face off in Senate Democratic leadership vote Tuesday” (The Washington Post) and “Chuck Schumer Should Lead the Senate — And Then Leave It” (Rolling Stone).",
    "importance": 7.7,
    "outlets": [
     "CBS News",
     "The Washington Post",
-    "The Economist",
     "The Hill",
+    "The Economist",
     "Rolling Stone"
    ],
    "n_outlets": 5,
    "first_seen": "2026-11-30T19:56:47Z",
    "last_seen": "2026-11-30T19:56:47Z",
-   "ai": false
-  },
-  {
-   "id": "c31eb6c4e2dc",
-   "topic": "film",
-   "headline": "Box Office: 'Hunger Games: Sunrise on Reaping' Has Record Monday",
-   "outlet": "Deadline",
-   "url": "https://deadline.com/2026/11/box-office-hunger-games-sunrise-on-the-reaping-monday-1237231975/",
-   "paywalled": false,
-   "summary": "'The Hunger Games: Sunrise on the Reaping' hit a franchise Monday record of $12.88M, besting 'Catching Fire's $12.3M.",
-   "importance": 7.7,
-   "outlets": [
-    "SlashFilm",
-    "IMDb",
-    "Arise News",
-    "Forbes",
-    "CNBC",
-    "Variety",
-    "Deadline",
-    "The Hollywood Reporter",
-    "Collider"
-   ],
-   "n_outlets": 9,
-   "first_seen": "2026-11-24T15:25:00Z",
-   "last_seen": "2026-11-30T18:18:45Z",
    "ai": false
   },
   {
@@ -365,9 +360,9 @@
    "outlets": [
     "BBC",
     "CNN",
-    "KOMO",
     "The Seattle Times",
-    "USGS (.gov)"
+    "USGS (.gov)",
+    "KOMO"
    ],
    "n_outlets": 5,
    "first_seen": "2026-11-30T17:15:54Z",
@@ -393,6 +388,30 @@
    "n_outlets": 5,
    "first_seen": "2026-11-29T23:11:21Z",
    "last_seen": "2026-11-29T23:11:21Z",
+   "ai": false
+  },
+  {
+   "id": "78307f1f0468",
+   "topic": "film",
+   "headline": "Box Office: 'Hunger Games: Sunrise on the Reaping' to Beat 'Hexed'",
+   "outlet": "Variety",
+   "url": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-hunger-games-prequel-hexed-previews-1236958028/",
+   "paywalled": false,
+   "summary": "Lionsgate's \"Hunger Games\" prequel \"Sunrise on the Reaping\" continues to power the domestic box office, earning a leading $15.98 million on Tuesday.",
+   "importance": 7.5,
+   "outlets": [
+    "IMDb",
+    "SlashFilm",
+    "Arise News",
+    "Forbes",
+    "CNBC",
+    "Variety",
+    "Deadline",
+    "The Hollywood Reporter"
+   ],
+   "n_outlets": 8,
+   "first_seen": "2026-11-25T16:33:00Z",
+   "last_seen": "2026-11-30T19:49:10Z",
    "ai": false
   },
   {
@@ -422,7 +441,7 @@
    "outlet": "Politico",
    "url": "https://www.politico.com/news/2026/11/30/macron-trump-interfere-french-presidential-election-01185163",
    "paywalled": false,
-   "summary": "Also reported as “Macron Urges Trump: Stay Out of France's 2027 Presidential Election” (Yahoo) and “Macron Urges Trump to Stay Out of France's 2027 Election” (cwibc.co.id).",
+   "summary": "Also reported as “Macron warns Trump against interfering in election” (Breakingthenews.net) and “Macron Urges Trump: Stay Out of France's 2027 Presidential Election” (Yahoo).",
    "importance": 7.2,
    "outlets": [
     "Politico",
@@ -442,13 +461,13 @@
    "outlet": "AL.com",
    "url": "https://www.al.com/news/2026/11/long-awaited-showdown-over-alabamas-cruel-prisons-set-to-kick-off-in-federal-court.html",
    "paywalled": false,
-   "summary": "U.S. Attorney Phil Williams said the \"evidence was overwhelming\" in the federal case against Alabama.",
+   "summary": "Also reported as “DOJ, Alabama Department of Corrections reach settlement ahead of expected multi-week trial” (WSFA) and “US Department of Justice reaches settlement with Alabama Department of Corrections” (WHNT.com).",
    "importance": 7.2,
    "outlets": [
     "AL.com",
     "The Washington Post",
-    "WSFA",
     "WHNT.com",
+    "WSFA",
     "CBS News"
    ],
    "n_outlets": 5,
@@ -468,8 +487,8 @@
    "outlets": [
     "RNZ",
     "NZ Herald",
-    "Stuff",
     "The Post NZ",
+    "Stuff",
     "1News"
    ],
    "n_outlets": 5,
@@ -484,7 +503,7 @@
    "outlet": "USA Today",
    "url": "https://www.usatoday.com/story/news/state/texas/2026/11/30/ron-desantis-tommy-tuberville-split-on-gop-texans-leaving-blue-texas/93015862007/",
    "paywalled": false,
-   "summary": "Also reported as “They Fled Democratic States for Texas Before It Went Blue. Next Stop, Oklahoma?” (WSJ) and “Another Republican leader has a message for Texans following Democrats' election victories” (KHOU).",
+   "summary": "Also reported as “Mover’s Remorse: Conservatives Rethink Leaving California for Texas” (The New York Times) and “They Fled Democratic States for Texas Before It Went Blue. Next Stop, Oklahoma?” (WSJ).",
    "importance": 7.1,
    "outlets": [
     "USA Today",
@@ -509,10 +528,10 @@
    "importance": 7.1,
    "outlets": [
     "FOX Carolina News",
-    "The Guardian",
-    "Star Tribune",
     "KCRG",
-    "PBS"
+    "The Guardian",
+    "Bulletin of the Atomic Scientists",
+    "NPR"
    ],
    "n_outlets": 5,
    "first_seen": "2026-11-30T10:24:00Z",
@@ -568,7 +587,7 @@
    "outlet": "Forbes",
    "url": "https://www.forbes.com/sites/paultassi/2026/11/30/gta-6-will-have-sideways-expansion-not-just-gta-6-online/",
    "paywalled": false,
-   "summary": "Also reported as “GTA 6 Single Player DLC Officially Confirmed” (OpenCritic) and “Rockstar Plans Faster GTA 6 Content Expansions” (cwibc.co.id).",
+   "summary": "Also reported as “Rockstar Plans Faster GTA 6 Content Expansions” (cwibc.co.id) and “Liberty City may appear in GTA 6 as part of a major expansion.” (GameGPU).",
    "importance": 7.1,
    "outlets": [
     "Forbes",
@@ -580,6 +599,27 @@
    "n_outlets": 5,
    "first_seen": "2026-11-30T14:37:29Z",
    "last_seen": "2026-11-30T14:37:29Z",
+   "ai": false
+  },
+  {
+   "id": "4b8efe24d547",
+   "topic": "tech",
+   "headline": "AMD Zen 6 Medusa Point Naming Convention Leaked: Ryzen “AIR” 9 575 And Ryzen “AIR” 7 555 SKUs Surface Online",
+   "outlet": "Wccftech",
+   "url": "https://wccftech.com/amd-zen-6-medusa-point-naming-convention-leaked/",
+   "paywalled": false,
+   "summary": "AMD's CPU naming convention keeps getting weirder, and now the company appears to be transitioning from AI to AIR. AMD Ryzen AIR 9 575 and Ryzen AIR 7 555 Chips Appear Online, Likely Suggesting the New Naming Convention for Zen 6-Based Medusa Point CPUs While there's no official confirmation that AMD will unveil its Zen 6-based consumer CPU lineup at CES 2027, we are already getting some solid leaks from prominent…",
+   "importance": 7.1,
+   "outlets": [
+    "Wccftech",
+    "TechPowerUp",
+    "VideoCardz.com",
+    "OC3D",
+    "HotHardware"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-11-30T13:31:19Z",
+   "last_seen": "2026-11-30T13:31:19Z",
    "ai": false
   },
   {
@@ -625,45 +665,24 @@
    "ai": false
   },
   {
-   "id": "65f743f3e62a",
-   "topic": "datacentres",
-   "headline": "NZ energy firm Meridian invests in Datagrid",
-   "outlet": "Data Center Dynamics",
-   "url": "https://www.datacenterdynamics.com/en/news/nz-energy-firm-meridian-invests-in-datagrid/",
+   "id": "f2ac55dd16cd",
+   "topic": "tech",
+   "headline": "GTA VI just got a gigantic update with all kinds of fixes",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/entertainment/1046322/gta-6-update-november-30",
    "paywalled": false,
-   "summary": "Follows investment by Mercury over the summer",
+   "summary": "The patch notes are a long read.",
    "importance": 7.0,
    "outlets": [
-    "Data Center Dynamics",
-    "ET Datacenters",
-    "The Southland App",
-    "The Southland Tribune"
+    "The Verge",
+    "Mashable",
+    "Forbes",
+    "Digital Foundry",
+    "Kotaku"
    ],
-   "n_outlets": 4,
-   "first_seen": "2026-11-25T19:56:27Z",
-   "last_seen": "2026-11-26T12:13:47Z",
-   "ai": false
-  },
-  {
-   "id": "e46398a1c7ae",
-   "topic": "golf",
-   "headline": "The First Look: Tiger Woods' return to golf takes center stage at Hero World Challenge",
-   "outlet": "PGA Tour",
-   "url": "https://www.pgatour.com/article/news/the-first-look/2026/11/30/hero-world-challenge-storylines-preview-albany-tiger-woods-scottie-scheffler-field-tee-times-how-to-watch",
-   "paywalled": false,
-   "summary": "While there are plenty of the game’s best teeing it up at the 2026 edition of the Hero World Challenge, it’s tournament host Tiger Woods who is set to make the",
-   "importance": 6.9,
-   "outlets": [
-    "Golf Channel",
-    "PGA Tour",
-    "Today's Golfer",
-    "The Golfing Gazette",
-    "Golfweek",
-    "Golf News Net"
-   ],
-   "n_outlets": 6,
-   "first_seen": "2026-11-28T15:28:13Z",
-   "last_seen": "2026-11-30T19:56:21Z",
+   "n_outlets": 5,
+   "first_seen": "2026-11-30T13:40:28Z",
+   "last_seen": "2026-11-30T13:40:28Z",
    "ai": false
   },
   {
@@ -690,26 +709,26 @@
    "ai": false
   },
   {
-   "id": "0eea61720b57",
-   "topic": "arsenal",
-   "headline": "Who will be on the Arsenal touchline at Brentford after Arteta ban?",
-   "outlet": "London Evening Standard",
-   "url": "https://www.standard.co.uk/sport/football/mikel-arteta-arsenal-fc-touchline-ban-brentford-b1306980.html",
+   "id": "dca9995bb0ee",
+   "topic": "golf",
+   "headline": "Cameron Smith keen on PGA return following LIV collapse",
+   "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "url": "https://www.abc.net.au/news/2026-11-24/cameron-smith-pga-liv-golf-australia/107420594",
    "paywalled": false,
-   "summary": "Gunners boss won’t be in the dugout at Brentford after picking up his third yellow card of the season against Man City",
+   "summary": "Former British Open winner Cameron Smith has revealed a burning desire to return to the PGA Tour following the collapse of LIV Golf.",
    "importance": 6.7,
    "outlets": [
-    "Nigerian Voice",
-    "RealGM",
-    "The Independent",
-    "SABC Sport",
-    "RFI",
-    "Punch Newspapers",
-    "London Evening Standard"
+    "Yahoo Sports",
+    "Golfweek",
+    "Sky Sports",
+    "The Straits Times",
+    "AP News",
+    "AFP.com",
+    "ABC News & Headlines – Australian Broadcasting Corporation"
    ],
    "n_outlets": 7,
-   "first_seen": "2026-11-30T10:17:58Z",
-   "last_seen": "2026-11-30T17:05:00Z",
+   "first_seen": "2026-11-24T01:29:15Z",
+   "last_seen": "2026-11-24T21:28:17Z",
    "ai": false
   },
   {
@@ -755,48 +774,6 @@
    "ai": false
   },
   {
-   "id": "564e8a4d8366",
-   "topic": "film",
-   "headline": "'Hunger Games: Sunrise on the Reaping' Tops U.K., Ireland Box Office",
-   "outlet": "Variety",
-   "url": "https://variety.com/2026/film/box-office/the-hunger-games-sunrise-on-the-reaping-ramayana-uk-ireland-box-office-1236956785/",
-   "paywalled": false,
-   "summary": "'The Hunger Games: Sunrise on the Reaping' opens at No. 1 at the U.K. and Ireland box office as 'Ramayana' becomes the top Indian release ever.",
-   "importance": 6.4,
-   "outlets": [
-    "IMDb",
-    "Screen Daily",
-    "Variety",
-    "TheWrap",
-    "The Hollywood Reporter"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-11-24T08:25:00Z",
-   "last_seen": "2026-11-30T15:01:49Z",
-   "ai": false
-  },
-  {
-   "id": "384b66c814ef",
-   "topic": "tech",
-   "headline": "Dell’s premium XPS 13 just crashed to $499, and I can’t believe it’s this cheap",
-   "outlet": "Windows Central",
-   "url": "https://www.windowscentral.com/hardware/dell/i-cant-believe-the-incredible-dell-xps-13-is-just-usd499-for-cyber-monday-ive-found-the-best-deal-in-computing-this-weekend-but-you-must-be-quick",
-   "paywalled": false,
-   "summary": "Dell's new XPS 13 for 2026 is just $499 right now for Cyber Monday, which I'm pretty sure makes this the best deal in computing while stocks last!",
-   "importance": 6.3,
-   "outlets": [
-    "Windows Central",
-    "Tom's Hardware",
-    "PCMag",
-    "TechRadar",
-    "Yahoo Tech"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-11-29T13:19:50Z",
-   "last_seen": "2026-11-29T13:19:50Z",
-   "ai": false
-  },
-  {
    "id": "8d4bbbe56c20",
    "topic": "broncos",
    "headline": "Jamar Cain: NFL's Denver Broncos 'shocked' by 'sudden' death of defensive line coach",
@@ -817,26 +794,6 @@
    "ai": false
   },
   {
-   "id": "a64da4d10c8c",
-   "topic": "tech",
-   "headline": "Where To Get The Best, Fastest Motorcycle In ‘GTA 6’ To Outrun Cops",
-   "outlet": "Forbes",
-   "url": "https://www.forbes.com/sites/paultassi/2026/11/30/where-to-get-the-best-fastest-motorcycle-in-gta-6-to-outrun-cops/",
-   "paywalled": false,
-   "summary": "Also reported as “Where To Find Nagasaki Smokescreen Carbon RS In GTA 6—Fastest Motorcycles Location & Stats” (Insider Gaming) and “One Of GTA 6’s Coolest Motorcycles Is Free And Just Hanging Around” (GameSpot).",
-   "importance": 6.0,
-   "outlets": [
-    "Forbes",
-    "Mobalytics",
-    "GameSpot",
-    "Insider Gaming"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-11-30T15:11:40Z",
-   "last_seen": "2026-11-30T15:11:40Z",
-   "ai": false
-  },
-  {
    "id": "d09e022cfbfe",
    "topic": "datacentres",
    "headline": "Anthropic-backed data centre in Queensland put on pause",
@@ -854,6 +811,46 @@
    "n_outlets": 4,
    "first_seen": "2026-11-30T05:26:48Z",
    "last_seen": "2026-11-30T20:28:21Z",
+   "ai": false
+  },
+  {
+   "id": "564e8a4d8366",
+   "topic": "film",
+   "headline": "'Hunger Games: Sunrise on the Reaping' Tops U.K., Ireland Box Office",
+   "outlet": "Variety",
+   "url": "https://variety.com/2026/film/box-office/the-hunger-games-sunrise-on-the-reaping-ramayana-uk-ireland-box-office-1236956785/",
+   "paywalled": false,
+   "summary": "'The Hunger Games: Sunrise on the Reaping' opens at No. 1 at the U.K. and Ireland box office as 'Ramayana' becomes the top Indian release ever.",
+   "importance": 6.0,
+   "outlets": [
+    "Screen Daily",
+    "IMDb",
+    "Film-Book.com",
+    "Variety"
+   ],
+   "n_outlets": 4,
+   "first_seen": "2026-11-24T08:25:00Z",
+   "last_seen": "2026-11-30T18:09:45Z",
+   "ai": false
+  },
+  {
+   "id": "67ba68559642",
+   "topic": "film",
+   "headline": "Box Office: ‘Hexed’ Bombs with $32 Million, Continuing Disney’s Original Animation Struggles",
+   "outlet": "IndieWire",
+   "url": "https://www.indiewire.com/news/box-office/hexed-flops-disney-original-animation-struggles-1235231372/",
+   "paywalled": false,
+   "summary": "'Hexed' flops with $32 million over Thanksgiving. Why are Disney's original animated movies struggling?",
+   "importance": 6.0,
+   "outlets": [
+    "25YearsLaterSite.com",
+    "IGN",
+    "WSJ",
+    "IndieWire"
+   ],
+   "n_outlets": 4,
+   "first_seen": "2026-11-29T16:18:36Z",
+   "last_seen": "2026-11-30T15:17:27Z",
    "ai": false
   },
   {
@@ -878,65 +875,6 @@
    "ai": false
   },
   {
-   "id": "5260c26a7d21",
-   "topic": "datacentres",
-   "headline": "Australian state pauses Anthropic's big data centre application until 2027",
-   "outlet": "Reuters",
-   "url": "https://www.reuters.com/world/asia-pacific/australian-state-pauses-anthropics-big-data-centre-application-until-2027-2026-11-30/",
-   "paywalled": false,
-   "summary": "",
-   "importance": 5.9,
-   "outlets": [
-    "Myrtle Beach Sun News",
-    "Reuters",
-    "The Lufkin Daily News",
-    "Devdiscourse"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-11-30T08:14:15Z",
-   "last_seen": "2026-11-30T08:28:06Z",
-   "ai": false
-  },
-  {
-   "id": "673c014bea93",
-   "topic": "datacentres",
-   "headline": "Meridian takes US$30M stake in Datagrid",
-   "outlet": "Reseller News",
-   "url": "https://www.reseller.co.nz/article/4253409/meridian-takes-us30m-stake-in-datagrid.html",
-   "paywalled": false,
-   "summary": "Meridian Energy has invested US$30 million in Datagrid, giving it an 11.27 per cent equity stake in the company.",
-   "importance": 5.9,
-   "outlets": [
-    "Dealroom",
-    "What’s On Invers",
-    "Reseller News"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-11-25T22:33:03Z",
-   "last_seen": "2026-11-26T13:07:05Z",
-   "ai": false
-  },
-  {
-   "id": "8ea09020a69f",
-   "topic": "golf",
-   "headline": "Australian PGA Championship: Nicolai Von Dellingshausen wins DP World Tour opener",
-   "outlet": "BBC",
-   "url": "https://www.bbc.com/sport/golf/articles/cwlyl97y6yvyo",
-   "paywalled": false,
-   "summary": "Nicolai von Dellingshausen holds off a rally by Nicolai Hojgaard to win the Australian PGA Championship in Sydney.",
-   "importance": 5.8,
-   "outlets": [
-    "Golf Monthly",
-    "BBC",
-    "Sky Sports",
-    "Yahoo Sports"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-11-28T14:58:20Z",
-   "last_seen": "2026-11-29T14:47:38Z",
-   "ai": false
-  },
-  {
    "id": "c7df40672bd0",
    "topic": "datacentres",
    "headline": "GS Breaks Ground on Gigawatt-Scale AIDC in Donghae",
@@ -955,65 +893,6 @@
    "n_outlets": 5,
    "first_seen": "2026-11-28T03:27:56Z",
    "last_seen": "2026-11-30T02:15:00Z",
-   "ai": false
-  },
-  {
-   "id": "aa419f101059",
-   "topic": "film",
-   "headline": "Disney's Hexed Couldn't Eliminate Hunger Games At The Thanksgiving Box Office",
-   "outlet": "Polygon.com",
-   "url": "https://www.polygon.com/hexed-opening-weekend-box-office/",
-   "paywalled": false,
-   "summary": "Disney's latest animated movie did worse than the latest Hunger Games and even Focker In-Law over Thanksgiving",
-   "importance": 5.8,
-   "outlets": [
-    "Entertainment Weekly",
-    "Rotten Tomatoes",
-    "NBC News",
-    "Boxoffice Pro",
-    "Polygon.com"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-11-29T17:18:26Z",
-   "last_seen": "2026-11-30T00:50:33Z",
-   "ai": false
-  },
-  {
-   "id": "df53bc345f91",
-   "topic": "bills",
-   "headline": "Kansas City Chiefs face the Buffalo Bills on Thanksgiving | 'The NFL Report'",
-   "outlet": "NFL.com",
-   "url": "https://www.nfl.com/videos/chiefs-face-the-bills-on-thanksgiving-the-nfl-report",
-   "paywalled": false,
-   "summary": "The NFL Report predicts the Thanksgiving Day matchup between the Kansas City Chiefs and the Buffalo Bills.",
-   "importance": 5.5,
-   "outlets": [
-    "Buffalo Bills",
-    "NBC Sports",
-    "NFL.com",
-    "Buffalo Rumblings"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-11-24T20:38:54Z",
-   "last_seen": "2026-11-28T03:54:22Z",
-   "ai": false
-  },
-  {
-   "id": "068753f7a1b1",
-   "topic": "datacentres",
-   "headline": "Meridian invests in massive Southland data centre project",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/business/2784887/meridian-invests-in-massive-southland-data-centre-project",
-   "paywalled": false,
-   "summary": "Meridian Energy is investing around $55 million in Datagrid, the company behind a large 300MW data centre development in Southland.",
-   "importance": 5.5,
-   "outlets": [
-    "Chris Lynch Media",
-    "RNZ"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-11-25T20:44:39Z",
-   "last_seen": "2026-11-25T22:35:21Z",
    "ai": false
   },
   {
@@ -1053,13 +932,31 @@
    "ai": false
   },
   {
+   "id": "2b0b01cad428",
+   "topic": "datacentres",
+   "headline": "Second massive Microsoft data centre under construction at Westgate",
+   "outlet": "NZ Herald",
+   "url": "https://www.nzherald.co.nz/nz/second-massive-microsoft-data-centre-under-construction-at-westgate/N53O6KFOH2KDLZXYOIFEDSGIZQ/",
+   "paywalled": false,
+   "summary": "A tech giant is expanding its footprint in northwest Auckland. Video / Chris Keall",
+   "importance": 5.5,
+   "outlets": [
+    "B2B News",
+    "NZ Herald"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-11-24T16:00:00Z",
+   "last_seen": "2026-11-25T01:46:20Z",
+   "ai": false
+  },
+  {
    "id": "3c37e9f5f9ad",
    "topic": "nba",
    "headline": "Defending champ Knicks won't visit White House, sources say",
    "outlet": "ESPN",
    "url": "https://www.espn.com/nba/story/_/id/50646922/defending-champ-knicks-visit-white-house-sources-say",
    "paywalled": false,
-   "summary": "Also reported as “Knicks Won’t Visit White House In December After NBA Championship Win, Report Says” (Yahoo Sports) and “Knicks will not visit the White House after NBA title win, reports say” (Yahoo Sports).",
+   "summary": "Also reported as “Knicks Won’t Visit White House In December After NBA Championship Win, Report Says” (Yahoo Sports) and “NBA champion New York Knicks won’t visit White House, reports say” (NBC News).",
    "importance": 5.4,
    "outlets": [
     "NBC News",
@@ -1069,6 +966,25 @@
    "n_outlets": 3,
    "first_seen": "2026-11-30T19:27:31Z",
    "last_seen": "2026-11-30T20:59:24Z",
+   "ai": false
+  },
+  {
+   "id": "67aa832f6ded",
+   "topic": "nfl",
+   "headline": "Broncos defensive line coach Jamar Cain dies at 46",
+   "outlet": "ESPN",
+   "url": "https://www.espn.com/nfl/story/_/id/50646697/broncos-defensive-line-coach-jamar-cain-dies-46",
+   "paywalled": false,
+   "summary": "Also reported as “Broncos DL coach Jamar Cain dies at age of 46” (NFL.com).",
+   "importance": 5.3,
+   "outlets": [
+    "NFL.com",
+    "CBS Sports",
+    "ESPN"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-11-30T18:57:00Z",
+   "last_seen": "2026-11-30T19:18:54Z",
    "ai": false
   },
   {
@@ -1091,22 +1007,41 @@
    "ai": false
   },
   {
-   "id": "7527459ec404",
-   "topic": "all-blacks",
-   "headline": "England make five changes for All Blacks Nations Championship rematch",
-   "outlet": "ESPN",
-   "url": "https://www.espn.com/rugby/story/_/id/50593923/england-changes-all-blacks-rugby",
+   "id": "b57e86310781",
+   "topic": "golf",
+   "headline": "Nicolai von Dellingshausen wins Australian PGA Championship after coming through tense finish in Sydney",
+   "outlet": "Sky Sports",
+   "url": "https://www.skysports.com/golf/news/13617877/nicolai-von-dellingshausen-wins-australian-pga-championship-after-coming-through-tense-finish-in-sydney",
    "paywalled": false,
-   "summary": "Also reported as “England team: Steve Borthwick makes five changes for All Blacks rematch as rookie's form rewarded” (Planet Rugby) and “England vs New Zealand: Greg Fisilau starts as Steve Borthwick makes five changes for Nations Championship rematch” (Sky Sports).",
-   "importance": 4.9,
+   "summary": "Germanys Nicolai von Dellingshausen secured victory at the Australian PGA Championship for his second win on the DP World Tour; Von Dellingshausen also earned invite to US PGA Championship; Northern Irishman Tom McKibbin was tied in fifth place; Cameron Smith was eight shots back",
+   "importance": 5.2,
    "outlets": [
-    "Sky Sports",
-    "Planet Rugby",
-    "ESPN"
+    "roundtable.io",
+    "BBC",
+    "Sky Sports"
    ],
    "n_outlets": 3,
-   "first_seen": "2026-11-25T16:00:00Z",
-   "last_seen": "2026-11-26T07:51:31Z",
+   "first_seen": "2026-11-29T08:34:42Z",
+   "last_seen": "2026-11-29T21:02:37Z",
+   "ai": false
+  },
+  {
+   "id": "a070365af12b",
+   "topic": "film",
+   "headline": "Jogja-Netpac Asian Film Festival Opens With Lawrence Fajardo’s ‘Silenced Nights’ and a Call to Face Reality",
+   "outlet": "Variety",
+   "url": "https://variety.com/2026/film/festivals/jogja-netpac-festival-opens-lawrence-fajardo-silenced-nights-1236960014/",
+   "paywalled": false,
+   "summary": "The 21st Jogja-Netpac Asian Film Festival opened in Yogyakarta with 'Silenced Nights' and a call for festivals to face reality.",
+   "importance": 5.0,
+   "outlets": [
+    "Yahoo",
+    "Variety",
+    "www.wtyefm.com"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-11-28T08:00:00Z",
+   "last_seen": "2026-11-28T16:16:24Z",
    "ai": false
   },
   {
@@ -1129,41 +1064,98 @@
    "ai": false
   },
   {
-   "id": "d198b3f5ae50",
-   "topic": "bills",
-   "headline": "Bills’ Updated AFC Playoff Picture Outlook, No. 1 Seed Chances Entering Week 13",
-   "outlet": "Sports Illustrated",
-   "url": "https://www.si.com/nfl/bills/onsi/week-13-bills-updated-afc-playoff-picture-outlook-no-1-seed-chances",
+   "id": "1e1022767443",
+   "topic": "datacentres",
+   "headline": "Australian state delays data centre project",
+   "outlet": "nationwideradiojm.com",
+   "url": "https://nationwideradiojm.com/australian-state-delays-data-centre-project/",
    "paywalled": false,
-   "summary": "The Buffalo Bills' No. 1 seed chances have improved after their win over the Kansas City Chiefs and the Steelers' victory over the Denver Broncos.",
-   "importance": 4.8,
+   "summary": "In Australia, the state of Queensland has delayed the assessment of a proposed major data centre project that would have Anthropic as its anchor tenant. According to Reuters, the state government has directed a regional ‌council to pause its decision on the Western Downs Digital Park’s application for 60 business days. The government says it […]",
+   "importance": 4.9,
    "outlets": [
-    "Yahoo Sports",
-    "Buffalo Rumblings",
-    "Sports Illustrated"
+    "BGNES",
+    "Free Malaysia Today",
+    "nationwideradiojm.com"
    ],
    "n_outlets": 3,
-   "first_seen": "2026-11-28T20:10:00Z",
-   "last_seen": "2026-11-30T15:10:22Z",
+   "first_seen": "2026-11-30T13:46:20Z",
+   "last_seen": "2026-11-30T22:40:20Z",
    "ai": false
   },
   {
-   "id": "9052422f57c8",
+   "id": "046568f4170b",
    "topic": "film",
-   "headline": "Ramayana Box Office Collection Day 19: Film Becomes Ranbir Kapoor's All-Time Highest Grosser",
-   "outlet": "NDTV",
-   "url": "https://www.ndtv.com/entertainment/ramayana-box-office-collection-day-19-film-becomes-ranbir-kapoors-all-time-highest-grosser-12368473",
+   "headline": "Mike Plante, Sundance Film Festival Shorts Programmer, Dies at 56",
+   "outlet": "IndieWire",
+   "url": "https://www.indiewire.com/news/obituary/mike-plante-sundance-shorts-programmer-dead-at-56-1235230914/",
    "paywalled": false,
-   "summary": "Also reported as “'Ramayana' Box Office: Ranbir Kapoor, Yash’s Epic Beats 'Dhurandhar 2' to Become Highest-Grossing Indian Film Globally Without China” (IMDb) and “‘Ramayana: Rise of a Legend’ beats ‘Dhurandhar: The Revenge’ to become the highest-grossing Indian film a” (The Times of India).",
-   "importance": 4.8,
+   "summary": "Mike Plante, Sundance Film Festival shorts programmer and filmmaker, had died after a brief illness. He was 56.",
+   "importance": 4.9,
    "outlets": [
-    "IMDb",
-    "NDTV",
-    "The Times of India"
+    "Los Angeles Times",
+    "Variety",
+    "IndieWire"
    ],
    "n_outlets": 3,
-   "first_seen": "2026-11-24T01:09:02Z",
-   "last_seen": "2026-11-30T06:28:48Z",
+   "first_seen": "2026-11-24T21:30:08Z",
+   "last_seen": "2026-11-25T19:43:34Z",
+   "ai": false
+  },
+  {
+   "id": "6018f767a8d3",
+   "topic": "fertility",
+   "headline": "Wonder IVF Makes Its Mumbai Debut With Grand Inauguration In The Presence Of Malaika Arora",
+   "outlet": "ABP Live English",
+   "url": "https://news.abplive.com/brand-wire/wonder-ivf-makes-its-mumbai-debut-with-grand-inauguration-in-the-presence-of-malaika-arora-1877678",
+   "paywalled": false,
+   "summary": "Wonder IVF marks its Mumbai debut with Malaika Arora at the inauguration, outlining plans to expand its fertility healthcare network to 50 centres across India.",
+   "importance": 4.8,
+   "outlets": [
+    "The Economic Times",
+    "Times Now",
+    "ABP Live English"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-11-26T18:38:58Z",
+   "last_seen": "2026-11-30T08:49:45Z",
+   "ai": false
+  },
+  {
+   "id": "aa419f101059",
+   "topic": "film",
+   "headline": "Disney's Hexed Couldn't Eliminate Hunger Games At The Thanksgiving Box Office",
+   "outlet": "Polygon.com",
+   "url": "https://www.polygon.com/hexed-opening-weekend-box-office/",
+   "paywalled": false,
+   "summary": "Disney's latest animated movie did worse than the latest Hunger Games and even Focker In-Law over Thanksgiving",
+   "importance": 4.8,
+   "outlets": [
+    "Popped News",
+    "NBC News",
+    "Polygon.com"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-11-29T17:18:26Z",
+   "last_seen": "2026-11-30T09:00:00Z",
+   "ai": false
+  },
+  {
+   "id": "3338da6cb101",
+   "topic": "film",
+   "headline": "Weekend Box Office: HUNGER GAMES Takes Thanksgiving Over FOCKER and HEXED",
+   "outlet": "Boxoffice Pro",
+   "url": "https://www.boxofficepro.com/weekend-box-office-hunger-games-takes-thanksgiving-over-focker-and-hexed/",
+   "paywalled": false,
+   "summary": "Also reported as “Weekend Box Office: The Hunger Games Holds Strong Over Thanksgiving” (Rotten Tomatoes) and “‘The Hunger Games’ keeps on reaping and ‘Focker In-Law’ starts strong in slow Thanksgiving box office” (Entertainment Weekly).",
+   "importance": 4.7,
+   "outlets": [
+    "Entertainment Weekly",
+    "Rotten Tomatoes",
+    "Boxoffice Pro"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-11-29T19:17:15Z",
+   "last_seen": "2026-11-30T00:50:33Z",
    "ai": false
   },
   {
@@ -1186,39 +1178,21 @@
    "ai": false
   },
   {
-   "id": "2f3887baee03",
-   "topic": "all-blacks",
-   "headline": "Jordie Barrett named World Rugby Men's XV Player of the Year",
-   "outlet": "All Blacks",
-   "url": "https://www.allblacks.com/news/all-blacks/jordie-barrett-named-world-rugby-men-s-xv-player-of-the-year",
+   "id": "bea05c5f267d",
+   "topic": "arsenal",
+   "headline": "Transfer Talk: Do Arsenal need to sign an 'X-factor' attacker in the January transfer window?",
+   "outlet": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13618455/transfer-talk-do-arsenal-need-to-sign-an-x-factor-attacker-in-the-january-transfer-window",
    "paywalled": false,
-   "summary": "Jordie Barrett has been named World Rugby’s Men’s 15s Player of the Year, becoming the seventh All Black to receive the prestigious honour.",
+   "summary": "Speaking on the Transfer Talk podcast, Sam Tighe and Julien Laurens discuss Antonio Nusas rising stock and whether Arsenal should make a move during the winter window for the 21-year-old winger.",
    "importance": 4.5,
    "outlets": [
-    "1News",
-    "All Blacks"
+    "Sky Sports",
+    "Football London"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-11-30T12:28:36Z",
-   "last_seen": "2026-11-30T21:48:41Z",
-   "ai": false
-  },
-  {
-   "id": "d1748859b73d",
-   "topic": "all-blacks",
-   "headline": "England name side for third-place play-off",
-   "outlet": "All Blacks",
-   "url": "https://www.allblacks.com/news/england-name-side-for-third-place-play-off",
-   "paywalled": false,
-   "summary": "England have made five changes to their starting side for the Nations Championship third-place play-off against the All Blacks.",
-   "importance": 4.5,
-   "outlets": [
-    "All Blacks",
-    "RNZ"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-11-25T19:21:28Z",
-   "last_seen": "2026-11-30T18:31:29Z",
+   "first_seen": "2026-11-25T12:43:52Z",
+   "last_seen": "2026-11-30T17:04:12Z",
    "ai": false
   },
   {
@@ -1258,39 +1232,20 @@
    "ai": false
   },
   {
-   "id": "54e8d196f93e",
-   "topic": "film",
-   "headline": "‘Elsinore’ Star Andrew Scott To Receive Hammond Cinema Vanguard Award At Santa Barbara Film Festival",
-   "outlet": "Deadline",
-   "url": "https://deadline.com/2026/11/andrew-scott-hammond-cinema-vanguard-award-santa-barbara-1237235387/",
+   "id": "81bf278ff261",
+   "topic": "datacentres",
+   "headline": "He made millions selling his business. Now it’s your chance to ask him your questions",
+   "outlet": "Stuff",
+   "url": "https://www.stuff.co.nz/money/361065544/he-made-millions-selling-his-business-now-its-your-chance-ask-him-your-questions",
    "paywalled": false,
-   "summary": "Acclaimed actor Andrew Scott has been named to receive the Santa Barbara Film Festival's Hammond Cinema Vanguard Award for his performance in 'Elsinore'",
+   "summary": "Sean McCready helped build one of New Zealand’s largest media agencies.",
    "importance": 4.5,
    "outlets": [
-    "Mezha.net",
-    "Deadline"
+    "Stuff"
    ],
-   "n_outlets": 2,
-   "first_seen": "2026-11-30T20:45:00Z",
-   "last_seen": "2026-11-30T20:50:16Z",
-   "ai": false
-  },
-  {
-   "id": "339354290eaa",
-   "topic": "arsenal",
-   "headline": "Premier League: 10 things to look out for this weekend",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/football/2026/nov/27/premier-league-10-things-to-look-out-for-this-weekend",
-   "paywalled": false,
-   "summary": "Liam Delap can exploit Chelsea’s defensive woes while Senne Lammens is under pressure against Brentford",
-   "importance": 4.4,
-   "outlets": [
-    "The Guardian",
-    "TNT Sports"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-11-27T00:00:48Z",
-   "last_seen": "2026-11-30T08:00:33Z",
+   "n_outlets": 1,
+   "first_seen": "2026-11-30T20:36:23Z",
+   "last_seen": "2026-11-30T20:36:23Z",
    "ai": false
   },
   {
@@ -1300,7 +1255,7 @@
    "outlet": "ESPN",
    "url": "https://www.espn.com/nba/preview/_/gameId/401909335",
    "paywalled": false,
-   "summary": "Also reported as “New Orleans Pelicans vs LA Clippers Nov 27, 2026 NBA Blueprint” (NBA.com) and “New Orleans Pelicans vs LA Clippers Nov 27, 2026 Game - Scores, Stats & Highlights” (NBA.com).",
+   "summary": "Also reported as “Game Recap: Pelicans 105, Clippers 104 (Nov. 27)” (NBA.com) and “Game Recap: Warriors 105, Clippers 103 (Nov. 29)” (NBA.com).",
    "importance": 4.4,
    "outlets": [
     "NBA.com",
@@ -1318,15 +1273,34 @@
    "outlet": "Reuters",
    "url": "https://www.reuters.com/sports/basketball/gui-santos-buzzer-beater-lifts-warriors-past-clippers--flm-2026-11-30/",
    "paywalled": false,
-   "summary": "Also reported as “Thriller: Warriors’ Gui Santos hits buzzer-beater to defeat Clippers” (Santa Cruz Sentinel).",
+   "summary": "Also reported as “Yaxel Lendeborg dime sets up Gui Santos, Warriors for stunning buzzer-beater to top Clippers” (Yahoo Sports).",
    "importance": 4.4,
    "outlets": [
-    "Santa Cruz Sentinel",
-    "Reuters"
+    "Reuters",
+    "Yahoo Sports"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-11-30T04:17:00Z",
-   "last_seen": "2026-11-30T04:52:45Z",
+   "first_seen": "2026-11-30T03:59:00Z",
+   "last_seen": "2026-11-30T04:17:00Z",
+   "ai": false
+  },
+  {
+   "id": "8784a2d590d9",
+   "topic": "bills",
+   "headline": "Everything Buffalo Bills Have to Fear About Kansas City Chiefs in Week 12",
+   "outlet": "Sports Illustrated",
+   "url": "https://www.si.com/nfl/bills/onsi/week-12-everything-buffalo-bills-have-to-fear-about-kansas-city-chiefs",
+   "paywalled": false,
+   "summary": "There are three things specifically that the Buffalo Bills have to fear about the Kansas City Chiefs in Week 12.",
+   "importance": 4.4,
+   "outlets": [
+    "Buffalo Rumblings",
+    "Banged Up Bills",
+    "Sports Illustrated"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-11-25T00:30:00Z",
+   "last_seen": "2026-11-26T23:52:05Z",
    "ai": false
   },
   {
@@ -1348,13 +1322,32 @@
    "ai": false
   },
   {
-   "id": "766f92307758",
+   "id": "475a86d55a2c",
    "topic": "fertility",
-   "headline": "Monash IVF Group Reports FY26 Revenue of $269.5m, Flags FY27 Underlying NPAT Materially Below FY26 at 2026 AGM",
-   "outlet": "Kalkine",
-   "url": "https://kalkine.com.au/news/announcements/monash-ivf-group-reports-fy26-revenue-of-2695m-flags-fy27-underlying-npat-materially-below-fy26-at-2026-agm",
+   "headline": "Frontiers in Science: Fertility technology alone won’t reverse global fertility decline, experts warn",
+   "outlet": "Frontiers",
+   "url": "https://www.frontiersin.org/news/2026/11/24/frontiers-in-science-fertility-technology-alone-wont-reverse-global-fertility-decline-experts-warn",
    "paywalled": false,
-   "summary": "Also reported as “Monash IVF Group 2026 AGM Presentation” (TipRanks) and “Monash IVF Group Announces FY26 Revenue of $269.5M, Projects Significant Drop in FY27 Underlying NPAT at 2026 AGM” (Kalkine Media).",
+   "summary": "International review finds that systemic social, economic, biological, and environmental barriers affecting both women and men must be tackled to help people wh",
+   "importance": 4.4,
+   "outlets": [
+    "FemTech World",
+    "Wisevoter",
+    "Frontiers"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-11-24T17:52:18Z",
+   "last_seen": "2026-11-26T09:04:52Z",
+   "ai": false
+  },
+  {
+   "id": "e3ad81aa5bed",
+   "topic": "fertility",
+   "headline": "Monash IVF Group Announces FY26 Revenue of $269.5M, Projects Significant Drop in FY27 Underlying NPAT at 2026 AGM",
+   "outlet": "Kalkine Media",
+   "url": "https://kalkinemedia.com/au/news/announcements/monash-ivf-group-announces-fy26-revenue-of-2695m-projects-significant-drop-in-fy27-underlying-npat-at-2026-agm",
+   "paywalled": false,
+   "summary": "Also reported as “Monash IVF Group 2026 AGM Presentation” (TipRanks) and “Monash IVF Group Reports FY26 Revenue of $269.5m at 2026 Annual General Meeting” (Kalkine).",
    "importance": 4.4,
    "outlets": [
     "TipRanks",
@@ -1367,21 +1360,21 @@
    "ai": false
   },
   {
-   "id": "358c86d90702",
+   "id": "c193e788ef36",
    "topic": "film",
-   "headline": "Sebastian Stan: Thunderbolts Was Success Despite Box Office, Had Nuance",
-   "outlet": "Variety",
-   "url": "https://variety.com/2026/film/news/sebastian-stan-thunderbolts-marvel-success-box-office-1236959632/",
+   "headline": "‘House Of The Wind’ wins top prize at Marrakech film festival",
+   "outlet": "Screen Daily",
+   "url": "https://www.screendaily.com/news/house-of-the-wind-wins-top-prize-at-marrakech-film-festival/5222878.article",
    "paywalled": false,
-   "summary": "Sebastian Stan says 'Thunderbolts' had more 'nuance' than recent Marvel movies and was a success despite its disappointing box office.",
+   "summary": "The Cameroonian film is about a woman trying to convince her children to move home from abroad.",
    "importance": 4.4,
    "outlets": [
-    "IMDb",
-    "Variety"
+    "Screen Daily",
+    "DNE Africa"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-11-27T18:03:00Z",
-   "last_seen": "2026-11-30T07:13:21Z",
+   "first_seen": "2026-11-28T21:05:32Z",
+   "last_seen": "2026-11-30T09:39:41Z",
    "ai": false
   },
   {
@@ -1400,83 +1393,6 @@
    "n_outlets": 2,
    "first_seen": "2026-11-27T02:04:49Z",
    "last_seen": "2026-11-29T20:36:51Z",
-   "ai": false
-  },
-  {
-   "id": "96f69f93735b",
-   "topic": "all-blacks",
-   "headline": "Jordie Barrett to captain All Blacks for first time against England",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/11/27/jordie-barrett-to-captain-all-blacks-for-first-time-against-england/",
-   "paywalled": false,
-   "summary": "All Blacks head coach Dave Rennie made six changes as he named his team to play England at Allianz Stadium in Twickenham on Sunday.",
-   "importance": 4.2,
-   "outlets": [
-    "Rugbypass.com",
-    "1News"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-11-26T20:29:37Z",
-   "last_seen": "2026-11-28T23:06:54Z",
-   "ai": false
-  },
-  {
-   "id": "e9ccb8ea822e",
-   "topic": "arsenal",
-   "headline": "Arsenal's Mikel Arteta hails impact of 'phenomenal' Ezri Konsa",
-   "outlet": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50625979/arsenal-mikel-arteta-ezri-konsa",
-   "paywalled": false,
-   "summary": "Also reported as “‘Phenomenal’: Mikel Arteta makes Ezri Konsa admission as William Saliba Arsenal return delayed” (London Evening Standard).",
-   "importance": 4.2,
-   "outlets": [
-    "ESPN",
-    "London Evening Standard"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-11-28T22:32:50Z",
-   "last_seen": "2026-11-28T22:49:00Z",
-   "ai": false
-  },
-  {
-   "id": "f540a185150f",
-   "topic": "bills",
-   "headline": "Kansas City Chiefs vs. Buffalo Bills: Game Highlight",
-   "outlet": "ESPN",
-   "url": "https://www.espn.com/video/clip/_/id/50609218",
-   "paywalled": false,
-   "summary": "Also reported as “Kansas City Chiefs 10 - Buffalo Bills 13: Final score, results, recap, box score, stats” (Yahoo Sports) and “Bills 13, Chiefs 10 | Final Score, recap + highlights” (Buffalo Bills).",
-   "importance": 4.2,
-   "outlets": [
-    "Yahoo Sports",
-    "PFF",
-    "Sky Sports",
-    "Buffalo Bills",
-    "ESPN",
-    "NFL.com",
-    "Buffalo Rumblings"
-   ],
-   "n_outlets": 7,
-   "first_seen": "2026-11-27T01:20:00Z",
-   "last_seen": "2026-11-30T14:30:47Z",
-   "ai": false
-  },
-  {
-   "id": "a6da9f6bc4aa",
-   "topic": "arsenal",
-   "headline": "Mikel Arteta press conference: Arsenal vs Man City",
-   "outlet": "BBC",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq36gjyze4djo",
-   "paywalled": false,
-   "summary": "Mikel Arteta press conference: Arsenal vs Man City",
-   "importance": 4.1,
-   "outlets": [
-    "Arsenal.com",
-    "BBC"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-11-27T15:32:48Z",
-   "last_seen": "2026-11-28T12:09:49Z",
    "ai": false
   },
   {
@@ -1552,57 +1468,21 @@
    "ai": false
   },
   {
-   "id": "a4d83844556c",
+   "id": "0dc32b85bd2b",
    "topic": "bills",
-   "headline": "Buffalo Bills' best plays vs. Kansas City Chiefs on Thanksgiving Day | Week 12",
-   "outlet": "NFL.com",
-   "url": "https://www.nfl.com/videos/bills-best-plays-vs-chiefs-on-thanksgiving-day-week-12",
+   "headline": "Buffalo Bills 13-10 Kansas City Chiefs: Tyler Bass hits 57-yard field goal in final seconds to snatch victory over NFL rivals",
+   "outlet": "Sky Sports",
+   "url": "https://www.skysports.com/nfl/news/13617052/buffalo-bills-13-10-kansas-city-chiefs-tyler-bass-hits-57-yard-field-goal-in-final-seconds-to-snatch-victory-over-nfl-rivals",
    "paywalled": false,
-   "summary": "Watch the Buffalo Bills' best plays vs. the Kansas City Chiefs on Thanksgiving Day in Week 12 of the 2026 NFL season.",
+   "summary": "Buffalo Bills beat rivals Kansas City Chiefs thanks to a 57-yard field goal from Tyler Bass; he also hit a 54-yard field goal to level the game with 12 minutes remaining",
    "importance": 4.0,
    "outlets": [
-    "NFL.com",
+    "Sky Sports",
     "Buffalo Rumblings"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-11-27T00:00:00Z",
-   "last_seen": "2026-11-27T05:52:36Z",
-   "ai": false
-  },
-  {
-   "id": "e479da3eb8c0",
-   "topic": "film",
-   "headline": "Avengers: Doomsday has brought with it more ‘Marvel homework’ than ever. That’s just as it should be",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/film/2026/nov/27/avengers-doomsday-marvel-homework",
-   "paywalled": false,
-   "summary": "Working out where returning hero Steve Rogers has been is only one of the multiversal puzzles fans must now get their heads around – which is catnip for the connoisseurs",
-   "importance": 4.0,
-   "outlets": [
-    "The Guardian",
-    "SlashFilm"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-11-24T20:00:00Z",
-   "last_seen": "2026-11-27T12:25:54Z",
-   "ai": false
-  },
-  {
-   "id": "046568f4170b",
-   "topic": "film",
-   "headline": "Mike Plante, Sundance Film Festival Shorts Programmer, Dies at 56",
-   "outlet": "IndieWire",
-   "url": "https://www.indiewire.com/news/obituary/mike-plante-sundance-shorts-programmer-dead-at-56-1235230914/",
-   "paywalled": false,
-   "summary": "Mike Plante, Sundance Film Festival shorts programmer and filmmaker, had died after a brief illness. He was 56.",
-   "importance": 4.0,
-   "outlets": [
-    "Variety",
-    "IndieWire"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-11-24T21:30:08Z",
-   "last_seen": "2026-11-25T16:52:00Z",
+   "first_seen": "2026-11-27T04:36:00Z",
+   "last_seen": "2026-11-27T06:38:01Z",
    "ai": false
   }
  ]

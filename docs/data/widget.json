@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T22:53:03Z",
+ "generated_at": "2026-11-30T22:56:08Z",
  "items": [
   {
    "group": "US Politics",
@@ -20,10 +20,10 @@
   {
    "group": "Film",
    "topic": "Film",
-   "headline": "Box Office: 'Hunger Games: Sunrise on Reaping' Has Record Monday",
-   "outlet": "Deadline",
-   "url": "https://deadline.com/2026/11/box-office-hunger-games-sunrise-on-the-reaping-monday-1237231975/",
-   "importance": 7.7
+   "headline": "Box Office: 'Hunger Games: Sunrise on the Reaping' to Beat 'Hexed'",
+   "outlet": "Variety",
+   "url": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-hunger-games-prequel-hexed-previews-1236958028/",
+   "importance": 7.5
   },
   {
    "group": "Technology",
@@ -35,11 +35,11 @@
   },
   {
    "group": "Sport",
-   "topic": "Arsenal",
-   "headline": "Who will be on the Arsenal touchline at Brentford after Arteta ban?",
-   "outlet": "London Evening Standard",
-   "url": "https://www.standard.co.uk/sport/football/mikel-arteta-arsenal-fc-touchline-ban-brentford-b1306980.html",
-   "importance": 6.7
+   "topic": "Denver Broncos",
+   "headline": "Jamar Cain: NFL's Denver Broncos 'shocked' by 'sudden' death of defensive line coach",
+   "outlet": "BBC",
+   "url": "https://www.bbc.com/sport/american-football/articles/crp3ed8qq32vo",
+   "importance": 6.0
   },
   {
    "group": "Data Centres",
