@@ -60,10 +60,11 @@ report reports reported first one two three year years day days week weeks get g
 """.split())
 
 
-JUNK = re.compile(r"\b(how to watch|where to watch|live stream|streaming|tv channel|what time|kick-?off time|highlights?|"
+JUNK = re.compile(r"(?<!\w)(how to watch|where to watch|live stream|streaming|tv channel|what time|kick-?off time|highlights?|"
                   r"preview|prediction|predictions|odds|betting|best bets?|picks|tickets|free games|deals?|discount|"
                   r"review:|quiz|horoscope|player ratings|ratings:|live updates?|live:|live blog|as it happened|"
-                  r"podcast|newsletter|sponsored|photos:|in pictures|watch:|video:)\b", re.I)
+                  r"podcast|newsletter|sponsored|photos:|in pictures|watch:|video:|can[’']t-miss play|patch notes|"
+                  r"performance analysis|here[’']s what[’']s new|everything we know)(?!\w)", re.I)
 OUTLET_NAMES = {"rnz.co.nz": "RNZ", "1news.co.nz": "1News", "stuff.co.nz": "Stuff", "nzherald.co.nz": "NZ Herald",
                 "theguardian.com": "The Guardian", "bbc.co.uk": "BBC", "bbc.com": "BBC", "apnews.com": "AP News",
                 "newsroom.co.nz": "Newsroom", "thespinoff.co.nz": "The Spinoff"}
@@ -93,7 +94,7 @@ _POST_OPENER = urllib.request.build_opener(_NoRedirect)
 
 def http_post(url: str, data: bytes, headers: dict, timeout: int = 60) -> bytes:
     """POST that re-sends the body on redirects (urllib would silently turn it into a GET)."""
-    h = {"User-Agent": UA}
+    h = {"User-Agent": "debrief-news-bot/1.0 (+github actions)"}
     h.update(headers)
     for _ in range(4):
         req = urllib.request.Request(url, data=data, headers=h, method="POST")
@@ -103,6 +104,7 @@ def http_post(url: str, data: bytes, headers: dict, timeout: int = 60) -> bytes:
         except urllib.error.HTTPError as e:
             if e.code in (301, 302, 303, 307, 308) and e.headers.get("Location"):
                 url = urllib.parse.urljoin(url, e.headers["Location"])
+                log(f"   redirected to {url[:100]}")
                 continue
             raise
     raise RuntimeError("too many redirects")
@@ -186,6 +188,8 @@ def similarity(a: set[str], b: set[str]) -> float:
     if inter < 2:
         return 0.0
     jacc = inter / len(a | b)
+    if inter == 2:
+        return jacc
     overlap = inter / min(len(a), len(b))
     # overlap coefficient catches "short headline vs long headline" variants of one story
     return max(jacc, overlap * 0.85 if inter >= 3 else overlap * 0.6)
@@ -383,7 +387,7 @@ def pick_representative(c: dict, topic: dict, cfg: dict) -> dict:
 def heuristic_score(c: dict, topic: dict, cfg: dict) -> float:
     n = len(c["outlets"])
     preferred = topic.get("preferred_sources", []) + cfg.get("preferred_sources", [])
-    s = 3.5 + 1.6 * math.log2(max(n, 1))
+    s = 2.5 + 1.5 * math.log2(max(n, 1))
     if c["best_top_rank"] <= 10:
         s += 1.2
     elif c["best_top_rank"] <= 25:
@@ -570,26 +574,32 @@ def ai_call(prompt: str, cfg: dict) -> dict:
     if not token:
         raise AIUnavailable("GITHUB_TOKEN not set")
     last = None
-    attempts = [(s.get("ai_model", "openai/gpt-4.1-mini"), True), (s.get("ai_model", "openai/gpt-4.1-mini"), False),
-                (s.get("ai_fallback_model", "openai/gpt-4o-mini"), False)]
-    for model, json_mode in attempts:
+    new_ep = "https://models.github.ai/inference/chat/completions"
+    old_ep = "https://models.inference.ai.azure.com/chat/completions"  # earlier GitHub Models address
+    m1 = s.get("ai_model", "openai/gpt-4.1-mini")
+    m2 = s.get("ai_fallback_model", "openai/gpt-4o-mini")
+    attempts = [(new_ep, m1, True), (new_ep, m1, False), (new_ep, m2, False),
+                (old_ep, m1.split("/")[-1], False), (old_ep, m2.split("/")[-1], False)]
+    for endpoint, model, json_mode in attempts:
         body = {"model": model, "temperature": 0.2, "max_tokens": 2500,
                 "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}]}
         if json_mode:
             body["response_format"] = {"type": "json_object"}
         try:
-            raw = _post_json_retry("https://models.github.ai/inference/chat/completions", body,
+            raw = _post_json_retry(endpoint, body,
                                    {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
                                     "X-GitHub-Api-Version": "2022-11-28"})
             content = ((raw.get("choices") or [{}])[0].get("message") or {}).get("content") or ""
             if not content.strip():
                 raise RuntimeError(f"empty reply: {json.dumps(raw)[:200]}")
+            if attempts[0] != (endpoint, model, json_mode):
+                log(f"   AI OK via {endpoint.split('/')[2]} {model}")
             return _parse_json(content)
         except AIUnavailable:
             raise
         except Exception as e:  # noqa: BLE001
             last = e
-            log(f"   model {model} failed: {e}")
+            log(f"   model {model} @ {endpoint.split('/')[2]} failed: {str(e)[:200]}")
     raise RuntimeError(f"all models failed: {last}")
 
 
