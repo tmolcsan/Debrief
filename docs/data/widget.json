@@ -1,45 +1,45 @@
 {
- "generated_at": "2026-11-30T22:50:47Z",
+ "generated_at": "2026-11-30T22:53:03Z",
  "items": [
+  {
+   "group": "US Politics",
+   "topic": "US Politics",
+   "headline": "Congress strains to finish lame-duck business",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/newsletters/inside-congress/2026/11/30/congress-strains-to-finish-lame-duck-business-01184710",
+   "importance": 8.1
+  },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
    "headline": "'We can’t leave it for chance': Electoral Commission prepping for round two",
    "outlet": "1News",
    "url": "https://www.1news.co.nz/2026/11/30/we-cant-leave-it-for-chance-electoral-commission-prepping-for-round-two/",
-   "importance": 8.5
-  },
-  {
-   "group": "Sport",
-   "topic": "Denver Broncos",
-   "headline": "Broncos DL coach Jamar Cain dies at age of 46",
-   "outlet": "NFL.com",
-   "url": "https://www.nfl.com/news/broncos-dl-coach-jamar-cain-dies-at-age-of-46",
-   "importance": 8.5
-  },
-  {
-   "group": "US Politics",
-   "topic": "US Politics",
-   "headline": "Melania Trump covers the White House in blooms for Christmas — and there's a hologram tree",
-   "outlet": "AP News",
-   "url": "https://apnews.com/article/melania-trump-white-house-holiday-decor-christmas-fde461c90507a37757dc1c4a2fdb8b03",
-   "importance": 8.5
-  },
-  {
-   "group": "Technology",
-   "topic": "Technology & Innovation",
-   "headline": "Google backtracks on controversial AI training policy",
-   "outlet": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-   "importance": 8.5
+   "importance": 7.7
   },
   {
    "group": "Film",
    "topic": "Film",
-   "headline": "'Hunger Games: Sunrise on the Reaping' Tops U.K., Ireland Box Office",
-   "outlet": "Variety",
-   "url": "https://variety.com/2026/film/box-office/the-hunger-games-sunrise-on-the-reaping-ramayana-uk-ireland-box-office-1236956785/",
-   "importance": 8.5
+   "headline": "Box Office: 'Hunger Games: Sunrise on Reaping' Has Record Monday",
+   "outlet": "Deadline",
+   "url": "https://deadline.com/2026/11/box-office-hunger-games-sunrise-on-the-reaping-monday-1237231975/",
+   "importance": 7.7
+  },
+  {
+   "group": "Technology",
+   "topic": "Technology & Innovation",
+   "headline": "Google stock jumps amid plan to make Search a 'personal knowledge agent'",
+   "outlet": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/google-stock-jumps-amid-plan-to-make-search-a-personal-knowledge-agent-171646969.html",
+   "importance": 7.1
+  },
+  {
+   "group": "Sport",
+   "topic": "Arsenal",
+   "headline": "Who will be on the Arsenal touchline at Brentford after Arteta ban?",
+   "outlet": "London Evening Standard",
+   "url": "https://www.standard.co.uk/sport/football/mikel-arteta-arsenal-fc-touchline-ban-brentford-b1306980.html",
+   "importance": 6.7
   },
   {
    "group": "Data Centres",
@@ -47,7 +47,7 @@
    "headline": "Anthropic-backed data centre in Queensland put on pause",
    "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
    "url": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382",
-   "importance": 7.2
+   "importance": 6.0
   }
  ]
 }
