@@ -4,7 +4,7 @@
 // tap elsewhere on the widget to open the full Debrief app.
 //
 // ONLY CHANGE THIS LINE - your Debrief web address (ending with a slash):
-const APP_URL = "https://YOUR-GITHUB-USERNAME.github.io/debrief/";
+const APP_URL = "https://tmolcsan.github.io/Debrief/";
 
 const C = {
   bg: new Color("#FAF8F4"), ink: new Color("#1C1C1E"), ink2: new Color("#4A4A4F"),
