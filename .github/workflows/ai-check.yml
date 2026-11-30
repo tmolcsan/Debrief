@@ -1,0 +1,31 @@
+name: AI check (temporary diagnostic)
+on:
+  push:
+    paths: [".github/workflows/ai-check.yml"]
+  workflow_dispatch: {}
+permissions:
+  models: read
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: curl GitHub Models
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for H in "" "-H Accept:application/vnd.github+json"; do
+            curl -sS -i -X POST https://models.github.ai/inference/chat/completions \
+              -H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" $H \
+              -d '{"model":"openai/gpt-4.1-mini","messages":[{"role":"user","content":"Say hi"}]}' | head -c 1200; echo; echo ----
+          done
+          python3 - <<'PY'
+          import os, json, urllib.request
+          req = urllib.request.Request("https://models.github.ai/inference/chat/completions",
+              data=json.dumps({"model":"openai/gpt-4.1-mini","messages":[{"role":"user","content":"Say hi"}]}).encode(),
+              headers={"Authorization":"Bearer "+os.environ["GITHUB_TOKEN"],"Content-Type":"application/json"}, method="POST")
+          try:
+              r = urllib.request.urlopen(req, timeout=30); print("PY", r.status, dict(r.headers), r.read()[:500])
+          except Exception as e:
+              print("PY ERR", e, getattr(e, "read", lambda: b"")()[:500])
+          PY
