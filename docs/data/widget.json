@@ -1,53 +1,45 @@
 {
- "generated_at": "2026-11-30T23:26:12Z",
+ "generated_at": "2026-12-01T11:14:10Z",
  "items": [
+  {
+   "group": "Sport",
+   "topic": "Denver Broncos",
+   "headline": "Jamar Cain: NFL's Denver Broncos 'shocked' by 'sudden' death of defensive line coach",
+   "outlet": "BBC",
+   "url": "https://www.bbc.com/sport/american-football/articles/crp3ed8qq32vo",
+   "importance": 7.7
+  },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Melania Trump covers the White House in blooms for Christmas — and there's a hologram tree",
-   "outlet": "AP News",
-   "url": "https://apnews.com/article/melania-trump-white-house-holiday-decor-christmas-fde461c90507a37757dc1c4a2fdb8b03",
-   "importance": 8.1
+   "headline": "US judge pauses planned firing squad execution of Fort Hood attacker",
+   "outlet": "BBC",
+   "url": "https://www.bbc.com/news/articles/cw30gv1myq3vo",
+   "importance": 7.7
   },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Has El Niño peaked or are we still in for an extreme summer?",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/01/has-el-nino-peaked-or-are-we-still-in-for-an-extreme-summer/",
-   "importance": 7.7
-  },
-  {
-   "group": "Sport",
-   "topic": "Denver Broncos",
-   "headline": "Broncos DL coach Jamar Cain dies at age of 46",
-   "outlet": "NFL.com",
-   "url": "https://www.nfl.com/news/broncos-dl-coach-jamar-cain-dies-at-age-of-46",
-   "importance": 7.7
+   "headline": "Tunnel across Auckland harbour recommended as bridge closures risk $190m daily loss",
+   "outlet": "Stuff",
+   "url": "https://www.stuff.co.nz/nz-news/361065812/tunnel-across-auckland-harbour-recommended-bridge-closures-risk-190m-daily-loss",
+   "importance": 7.6
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "Valve cancels its next Steam Next Fest amid a glut of AI-aided demos",
+   "headline": "February’s Steam Next Fest is canceled as Valve is swamped by AI slop",
    "outlet": "Ars Technica",
    "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-   "importance": 7.7
+   "importance": 7.6
   },
   {
    "group": "Film",
    "topic": "Film",
-   "headline": "Thanksgiving Box Office: ‘Focker In-Law’ and Disney’s ‘Hexed’ Vie for No. 2 Behind ‘Sunrise on the Reaping’",
-   "outlet": "Variety",
-   "url": "https://variety.com/2026/film/box-office/thanksgiving-box-office-projections-sunrise-on-the-reaping-focker-in-law-disney-hexed-1236956070/",
+   "headline": "Disney’s $200 Million “Hexed” Is Missing Its Thanksgiving Box Office Targets",
+   "outlet": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/11/28/disneys-200-million-hexed-is-missing-its-thanksgiving-box-office-targets/",
    "importance": 7.2
-  },
-  {
-   "group": "Data Centres",
-   "topic": "Data Centres",
-   "headline": "Anthropic-backed data centre in Queensland put on pause",
-   "outlet": "ABC News (AU)",
-   "url": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382",
-   "importance": 6.9
   }
  ]
 }
