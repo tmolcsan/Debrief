@@ -1,45 +1,45 @@
 {
- "generated_at": "2026-12-01T11:14:10Z",
+ "generated_at": "2026-12-02T13:55:35Z",
  "items": [
   {
    "group": "Sport",
-   "topic": "Denver Broncos",
-   "headline": "Jamar Cain: NFL's Denver Broncos 'shocked' by 'sudden' death of defensive line coach",
-   "outlet": "BBC",
-   "url": "https://www.bbc.com/sport/american-football/articles/crp3ed8qq32vo",
-   "importance": 7.7
+   "topic": "Golf",
+   "headline": "Hero World Challenge",
+   "outlet": "PGA Tour",
+   "url": "https://www.pgatour.com/tournaments/2026/hero-world-challenge/R2026478/tourcast",
+   "importance": 8.5
   },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "US judge pauses planned firing squad execution of Fort Hood attacker",
-   "outlet": "BBC",
-   "url": "https://www.bbc.com/news/articles/cw30gv1myq3vo",
-   "importance": 7.7
+   "headline": "This Supreme Court case is about more than a 6-pack of beer",
+   "outlet": "MS NOW",
+   "url": "https://www.ms.now/deadline-white-house/deadline-legal-blog/six-pack-beer-plane-alaska-supreme-court",
+   "importance": 8.4
   },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Tunnel across Auckland harbour recommended as bridge closures risk $190m daily loss",
-   "outlet": "Stuff",
-   "url": "https://www.stuff.co.nz/nz-news/361065812/tunnel-across-auckland-harbour-recommended-bridge-closures-risk-190m-daily-loss",
-   "importance": 7.6
+   "headline": "Luxon meets with Peters as National seeks recounts in two electorates",
+   "outlet": "NZ Herald",
+   "url": "https://www.nzherald.co.nz/nz/politics/national-seeks-recounts-in-wairarapa-and-hamilton-east-electorates/76LSDYBS5ZD4VM24N3GQAXUVEE/",
+   "importance": 7.7
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "February’s Steam Next Fest is canceled as Valve is swamped by AI slop",
-   "outlet": "Ars Technica",
-   "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+   "headline": "You can now use Claude by talking to your Apple Watch",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
    "importance": 7.6
   },
   {
    "group": "Film",
    "topic": "Film",
-   "headline": "Disney’s $200 Million “Hexed” Is Missing Its Thanksgiving Box Office Targets",
-   "outlet": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/11/28/disneys-200-million-hexed-is-missing-its-thanksgiving-box-office-targets/",
-   "importance": 7.2
+   "headline": "Willem Dafoe to Head Berlin Film Festival Jury",
+   "outlet": "Variety",
+   "url": "https://variety.com/2026/film/global/willem-dafoe-berlin-film-festival-jury-president-1236961744/",
+   "importance": 7.3
   }
  ]
 }
