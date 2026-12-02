@@ -1,20 +1,12 @@
 {
- "generated_at": "2026-12-02T13:55:35Z",
+ "generated_at": "2026-12-02T17:53:08Z",
  "items": [
-  {
-   "group": "Sport",
-   "topic": "Golf",
-   "headline": "Hero World Challenge",
-   "outlet": "PGA Tour",
-   "url": "https://www.pgatour.com/tournaments/2026/hero-world-challenge/R2026478/tourcast",
-   "importance": 8.5
-  },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "This Supreme Court case is about more than a 6-pack of beer",
-   "outlet": "MS NOW",
-   "url": "https://www.ms.now/deadline-white-house/deadline-legal-blog/six-pack-beer-plane-alaska-supreme-court",
+   "headline": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+   "outlet": "AP News",
+   "url": "https://apnews.com/article/supreme-court-assault-weapons-ar15-semiautomatic-bans-769ef245e755e5999d220a74253ff3d6",
    "importance": 8.4
   },
   {
@@ -23,23 +15,31 @@
    "headline": "Luxon meets with Peters as National seeks recounts in two electorates",
    "outlet": "NZ Herald",
    "url": "https://www.nzherald.co.nz/nz/politics/national-seeks-recounts-in-wairarapa-and-hamilton-east-electorates/76LSDYBS5ZD4VM24N3GQAXUVEE/",
-   "importance": 7.7
+   "importance": 7.6
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "You can now use Claude by talking to your Apple Watch",
-   "outlet": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "headline": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
    "importance": 7.6
+  },
+  {
+   "group": "Sport",
+   "topic": "Arsenal",
+   "headline": "Injury update: Will Declan Rice play against Brentford?",
+   "outlet": "Arsenal.com",
+   "url": "https://www.arsenal.com/news/mikel-arteta-issues-update-on-declan-rice-aFxGi3A1HS2s",
+   "importance": 7.2
   },
   {
    "group": "Film",
    "topic": "Film",
-   "headline": "Willem Dafoe to Head Berlin Film Festival Jury",
+   "headline": "Berlin Film Festival to Open With ‘Zoma,’ a Courtroom Drama With an AI Twist",
    "outlet": "Variety",
-   "url": "https://variety.com/2026/film/global/willem-dafoe-berlin-film-festival-jury-president-1236961744/",
-   "importance": 7.3
+   "url": "https://variety.com/2026/film/global/berlin-film-festival-zoma-leonie-benesch-barbara-sukowa-1236962433/",
+   "importance": 6.9
   }
  ]
 }
