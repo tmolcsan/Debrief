@@ -1,45 +1,53 @@
 {
- "generated_at": "2026-12-02T17:53:08Z",
+ "generated_at": "2026-12-03T18:14:11Z",
  "items": [
+  {
+   "group": "Fertility",
+   "topic": "Fertility",
+   "headline": "Monash IVF in trading halt over 'material' data breach",
+   "outlet": "ABC News (AU)",
+   "url": "https://www.abc.net.au/news/2026-12-03/monash-ivf-trading-halt-over/107456106",
+   "importance": 8.3
+  },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-   "outlet": "AP News",
-   "url": "https://apnews.com/article/supreme-court-assault-weapons-ar15-semiautomatic-bans-769ef245e755e5999d220a74253ff3d6",
-   "importance": 8.4
+   "headline": "What to watch as the permitting bill heads to Trump",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/02/permitting-bill-trump-watch",
+   "importance": 8.0
   },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Luxon meets with Peters as National seeks recounts in two electorates",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/nz/politics/national-seeks-recounts-in-wairarapa-and-hamilton-east-electorates/76LSDYBS5ZD4VM24N3GQAXUVEE/",
-   "importance": 7.6
+   "headline": "Nelson council votes to buy land for controversial $88m council hub",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/03/nelson-council-votes-to-buy-land-for-controversial-88m-council-hub/",
+   "importance": 7.7
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
-   "outlet": "The Verge",
-   "url": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
-   "importance": 7.6
-  },
-  {
-   "group": "Sport",
-   "topic": "Arsenal",
-   "headline": "Injury update: Will Declan Rice play against Brentford?",
-   "outlet": "Arsenal.com",
-   "url": "https://www.arsenal.com/news/mikel-arteta-issues-update-on-declan-rice-aFxGi3A1HS2s",
-   "importance": 7.2
+   "headline": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
+   "importance": 7.7
   },
   {
    "group": "Film",
    "topic": "Film",
-   "headline": "Berlin Film Festival to Open With ‘Zoma,’ a Courtroom Drama With an AI Twist",
+   "headline": "Willem Dafoe to Head Berlin Film Festival Jury",
    "outlet": "Variety",
-   "url": "https://variety.com/2026/film/global/berlin-film-festival-zoma-leonie-benesch-barbara-sukowa-1236962433/",
-   "importance": 6.9
+   "url": "https://variety.com/2026/film/global/willem-dafoe-berlin-film-festival-jury-president-1236961744/",
+   "importance": 6.8
+  },
+  {
+   "group": "Property",
+   "topic": "Property",
+   "headline": "Entrenched fall takes Auckland median house value below $1 million",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/03/entrenched-fall-takes-auckland-median-house-value-below-1-million/",
+   "importance": 6.5
   }
  ]
 }
