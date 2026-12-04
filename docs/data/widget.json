@@ -1,29 +1,21 @@
 {
- "generated_at": "2026-12-04T11:17:42Z",
+ "generated_at": "2026-12-04T23:16:50Z",
  "items": [
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Democrat flips New York state Senate seat, recount confirms",
-   "outlet": "The Hill",
-   "url": "https://thehill.com/homenews/campaign/6257877-democrat-unseats-republican-ny-senate/",
+   "headline": "The planned firing-squad execution of the Fort Hood shooter is senseless, needless cruelty | Austin Sarat",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/04/fort-hood-shooter-firing-squad",
    "importance": 8.5
   },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Duo accused of shooting Queenstown police officer with air pistol facing 16 charges",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/crime-and-justice/2993228/duo-accused-of-shooting-queenstown-police-officer-with-air-pistol-facing-16-charges",
-   "importance": 8.0
-  },
-  {
-   "group": "Technology",
-   "topic": "Technology & Innovation",
-   "headline": "Google gives Googlebook OS some much-needed attention in big December update",
-   "outlet": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
-   "importance": 7.6
+   "headline": "Six lessons from the election shambles",
+   "outlet": "NZ Herald",
+   "url": "https://www.nzherald.co.nz/business/six-lessons-from-the-new-zealand-election-shambles-bruce-cotterill/premium/R4IEJNKB6JBPJIDGHIRDG5TZWQ/",
+   "importance": 7.7
   },
   {
    "group": "Sport",
@@ -31,7 +23,23 @@
    "headline": "Bryson DeChambeau expecting 'interesting' week in first post-LIV start",
    "outlet": "Reuters",
    "url": "https://www.reuters.com/sports/golf/bryson-dechambeau-expecting-interesting-week-first-post-liv-start--flm-2026-12-02/",
-   "importance": 7.1
+   "importance": 7.2
+  },
+  {
+   "group": "Technology",
+   "topic": "Technology & Innovation",
+   "headline": "PUBG Creator's Game Studio Files for Bankruptcy After Gen-AI Game Flops",
+   "outlet": "TechPowerUp",
+   "url": "https://www.techpowerup.com/355488/pubg-creators-game-studio-files-for-bankruptcy-after-gen-ai-game-flops",
+   "importance": 7.2
+  },
+  {
+   "group": "Film",
+   "topic": "Film",
+   "headline": "‘Hunger Games: Sunrise on the Reaping’ Flies to $83M Thanksgiving Weekend as ‘Hexed’ Quieted",
+   "outlet": "The Hollywood Reporter",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/",
+   "importance": 7.2
   },
   {
    "group": "Fertility",
@@ -39,7 +47,7 @@
    "headline": "Monash IVF in trading halt over 'material' data breach",
    "outlet": "ABC News (AU)",
    "url": "https://www.abc.net.au/news/2026-12-03/monash-ivf-trading-halt-over/107456106",
-   "importance": 6.8
+   "importance": 7.1
   }
  ]
 }
