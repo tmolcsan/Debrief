@@ -1,53 +1,37 @@
 {
- "generated_at": "2026-12-05T03:50:58Z",
+ "generated_at": "2026-12-05T22:42:49Z",
  "items": [
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Democrat wins after House recount in Minnesota, pushing the party’s majority to 260 seats",
-   "outlet": "NBC News",
-   "url": "https://www.nbcnews.com/politics/2026-election/democrat-wins-house-recount-minnesota-pushing-partys-majority-260-seat-rcna612407",
-   "importance": 8.3
-  },
-  {
-   "group": "New Zealand",
-   "topic": "New Zealand",
-   "headline": "Why a New Zealand hedgehog's world record isn't so cute",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/the-country/news/hedgehogs-world-record-northland-journey-raises-concerns-for-native-species/EY3E4XSYPJBQFHVTF5IO5HQXZM/",
-   "importance": 7.7
-  },
-  {
-   "group": "Sport",
-   "topic": "Golf",
-   "headline": "Bryson DeChambeau expecting 'interesting' week in first post-LIV start",
-   "outlet": "Reuters",
-   "url": "https://www.reuters.com/sports/golf/bryson-dechambeau-expecting-interesting-week-first-post-liv-start--flm-2026-12-02/",
-   "importance": 7.4
-  },
-  {
-   "group": "Film",
-   "topic": "Film",
-   "headline": "‘Hunger Games: Sunrise on the Reaping’ Flies to $83M Thanksgiving Weekend as ‘Hexed’ Quieted",
-   "outlet": "The Hollywood Reporter",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/",
-   "importance": 7.2
+   "headline": "The planned firing-squad execution of the Fort Hood shooter is senseless, needless cruelty | Austin Sarat",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/04/fort-hood-shooter-firing-squad",
+   "importance": 8.5
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "Google Health 5.14 update rolling out with search function, ‘Today’ updates",
-   "outlet": "9to5Google",
-   "url": "https://9to5google.com/2026/12/04/google-health-5-14-update-search-today/",
-   "importance": 7.1
+   "headline": "Wordle today: The answer and hints for December 5, 2026",
+   "outlet": "Mashable",
+   "url": "https://mashable.com/entertainment/wordle-today-answer-december-5-2026",
+   "importance": 8.1
   },
   {
-   "group": "Fertility",
-   "topic": "Fertility",
-   "headline": "Monash IVF in trading halt over 'material' data breach",
-   "outlet": "ABC News (AU)",
-   "url": "https://www.abc.net.au/news/2026-12-03/monash-ivf-trading-halt-over/107456106",
-   "importance": 7.0
+   "group": "New Zealand",
+   "topic": "New Zealand",
+   "headline": "Labour retains Wairarapa and Hamilton East electorates following recounts",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/politics_election-2026/3028008/labour-retains-wairarapa-and-hamilton-east-electorates-following-recounts",
+   "importance": 7.6
+  },
+  {
+   "group": "Sport",
+   "topic": "LA Clippers",
+   "headline": "Los Angeles Clippers vs Phoenix Suns | December 2, 2026 | NBA Matchup",
+   "outlet": "theScore",
+   "url": "https://www.thescore.com/nba/event/2462964?source=ticker_home",
+   "importance": 6.3
   }
  ]
 }
