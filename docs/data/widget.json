@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T22:42:49Z",
+ "generated_at": "2026-12-06T03:30:34Z",
  "items": [
   {
    "group": "US Politics",
@@ -10,28 +10,20 @@
    "importance": 8.5
   },
   {
-   "group": "Technology",
-   "topic": "Technology & Innovation",
-   "headline": "Wordle today: The answer and hints for December 5, 2026",
-   "outlet": "Mashable",
-   "url": "https://mashable.com/entertainment/wordle-today-answer-december-5-2026",
-   "importance": 8.1
-  },
-  {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Labour retains Wairarapa and Hamilton East electorates following recounts",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/politics_election-2026/3028008/labour-retains-wairarapa-and-hamilton-east-electorates-following-recounts",
-   "importance": 7.6
+   "headline": "Location of $30 million Lotto win announced - biggest single win of 2026",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/06/location-of-30-million-lotto-win-announced-biggest-single-win-of-2026/",
+   "importance": 7.7
   },
   {
-   "group": "Sport",
-   "topic": "LA Clippers",
-   "headline": "Los Angeles Clippers vs Phoenix Suns | December 2, 2026 | NBA Matchup",
-   "outlet": "theScore",
-   "url": "https://www.thescore.com/nba/event/2462964?source=ticker_home",
-   "importance": 6.3
+   "group": "Technology",
+   "topic": "Technology & Innovation",
+   "headline": "8 more iPhone Duo apps that put its foldable screen to good use",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+   "importance": 7.6
   }
  ]
 }
