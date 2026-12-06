@@ -1,29 +1,45 @@
 {
- "generated_at": "2026-12-06T03:30:34Z",
+ "generated_at": "2026-12-06T22:48:14Z",
  "items": [
+  {
+   "group": "Film",
+   "topic": "Film",
+   "headline": "‘Hunger Games’ Hits $500M Globally as ‘Violent Night 2’ Unwraps Third Place in Subdued Weekend",
+   "outlet": "The Hollywood Reporter",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-box-office-violent-night-2-spider-man-behemoth-1236770085/",
+   "importance": 8.5
+  },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "The planned firing-squad execution of the Fort Hood shooter is senseless, needless cruelty | Austin Sarat",
+   "headline": "‘Barbaric and politicized’: outcry after firing-squad execution of Nidal Hasan",
    "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/04/fort-hood-shooter-firing-squad",
-   "importance": 8.5
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/fort-hood-execution-nidal-hasan-reactions",
+   "importance": 8.4
   },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Location of $30 million Lotto win announced - biggest single win of 2026",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/06/location-of-30-million-lotto-win-announced-biggest-single-win-of-2026/",
+   "headline": "Christopher Luxon becomes acting Finance Minister",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/political/3039813/christopher-luxon-becomes-acting-finance-minister",
    "importance": 7.7
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "8 more iPhone Duo apps that put its foldable screen to good use",
-   "outlet": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
-   "importance": 7.6
+   "headline": "Apple could build an App Store for AI agents",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "importance": 7.7
+  },
+  {
+   "group": "Sport",
+   "topic": "Golf",
+   "headline": "David Puig wins Nedbank Challenge as ex-LIV players sweep European tour events",
+   "outlet": "ESPN",
+   "url": "https://www.espn.com/golf/story/_/id/50702356/david-puig-wins-nedbank-challenge-liv-sweep-euro-tour",
+   "importance": 7.5
   }
  ]
 }
