@@ -1,28 +1,20 @@
 {
- "generated_at": "2026-12-06T22:48:14Z",
+ "generated_at": "2026-12-07T03:49:23Z",
  "items": [
-  {
-   "group": "Film",
-   "topic": "Film",
-   "headline": "‘Hunger Games’ Hits $500M Globally as ‘Violent Night 2’ Unwraps Third Place in Subdued Weekend",
-   "outlet": "The Hollywood Reporter",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-box-office-violent-night-2-spider-man-behemoth-1236770085/",
-   "importance": 8.5
-  },
   {
    "group": "US Politics",
    "topic": "US Politics",
    "headline": "‘Barbaric and politicized’: outcry after firing-squad execution of Nidal Hasan",
    "outlet": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/06/fort-hood-execution-nidal-hasan-reactions",
-   "importance": 8.4
+   "importance": 8.3
   },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Christopher Luxon becomes acting Finance Minister",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/political/3039813/christopher-luxon-becomes-acting-finance-minister",
+   "headline": "Family claim man who allegedly stole parade float was trying to soothe his autistic daughter",
+   "outlet": "Stuff",
+   "url": "https://www.stuff.co.nz/nz-news/361068137/family-claim-man-who-allegedly-stole-parade-float-was-trying-soothe-his-autistic-daughter",
    "importance": 7.7
   },
   {
@@ -31,7 +23,15 @@
    "headline": "Apple could build an App Store for AI agents",
    "outlet": "The Verge",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-   "importance": 7.7
+   "importance": 7.6
+  },
+  {
+   "group": "Film",
+   "topic": "Film",
+   "headline": "'Hunger Games' Leads Slow Box Office Weekend as 'Hexed,' 'Focker-in-Law' Take Steep Drops",
+   "outlet": "TheWrap",
+   "url": "https://www.thewrap.com/creative-content/movies/hunger-games-leads-slow-box-office-weekend-as-hexed-focker-in-law-take-steep-drops/",
+   "importance": 7.5
   },
   {
    "group": "Sport",
@@ -39,7 +39,15 @@
    "headline": "David Puig wins Nedbank Challenge as ex-LIV players sweep European tour events",
    "outlet": "ESPN",
    "url": "https://www.espn.com/golf/story/_/id/50702356/david-puig-wins-nedbank-challenge-liv-sweep-euro-tour",
-   "importance": 7.5
+   "importance": 7.4
+  },
+  {
+   "group": "Property",
+   "topic": "Property",
+   "headline": "$20,000 wiped off average house value as market heads for fourth annual fall in five years",
+   "outlet": "Stuff",
+   "url": "https://www.stuff.co.nz/home-property/361067972/20000-wiped-average-house-value-market-heads-fourth-annual-fall-five-years",
+   "importance": 6.0
   }
  ]
 }
