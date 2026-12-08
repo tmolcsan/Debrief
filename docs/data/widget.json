@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-08T05:04:10Z",
+ "generated_at": "2026-12-08T07:53:00Z",
  "items": [
-  {
-   "group": "Technology",
-   "topic": "Technology & Innovation",
-   "headline": "The PlayStation 5 is back in stock",
-   "outlet": "The Verge",
-   "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
-   "importance": 8.5
-  },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
-   "importance": 8.1
+   "headline": "EXCLUSIVE: Hasan's remains transferred to aunt, interred after Fort Hood execution, Army official says",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/hasans-remains-transferred-aunt-interred-after-fort-hood-execution-army-official-2026-12-08/",
+   "importance": 7.7
   },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Taxpayers' Union wants government to rule out Triboard Mill bailout",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/business/3082765/taxpayers-union-wants-government-to-rule-out-triboard-mill-bailout",
-   "importance": 7.7
+   "headline": "Meridian opens spillways as rain swells South Island lakes",
+   "outlet": "NZ Herald",
+   "url": "https://www.nzherald.co.nz/business/companies/energy/meridian-energy-begins-releasing-water-at-south-island-lakes-after-heavy-rain/W43AEJAGMVGOXEU77PPLLTVQPI/",
+   "importance": 7.6
+  },
+  {
+   "group": "Technology",
+   "topic": "Technology & Innovation",
+   "headline": "Xbox now lets you sign in with a Google or Apple account",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
+   "importance": 7.6
   },
   {
    "group": "Sport",
@@ -31,15 +31,15 @@
    "headline": "Oram appointed WHITE FERNS head coach",
    "outlet": "NZC",
    "url": "https://www.nzc.nz/oram-appointed-white-ferns-head-coach/",
-   "importance": 6.9
+   "importance": 6.8
   },
   {
-   "group": "Property",
-   "topic": "Property",
-   "headline": "$20,000 wiped off average house value as market heads for fourth annual fall in five years",
-   "outlet": "Stuff",
-   "url": "https://www.stuff.co.nz/home-property/361067972/20000-wiped-average-house-value-market-heads-fourth-annual-fall-five-years",
-   "importance": 6.7
+   "group": "Film",
+   "topic": "Film",
+   "headline": "'Hunger Games: Sunrise on the Reaping' Holds U.K. Box Office No. 1",
+   "outlet": "Variety",
+   "url": "https://variety.com/2026/film/box-office/the-hunger-games-sunrise-on-the-reaping-uk-ireland-box-office-hexed-1236962630/",
+   "importance": 6.5
   }
  ]
 }
