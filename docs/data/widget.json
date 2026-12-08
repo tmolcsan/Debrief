@@ -1,45 +1,37 @@
 {
- "generated_at": "2026-12-07T03:49:23Z",
+ "generated_at": "2026-12-08T05:04:10Z",
  "items": [
+  {
+   "group": "Technology",
+   "topic": "Technology & Innovation",
+   "headline": "The PlayStation 5 is back in stock",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+   "importance": 8.5
+  },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "‘Barbaric and politicized’: outcry after firing-squad execution of Nidal Hasan",
+   "headline": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
    "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/06/fort-hood-execution-nidal-hasan-reactions",
-   "importance": 8.3
+   "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
+   "importance": 8.1
   },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Family claim man who allegedly stole parade float was trying to soothe his autistic daughter",
-   "outlet": "Stuff",
-   "url": "https://www.stuff.co.nz/nz-news/361068137/family-claim-man-who-allegedly-stole-parade-float-was-trying-soothe-his-autistic-daughter",
+   "headline": "Taxpayers' Union wants government to rule out Triboard Mill bailout",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/business/3082765/taxpayers-union-wants-government-to-rule-out-triboard-mill-bailout",
    "importance": 7.7
   },
   {
-   "group": "Technology",
-   "topic": "Technology & Innovation",
-   "headline": "Apple could build an App Store for AI agents",
-   "outlet": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-   "importance": 7.6
-  },
-  {
-   "group": "Film",
-   "topic": "Film",
-   "headline": "'Hunger Games' Leads Slow Box Office Weekend as 'Hexed,' 'Focker-in-Law' Take Steep Drops",
-   "outlet": "TheWrap",
-   "url": "https://www.thewrap.com/creative-content/movies/hunger-games-leads-slow-box-office-weekend-as-hexed-focker-in-law-take-steep-drops/",
-   "importance": 7.5
-  },
-  {
    "group": "Sport",
-   "topic": "Golf",
-   "headline": "David Puig wins Nedbank Challenge as ex-LIV players sweep European tour events",
-   "outlet": "ESPN",
-   "url": "https://www.espn.com/golf/story/_/id/50702356/david-puig-wins-nedbank-challenge-liv-sweep-euro-tour",
-   "importance": 7.4
+   "topic": "Black Caps",
+   "headline": "Oram appointed WHITE FERNS head coach",
+   "outlet": "NZC",
+   "url": "https://www.nzc.nz/oram-appointed-white-ferns-head-coach/",
+   "importance": 6.9
   },
   {
    "group": "Property",
@@ -47,7 +39,7 @@
    "headline": "$20,000 wiped off average house value as market heads for fourth annual fall in five years",
    "outlet": "Stuff",
    "url": "https://www.stuff.co.nz/home-property/361067972/20000-wiped-average-house-value-market-heads-fourth-annual-fall-five-years",
-   "importance": 6.0
+   "importance": 6.7
   }
  ]
 }
