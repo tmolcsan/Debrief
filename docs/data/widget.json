@@ -1,45 +1,45 @@
 {
- "generated_at": "2026-12-08T07:53:00Z",
+ "generated_at": "2026-12-09T01:52:31Z",
  "items": [
-  {
-   "group": "US Politics",
-   "topic": "US Politics",
-   "headline": "EXCLUSIVE: Hasan's remains transferred to aunt, interred after Fort Hood execution, Army official says",
-   "outlet": "Reuters",
-   "url": "https://www.reuters.com/world/hasans-remains-transferred-aunt-interred-after-fort-hood-execution-army-official-2026-12-08/",
-   "importance": 7.7
-  },
-  {
-   "group": "New Zealand",
-   "topic": "New Zealand",
-   "headline": "Meridian opens spillways as rain swells South Island lakes",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/business/companies/energy/meridian-energy-begins-releasing-water-at-south-island-lakes-after-heavy-rain/W43AEJAGMVGOXEU77PPLLTVQPI/",
-   "importance": 7.6
-  },
-  {
-   "group": "Technology",
-   "topic": "Technology & Innovation",
-   "headline": "Xbox now lets you sign in with a Google or Apple account",
-   "outlet": "The Verge",
-   "url": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
-   "importance": 7.6
-  },
   {
    "group": "Sport",
    "topic": "Black Caps",
    "headline": "Oram appointed WHITE FERNS head coach",
    "outlet": "NZC",
    "url": "https://www.nzc.nz/oram-appointed-white-ferns-head-coach/",
-   "importance": 6.8
+   "importance": 8.5
   },
   {
-   "group": "Film",
-   "topic": "Film",
-   "headline": "'Hunger Games: Sunrise on the Reaping' Holds U.K. Box Office No. 1",
-   "outlet": "Variety",
-   "url": "https://variety.com/2026/film/box-office/the-hunger-games-sunrise-on-the-reaping-uk-ireland-box-office-hexed-1236962630/",
-   "importance": 6.5
+   "group": "New Zealand",
+   "topic": "New Zealand",
+   "headline": "Weather: Rain and wind warnings as another storm hits South Island",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/weather/3105339/weather-rain-and-wind-warnings-as-another-storm-hits-south-island",
+   "importance": 7.7
+  },
+  {
+   "group": "US Politics",
+   "topic": "US Politics",
+   "headline": "House releases short-term bill to avert a holiday shutdown",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341",
+   "importance": 7.7
+  },
+  {
+   "group": "Technology",
+   "topic": "Technology & Innovation",
+   "headline": "Classic Outlook lives on as Microsoft scraps automatic 2027 migration",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+   "importance": 7.7
+  },
+  {
+   "group": "Data Centres",
+   "topic": "Data Centres",
+   "headline": "Datagrid secures grid connection for Southland AI data centre",
+   "outlet": "NZ Herald",
+   "url": "https://www.nzherald.co.nz/business/companies/energy/datagrid-signs-transpower-deal-to-connect-makarewa-ai-data-centre/6OXSIU4XEFBOPC7AOXEPHXDK7Y/",
+   "importance": 6.9
   }
  ]
 }
