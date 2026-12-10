@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-10T06:17:08Z",
+ "generated_at": "2026-12-10T10:51:09Z",
  "items": [
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Pedestrian who died after being hit by Wellington bus named",
+   "headline": "Hipkins had letter ready – conceding all of Opportunity's bottom lines",
    "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/10/pedestrian-who-died-after-being-hit-by-wellington-bus-named/",
+   "url": "https://www.1news.co.nz/2026/12/10/hipkins-had-letter-ready-conceding-all-of-opportunitys-bottom-lines/",
    "importance": 7.7
   },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "NYC subway attack suspect had previous assault, gun and burglary arrests, records show",
-   "outlet": "CBS News",
-   "url": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests/",
+   "headline": "Boyfriend convicted in shooting death of University of Wisconsin-Whitewater gymnast",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/boyfriend-convicted-shooting-death-university-wisconsin-whitewater-gym-rcna613845",
    "importance": 7.7
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "Microsoft finally addresses years of complaints about Windows Search",
-   "outlet": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+   "headline": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
    "importance": 7.6
   },
   {
@@ -31,7 +31,7 @@
    "headline": "House prices on track for fourth annual fall in five years",
    "outlet": "RNZ",
    "url": "https://www.rnz.co.nz/news/business/3061259/house-prices-on-track-for-fourth-annual-fall-in-five-years",
-   "importance": 7.2
+   "importance": 7.1
   },
   {
    "group": "Film",
@@ -39,7 +39,15 @@
    "headline": "Sundance lineup includes a Julie Andrews doc, a Connor Storrie film and a Lin-Manuel Miranda musical",
    "outlet": "Bozeman Daily Chronicle",
    "url": "https://www.bozemandailychronicle.com/wire/lifestyles/sundance-lineup-includes-a-julie-andrews-doc-a-connor-storrie-film-and-a-lin-manuel/article_b69d0e47-bda8-55c7-b596-c5acde5745ca.html",
-   "importance": 6.9
+   "importance": 6.6
+  },
+  {
+   "group": "Data Centres",
+   "topic": "Data Centres",
+   "headline": "NZ risks becoming an extraction site for Big Tech",
+   "outlet": "Newsroom",
+   "url": "https://newsroom.co.nz/2026/12/10/nz-risks-becoming-an-extraction-site-for-big-tech/",
+   "importance": 6.0
   }
  ]
 }
