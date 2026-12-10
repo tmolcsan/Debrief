@@ -1,53 +1,45 @@
 {
- "generated_at": "2026-12-09T07:10:59Z",
+ "generated_at": "2026-12-10T06:17:08Z",
  "items": [
-  {
-   "group": "Sport",
-   "topic": "Black Caps",
-   "headline": "Oram appointed WHITE FERNS head coach",
-   "outlet": "NZC",
-   "url": "https://www.nzc.nz/oram-appointed-white-ferns-head-coach/",
-   "importance": 8.5
-  },
-  {
-   "group": "Data Centres",
-   "topic": "Data Centres",
-   "headline": "Datagrid secures grid connection for Southland AI data centre",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/business/companies/energy/datagrid-signs-transpower-deal-to-connect-makarewa-ai-data-centre/6OXSIU4XEFBOPC7AOXEPHXDK7Y/",
-   "importance": 8.0
-  },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+   "headline": "Pedestrian who died after being hit by Wellington bus named",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/10/pedestrian-who-died-after-being-hit-by-wellington-bus-named/",
    "importance": 7.7
   },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Without Ocasio-Cortez, US progressives scramble to find a 2028 presidential candidate",
-   "outlet": "Reuters",
-   "url": "https://www.reuters.com/world/us/without-ocasio-cortez-us-progressives-scramble-find-2028-presidential-candidate-2026-12-08/",
+   "headline": "NYC subway attack suspect had previous assault, gun and burglary arrests, records show",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests/",
    "importance": 7.7
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "Outlook classic users will dodge a 2027 forced migration bullet",
+   "headline": "Microsoft finally addresses years of complaints about Windows Search",
    "outlet": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+   "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
    "importance": 7.6
   },
   {
-   "group": "Fertility",
-   "topic": "Fertility",
-   "headline": "Monash IVF patients say 'intimate' data stolen",
-   "outlet": "ABC News (AU)",
-   "url": "https://www.abc.net.au/news/2026-12-07/monash-ivf-patients-data-breach/107467524",
-   "importance": 6.4
+   "group": "Property",
+   "topic": "Property",
+   "headline": "House prices on track for fourth annual fall in five years",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/business/3061259/house-prices-on-track-for-fourth-annual-fall-in-five-years",
+   "importance": 7.2
+  },
+  {
+   "group": "Film",
+   "topic": "Film",
+   "headline": "Sundance lineup includes a Julie Andrews doc, a Connor Storrie film and a Lin-Manuel Miranda musical",
+   "outlet": "Bozeman Daily Chronicle",
+   "url": "https://www.bozemandailychronicle.com/wire/lifestyles/sundance-lineup-includes-a-julie-andrews-doc-a-connor-storrie-film-and-a-lin-manuel/article_b69d0e47-bda8-55c7-b596-c5acde5745ca.html",
+   "importance": 6.9
   }
  ]
 }
