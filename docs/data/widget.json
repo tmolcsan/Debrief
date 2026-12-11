@@ -1,37 +1,29 @@
 {
- "generated_at": "2026-12-11T08:04:50Z",
+ "generated_at": "2026-12-11T11:48:39Z",
  "items": [
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "House releases short-term bill to avert a holiday shutdown",
-   "outlet": "NBC News",
-   "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341",
-   "importance": 8.4
+   "headline": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/government/divided-us-congress-lurches-toward-weekend-government-shutdown-2026-12-10/",
+   "importance": 8.0
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "It Takes Another Two announced for PS5, Xbox Series, Switch 2, and PC",
+   "headline": "Dead Rising Wreckoning announced for PS5, Xbox Series, Switch 2, and PC",
    "outlet": "Gematsu",
-   "url": "https://www.gematsu.com/2026/12/it-takes-another-two-announced-for-ps5-xbox-series-switch-2-and-pc",
-   "importance": 7.8
+   "url": "https://www.gematsu.com/2026/12/dead-rising-wreckoning-announced-for-ps5-xbox-series-switch-2-and-pc",
+   "importance": 8.0
   },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Two people found dead in Auckland home",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/crime-and-justice/3166991/two-people-found-dead-in-auckland-home",
+   "headline": "Coalition talks into 'nitty-gritty', bottom trawling looms as hurdle",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/11/coalition-talks-into-nitty-gritty-bottom-trawling-looms-as-hurdle/",
    "importance": 7.7
-  },
-  {
-   "group": "Fertility",
-   "topic": "Fertility",
-   "headline": "Monash IVF patients say 'intimate' data stolen",
-   "outlet": "ABC News (AU)",
-   "url": "https://www.abc.net.au/news/2026-12-07/monash-ivf-patients-data-breach/107467524",
-   "importance": 7.2
   },
   {
    "group": "Film",
@@ -39,7 +31,15 @@
    "headline": "Sundance Lineup 2027: Connor Storrie, Amanda Seyfried Head to Boulder",
    "outlet": "Variety",
    "url": "https://variety.com/2026/film/news/sundance-lineup-2027-connor-storrie-amanda-seyfried-boulder-1236969654/",
-   "importance": 6.8
+   "importance": 7.5
+  },
+  {
+   "group": "Sport",
+   "topic": "All Blacks",
+   "headline": "All Blacks loose forward Peter Lakai re-signs with NZ Rugby",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/sport/3106868/all-blacks-loose-forward-peter-lakai-re-signs-with-nz-rugby",
+   "importance": 6.4
   }
  ]
 }
