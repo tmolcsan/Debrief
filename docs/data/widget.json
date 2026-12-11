@@ -1,53 +1,45 @@
 {
- "generated_at": "2026-12-10T10:51:09Z",
+ "generated_at": "2026-12-11T08:04:50Z",
  "items": [
-  {
-   "group": "New Zealand",
-   "topic": "New Zealand",
-   "headline": "Hipkins had letter ready – conceding all of Opportunity's bottom lines",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/10/hipkins-had-letter-ready-conceding-all-of-opportunitys-bottom-lines/",
-   "importance": 7.7
-  },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Boyfriend convicted in shooting death of University of Wisconsin-Whitewater gymnast",
+   "headline": "House releases short-term bill to avert a holiday shutdown",
    "outlet": "NBC News",
-   "url": "https://www.nbcnews.com/news/us-news/boyfriend-convicted-shooting-death-university-wisconsin-whitewater-gym-rcna613845",
-   "importance": 7.7
+   "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341",
+   "importance": 8.4
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
-   "outlet": "The Verge",
-   "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
-   "importance": 7.6
+   "headline": "It Takes Another Two announced for PS5, Xbox Series, Switch 2, and PC",
+   "outlet": "Gematsu",
+   "url": "https://www.gematsu.com/2026/12/it-takes-another-two-announced-for-ps5-xbox-series-switch-2-and-pc",
+   "importance": 7.8
   },
   {
-   "group": "Property",
-   "topic": "Property",
-   "headline": "House prices on track for fourth annual fall in five years",
+   "group": "New Zealand",
+   "topic": "New Zealand",
+   "headline": "Two people found dead in Auckland home",
    "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/business/3061259/house-prices-on-track-for-fourth-annual-fall-in-five-years",
-   "importance": 7.1
+   "url": "https://www.rnz.co.nz/news/crime-and-justice/3166991/two-people-found-dead-in-auckland-home",
+   "importance": 7.7
+  },
+  {
+   "group": "Fertility",
+   "topic": "Fertility",
+   "headline": "Monash IVF patients say 'intimate' data stolen",
+   "outlet": "ABC News (AU)",
+   "url": "https://www.abc.net.au/news/2026-12-07/monash-ivf-patients-data-breach/107467524",
+   "importance": 7.2
   },
   {
    "group": "Film",
    "topic": "Film",
-   "headline": "Sundance lineup includes a Julie Andrews doc, a Connor Storrie film and a Lin-Manuel Miranda musical",
-   "outlet": "Bozeman Daily Chronicle",
-   "url": "https://www.bozemandailychronicle.com/wire/lifestyles/sundance-lineup-includes-a-julie-andrews-doc-a-connor-storrie-film-and-a-lin-manuel/article_b69d0e47-bda8-55c7-b596-c5acde5745ca.html",
-   "importance": 6.6
-  },
-  {
-   "group": "Data Centres",
-   "topic": "Data Centres",
-   "headline": "NZ risks becoming an extraction site for Big Tech",
-   "outlet": "Newsroom",
-   "url": "https://newsroom.co.nz/2026/12/10/nz-risks-becoming-an-extraction-site-for-big-tech/",
-   "importance": 6.0
+   "headline": "Sundance Lineup 2027: Connor Storrie, Amanda Seyfried Head to Boulder",
+   "outlet": "Variety",
+   "url": "https://variety.com/2026/film/news/sundance-lineup-2027-connor-storrie-amanda-seyfried-boulder-1236969654/",
+   "importance": 6.8
   }
  ]
 }
