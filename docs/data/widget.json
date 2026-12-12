@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T08:14:15Z",
+ "generated_at": "2026-12-12T11:59:22Z",
  "items": [
   {
    "group": "US Politics",
@@ -10,20 +10,20 @@
    "importance": 8.5
   },
   {
-   "group": "Technology",
-   "topic": "Technology & Innovation",
-   "headline": "Franchises Dominate 60% Of Announcements At The 2026 Game Awards",
-   "outlet": "Forbes",
-   "url": "https://www.forbes.com/sites/kalaichik/2026/12/11/franchises-dominate-60-of-announcements-at-the-2026-game-awards/",
-   "importance": 8.5
-  },
-  {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Firefighters battling three blazes in Havelock North",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/emergencies_local/3181859/firefighters-battling-three-blazes-in-havelock-north",
+   "headline": "Coalition talks into 'nitty-gritty', bottom trawling looms as hurdle",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/11/coalition-talks-into-nitty-gritty-bottom-trawling-looms-as-hurdle/",
    "importance": 7.7
+  },
+  {
+   "group": "Technology",
+   "topic": "Technology & Innovation",
+   "headline": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "importance": 7.6
   }
  ]
 }
