@@ -1,45 +1,29 @@
 {
- "generated_at": "2026-12-11T11:48:39Z",
+ "generated_at": "2026-12-12T08:14:15Z",
  "items": [
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks",
-   "outlet": "Reuters",
-   "url": "https://www.reuters.com/legal/government/divided-us-congress-lurches-toward-weekend-government-shutdown-2026-12-10/",
-   "importance": 8.0
+   "headline": "US Senate advances short-term funding bill to avert government shutdown",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
+   "importance": 8.5
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "Dead Rising Wreckoning announced for PS5, Xbox Series, Switch 2, and PC",
-   "outlet": "Gematsu",
-   "url": "https://www.gematsu.com/2026/12/dead-rising-wreckoning-announced-for-ps5-xbox-series-switch-2-and-pc",
-   "importance": 8.0
+   "headline": "Franchises Dominate 60% Of Announcements At The 2026 Game Awards",
+   "outlet": "Forbes",
+   "url": "https://www.forbes.com/sites/kalaichik/2026/12/11/franchises-dominate-60-of-announcements-at-the-2026-game-awards/",
+   "importance": 8.5
   },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Coalition talks into 'nitty-gritty', bottom trawling looms as hurdle",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/11/coalition-talks-into-nitty-gritty-bottom-trawling-looms-as-hurdle/",
-   "importance": 7.7
-  },
-  {
-   "group": "Film",
-   "topic": "Film",
-   "headline": "Sundance Lineup 2027: Connor Storrie, Amanda Seyfried Head to Boulder",
-   "outlet": "Variety",
-   "url": "https://variety.com/2026/film/news/sundance-lineup-2027-connor-storrie-amanda-seyfried-boulder-1236969654/",
-   "importance": 7.5
-  },
-  {
-   "group": "Sport",
-   "topic": "All Blacks",
-   "headline": "All Blacks loose forward Peter Lakai re-signs with NZ Rugby",
+   "headline": "Firefighters battling three blazes in Havelock North",
    "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/sport/3106868/all-blacks-loose-forward-peter-lakai-re-signs-with-nz-rugby",
-   "importance": 6.4
+   "url": "https://www.rnz.co.nz/news/emergencies_local/3181859/firefighters-battling-three-blazes-in-havelock-north",
+   "importance": 7.7
   }
  ]
 }
