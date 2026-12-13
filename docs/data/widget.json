@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-12T11:59:22Z",
+ "generated_at": "2026-12-13T06:27:24Z",
  "items": [
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "US Senate advances short-term funding bill to avert government shutdown",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
+   "headline": "Republicans win two House runoffs in Louisiana",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304",
    "importance": 8.5
-  },
-  {
-   "group": "New Zealand",
-   "topic": "New Zealand",
-   "headline": "Coalition talks into 'nitty-gritty', bottom trawling looms as hurdle",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/11/coalition-talks-into-nitty-gritty-bottom-trawling-looms-as-hurdle/",
-   "importance": 7.7
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "outlet": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-   "importance": 7.6
+   "headline": "Today's NYT Strands Hints (and Answer) for Saturday, December 12, 2026",
+   "outlet": "Lifehacker",
+   "url": "https://lifehacker.com/entertainment/strands-nyt-hint-today-why-not-both-december-12-2026",
+   "importance": 8.4
+  },
+  {
+   "group": "New Zealand",
+   "topic": "New Zealand",
+   "headline": "Three people found dead after house fire in Hamilton",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/emergencies_local/3188900/three-people-found-dead-after-house-fire-in-hamilton",
+   "importance": 7.7
   }
  ]
 }
