@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T06:28:51Z",
+ "generated_at": "2026-12-14T10:15:32Z",
  "items": [
   {
    "group": "US Politics",
@@ -12,9 +12,9 @@
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Child and two adults killed in Hamilton house fire",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/emergencies_local/3201784/child-and-two-adults-killed-in-hamilton-house-fire",
+   "headline": "Volunteers pour out in search for missing Christchurch fisherman",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/13/volunteers-pour-out-in-search-for-missing-christchurch-fisherman/",
    "importance": 7.7
   },
   {
@@ -31,15 +31,15 @@
    "headline": "Black Caps enforcer delivers body blows in Perth",
    "outlet": "1News",
    "url": "https://www.1news.co.nz/2026/12/14/black-caps-enforcer-delivers-body-blows-in-perth/",
-   "importance": 6.9
+   "importance": 6.8
   },
   {
    "group": "Film",
    "topic": "Film",
-   "headline": "Universal First Studio To Cross $2B At 2026 Domestic Box Office",
-   "outlet": "Deadline",
-   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
-   "importance": 6.0
+   "headline": "Universal Crosses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026",
+   "outlet": "Variety",
+   "url": "https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/",
+   "importance": 6.5
   }
  ]
 }
