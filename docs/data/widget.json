@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T09:48:15Z",
+ "generated_at": "2026-12-14T06:28:51Z",
  "items": [
   {
    "group": "US Politics",
@@ -10,27 +10,35 @@
    "importance": 8.5
   },
   {
-   "group": "Technology",
-   "topic": "Technology & Innovation",
-   "headline": "Today's NYT Strands Hints (and Answer) for Saturday, December 12, 2026",
-   "outlet": "Lifehacker",
-   "url": "https://lifehacker.com/entertainment/strands-nyt-hint-today-why-not-both-december-12-2026",
-   "importance": 8.5
-  },
-  {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Opportunity in weekend talks with Luxon and Seymour",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/13/opportunity-in-weekend-talks-with-luxon-and-seymour/",
+   "headline": "Child and two adults killed in Hamilton house fire",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/emergencies_local/3201784/child-and-two-adults-killed-in-hamilton-house-fire",
    "importance": 7.7
   },
   {
-   "group": "Fertility",
-   "topic": "Fertility",
-   "headline": "Delhi High Court To Examine If Married Woman Can Undergo IVF Using Donor Sperm Without Estranged...",
-   "outlet": "Live Law",
-   "url": "https://www.livelaw.in/amp/high-court/delhi-high-court/delhi-high-court-to-examine-if-married-woman-can-undergo-ivf-using-donor-sperm-without-estranged-husbands-consent-561926",
+   "group": "Technology",
+   "topic": "Technology & Innovation",
+   "headline": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "importance": 7.6
+  },
+  {
+   "group": "Sport",
+   "topic": "Black Caps",
+   "headline": "Black Caps enforcer delivers body blows in Perth",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/14/black-caps-enforcer-delivers-body-blows-in-perth/",
+   "importance": 6.9
+  },
+  {
+   "group": "Film",
+   "topic": "Film",
+   "headline": "Universal First Studio To Cross $2B At 2026 Domestic Box Office",
+   "outlet": "Deadline",
+   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
    "importance": 6.0
   }
  ]
