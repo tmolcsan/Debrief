@@ -1,45 +1,53 @@
 {
- "generated_at": "2026-12-14T10:15:32Z",
+ "generated_at": "2026-12-15T12:42:08Z",
  "items": [
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Republicans win two House runoffs in Louisiana",
-   "outlet": "NBC News",
-   "url": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304",
+   "headline": "Supreme Court won’t stop Texas from requiring display of Ten Commandments in public schools",
+   "outlet": "CNN",
+   "url": "https://www.cnn.com/2026/12/14/politics/supreme-court-texas-10-commandments",
    "importance": 8.5
-  },
-  {
-   "group": "New Zealand",
-   "topic": "New Zealand",
-   "headline": "Volunteers pour out in search for missing Christchurch fisherman",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/13/volunteers-pour-out-in-search-for-missing-christchurch-fisherman/",
-   "importance": 7.7
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "In 2027, Apple could launch smart glasses and so many iPhones",
-   "outlet": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-   "importance": 7.6
-  },
-  {
-   "group": "Sport",
-   "topic": "Black Caps",
-   "headline": "Black Caps enforcer delivers body blows in Perth",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/14/black-caps-enforcer-delivers-body-blows-in-perth/",
-   "importance": 6.8
+   "headline": "Today's NYT Strands Hints (and Answer) for Monday, December 14, 2026",
+   "outlet": "Lifehacker",
+   "url": "https://lifehacker.com/entertainment/strands-nyt-hint-today-keep-on-the-sunny-side-december-14-2026",
+   "importance": 8.4
   },
   {
    "group": "Film",
    "topic": "Film",
-   "headline": "Universal Crosses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026",
+   "headline": "Sundance 2027 Short Film Lineup: Sinister Stepdads, Horrors Hiding in Man-Made Lakes, Mysterious Garbage Bags and More",
    "outlet": "Variety",
-   "url": "https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/",
-   "importance": 6.5
+   "url": "https://variety.com/2026/film/news/sundance-2027-short-film-lineup-1236972880/",
+   "importance": 8.0
+  },
+  {
+   "group": "New Zealand",
+   "topic": "New Zealand",
+   "headline": "Crews hope to contain 140ha forest fire as new blazes hit Canterbury",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/15/crews-hope-to-contain-140ha-forest-fire-as-new-blazes-hit-canterbury/",
+   "importance": 7.7
+  },
+  {
+   "group": "Sport",
+   "topic": "All Blacks",
+   "headline": "Beauden Barrett signs with Bristol Bears after 2027 World Cup",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/15/beauden-barrett-signs-with-bristol-bears-after-2027-world-cup/",
+   "importance": 7.4
+  },
+  {
+   "group": "Data Centres",
+   "topic": "Data Centres",
+   "headline": "Digital Realty Lands US$600M From APG for Data Centers",
+   "outlet": "StockTitan",
+   "url": "https://www.stocktitan.net/news/DLR/apg-anchors-digital-realty-s-stabilized-hyperscale-data-center-wurjc616ej15.html",
+   "importance": 6.2
   }
  ]
 }
