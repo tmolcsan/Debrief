@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T07:42:28Z",
+ "generated_at": "2026-12-16T09:58:04Z",
  "items": [
   {
    "group": "US Politics",
@@ -10,20 +10,12 @@
    "importance": 8.5
   },
   {
-   "group": "Film",
-   "topic": "Film",
-   "headline": "'Avengers: Doomsday' Breaks 'Endgame' Box Office Record",
-   "outlet": "Variety Australia",
-   "url": "https://au.variety.com/2026/film/box-office/avengers-doomsday-presale-box-office-43720/",
-   "importance": 8.0
-  },
-  {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Alleged burglar arrested after nine-hour tree standoff in Kaikohe",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/crime-and-justice/3232430/alleged-burglar-arrested-after-nine-hour-tree-standoff-in-kaikohe",
-   "importance": 7.6
+   "headline": "'No, we haven't': Opportunity yet to talk to NZ First in coalition talks",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/16/no-we-havent-opportunity-yet-to-talk-to-nz-first-in-coalition-talks/",
+   "importance": 7.7
   },
   {
    "group": "Technology",
@@ -39,7 +31,15 @@
    "headline": "All Blacks wing Moorby recommits to NZ Rugby",
    "outlet": "1News",
    "url": "https://www.1news.co.nz/2026/12/15/all-blacks-wing-moorby-recommits-to-nz-rugby/",
-   "importance": 6.8
+   "importance": 6.7
+  },
+  {
+   "group": "Film",
+   "topic": "Film",
+   "headline": "'Doomsday', 'Dune 3' Drive AMC to Record $100M+ Presales",
+   "outlet": "Deadline",
+   "url": "https://deadline.com/2026/12/doomsday-dune-3-amc-presales-record-box-office-1237249305/",
+   "importance": 6.4
   }
  ]
 }
