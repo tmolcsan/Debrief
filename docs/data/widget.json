@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:15:37Z",
+ "generated_at": "2026-12-16T07:42:28Z",
  "items": [
   {
    "group": "US Politics",
@@ -7,47 +7,39 @@
    "headline": "Supreme Court won’t stop Texas from requiring display of Ten Commandments in public schools",
    "outlet": "CNN",
    "url": "https://www.cnn.com/2026/12/14/politics/supreme-court-texas-10-commandments",
-   "importance": 8.2
-  },
-  {
-   "group": "New Zealand",
-   "topic": "New Zealand",
-   "headline": "Crews hope to contain 140ha forest fire as new blazes hit Canterbury",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/15/crews-hope-to-contain-140ha-forest-fire-as-new-blazes-hit-canterbury/",
-   "importance": 7.7
-  },
-  {
-   "group": "Technology",
-   "topic": "Technology & Innovation",
-   "headline": "Fujifilm issues warning as vibe-coded firmware goes viral",
-   "outlet": "The Verge",
-   "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-   "importance": 7.7
-  },
-  {
-   "group": "Sport",
-   "topic": "All Blacks",
-   "headline": "Beauden Barrett signs with Bristol Bears after 2027 World Cup",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/15/beauden-barrett-signs-with-bristol-bears-after-2027-world-cup/",
-   "importance": 7.6
+   "importance": 8.5
   },
   {
    "group": "Film",
    "topic": "Film",
-   "headline": "Universal Crosses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026",
-   "outlet": "Variety",
-   "url": "https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/",
-   "importance": 7.1
+   "headline": "'Avengers: Doomsday' Breaks 'Endgame' Box Office Record",
+   "outlet": "Variety Australia",
+   "url": "https://au.variety.com/2026/film/box-office/avengers-doomsday-presale-box-office-43720/",
+   "importance": 8.0
   },
   {
-   "group": "Data Centres",
-   "topic": "Data Centres",
-   "headline": "Digital Realty Lands US$600M From APG for Data Centers",
-   "outlet": "StockTitan",
-   "url": "https://www.stocktitan.net/news/DLR/apg-anchors-digital-realty-s-stabilized-hyperscale-data-center-wurjc616ej15.html",
-   "importance": 6.3
+   "group": "New Zealand",
+   "topic": "New Zealand",
+   "headline": "Alleged burglar arrested after nine-hour tree standoff in Kaikohe",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/crime-and-justice/3232430/alleged-burglar-arrested-after-nine-hour-tree-standoff-in-kaikohe",
+   "importance": 7.6
+  },
+  {
+   "group": "Technology",
+   "topic": "Technology & Innovation",
+   "headline": "Sky blue is the future of LG’s RGB LED TVs",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+   "importance": 7.6
+  },
+  {
+   "group": "Sport",
+   "topic": "All Blacks",
+   "headline": "All Blacks wing Moorby recommits to NZ Rugby",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/15/all-blacks-wing-moorby-recommits-to-nz-rugby/",
+   "importance": 6.8
   }
  ]
 }
