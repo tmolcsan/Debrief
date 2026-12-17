@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T23:04:40Z",
+ "generated_at": "2026-12-17T02:50:40Z",
  "items": [
   {
    "group": "Sport",
@@ -10,36 +10,36 @@
    "importance": 8.5
   },
   {
-   "group": "US Politics",
-   "topic": "US Politics",
-   "headline": "Supreme Court to decide constitutionality of high-capacity magazines ban",
-   "outlet": "The Hill",
-   "url": "https://thehill.com/regulation/court-battles/6284551-supreme-court-high-capacity-gun-magazine-ban-case/",
+   "group": "New Zealand",
+   "topic": "New Zealand",
+   "headline": "'Out of control': Goff condemns Auckland mayor over abuse of journalist",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/political/3243566/out-of-control-goff-condemns-auckland-mayor-over-abuse-of-journalist",
    "importance": 8.1
   },
   {
-   "group": "New Zealand",
-   "topic": "New Zealand",
-   "headline": "The end of a 16-year wait: Inside the Pike River tragedy",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/regional/3243158/the-end-of-a-16-year-wait-inside-the-pike-river-tragedy",
-   "importance": 7.7
+   "group": "US Politics",
+   "topic": "US Politics",
+   "headline": "House advances farm bill with rare help from Democrats",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/house/6272318-house-democrats-gop-farm-bill-assistance/",
+   "importance": 8.1
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-   "outlet": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-   "importance": 7.7
+   "headline": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+   "importance": 7.6
   },
   {
    "group": "Film",
    "topic": "Film",
-   "headline": "Sundance 2027 Lineup: The Festival’s Boulder Debut",
-   "outlet": "Boulder Weekly",
-   "url": "https://boulderweekly.com/sundance-film-festival-2027/sundance-2027-lineup-the-festivals-boulder-debut/",
-   "importance": 6.9
+   "headline": "Sundance reveals film lineup for its first festival in Colorado",
+   "outlet": "KSUT Public Radio",
+   "url": "https://www.ksut.org/culture/2026-12-12/sundance-reveals-film-lineup-for-its-first-festival-in-colorado",
+   "importance": 6.3
   }
  ]
 }
