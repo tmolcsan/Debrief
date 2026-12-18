@@ -1,28 +1,20 @@
 {
- "generated_at": "2026-12-17T20:35:30Z",
+ "generated_at": "2026-12-18T01:48:39Z",
  "items": [
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "House overrides Trump’s veto of Epstein bill – video",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/video/2026/dec/17/house-overrides-trumps-veto-of-epstein-bill-video",
-   "importance": 8.5
+   "headline": "Supreme Court to hear DOJ's appeal on E. Jean Carroll's case",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6081635/supreme-court-to-hear-dojs-appeal-on-e-jean-carrolls-case",
+   "importance": 7.9
   },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Why did Pike River families wait 16 years for justice?",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/crime-and-justice/3255433/why-did-pike-river-families-wait-16-years-for-justice",
-   "importance": 7.7
-  },
-  {
-   "group": "Technology",
-   "topic": "Technology & Innovation",
-   "headline": "LG announces \"AI sidekick\" software for its 2027 monitors",
-   "outlet": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+   "headline": "781kg of meth seized in New Zealand's biggest bust",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/18/781kg-of-meth-seized-in-new-zealands-biggest-bust/",
    "importance": 7.7
   },
   {
@@ -34,12 +26,12 @@
    "importance": 7.2
   },
   {
-   "group": "Film",
-   "topic": "Film",
-   "headline": "2027 Sundance Film Festival announces closing night selection",
-   "outlet": "Screen Daily",
-   "url": "https://www.screendaily.com/news/2027-sundance-film-festival-announces-closing-night-selection/5223468.article",
-   "importance": 6.0
+   "group": "Technology",
+   "topic": "Technology & Innovation",
+   "headline": "Steam's Winter Sale Is Live With the Last Good PC Gaming Sale of 2026",
+   "outlet": "Polygon.com",
+   "url": "https://www.polygon.com/steam-winter-sale-best-discounts-price-cut-goty-game-picks/",
+   "importance": 7.1
   }
  ]
 }
