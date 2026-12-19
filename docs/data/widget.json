@@ -1,45 +1,45 @@
 {
- "generated_at": "2026-12-19T01:42:09Z",
+ "generated_at": "2026-12-19T19:50:57Z",
  "items": [
-  {
-   "group": "New Zealand",
-   "topic": "New Zealand",
-   "headline": "Man charged over Pike River 'should not be facing this alone', father of youngest victim says",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/crime-and-justice/3269271/man-charged-over-pike-river-should-not-be-facing-this-alone-father-of-youngest-victim-says",
-   "importance": 8.0
-  },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "3 arrested in deadly Florida campsite shooting days after officials said no charges would be filed",
-   "outlet": "CBS News",
-   "url": "https://www.cbsnews.com/news/carey-vinson-florida-campsite-shooting-arrests/",
-   "importance": 7.7
+   "headline": "Rubio says Somali refugees in US without permanent residence status can be deported",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+   "importance": 8.1
+  },
+  {
+   "group": "New Zealand",
+   "topic": "New Zealand",
+   "headline": "Wayne Brown accused of making inappropriate comments at gala dinner",
+   "outlet": "Stuff",
+   "url": "https://www.stuff.co.nz/nz-news/361072990/wayne-brown-accused-making-inappropriate-comments-gala-dinner",
+   "importance": 7.6
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "outlet": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "importance": 7.7
+   "headline": "Are TV companies cheating on benchmarks?",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+   "importance": 7.6
+  },
+  {
+   "group": "Data Centres",
+   "topic": "Data Centres",
+   "headline": "Hyperscale Data, Inc. (GPUS) Gets Permit for 20 MW Data Center Build-Out",
+   "outlet": "TradingView",
+   "url": "https://www.tradingview.com/news/tradingview:dc38254c6d29c:0-hyperscale-data-inc-gpus-gets-permit-for-20-mw-data-center-build-out/",
+   "importance": 7.4
   },
   {
    "group": "Film",
    "topic": "Film",
-   "headline": "'Avengers: Doomsday' Breaks 'Endgame' Box Office Record",
-   "outlet": "Variety Australia",
-   "url": "https://au.variety.com/2026/film/box-office/avengers-doomsday-presale-box-office-43720/",
-   "importance": 7.2
-  },
-  {
-   "group": "Sport",
-   "topic": "Arsenal",
-   "headline": "Arsenal latest: Mikel Arteta confirms new Martin Odegaard contract talks",
-   "outlet": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13625341/arsenal-latest-mikel-arteta-confirms-new-martin-odegaard-contract-talks",
-   "importance": 7.1
+   "headline": "'Avengers: Doomsday' Breaks Opening Day Record with $180 Million",
+   "outlet": "Variety",
+   "url": "https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/",
+   "importance": 6.5
   }
  ]
 }
