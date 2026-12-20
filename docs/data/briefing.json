@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:50:57Z",
+ "generated_at": "2026-12-20T01:27:27Z",
  "ai": {
   "provider": "auto",
   "calls": 0,
@@ -154,68 +154,129 @@
  ],
  "stories": [
   {
-   "id": "6ad543040e1b",
-   "topic": "us-politics",
-   "headline": "Rubio says Somali refugees in US without permanent residence status can be deported",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+   "id": "77c3d3e6416c",
+   "topic": "nz",
+   "headline": "Chemical spill closes major Dunedin road, snarling traffic in the city",
+   "outlet": "Stuff",
+   "url": "https://www.stuff.co.nz/nz-news/361073170/chemical-spill-closes-major-dunedin-road-snarling-traffic-city",
    "paywalled": false,
-   "summary": "Secretary of state claimed they posed a national security threat, which allows DHS to begin removal proceedings",
-   "importance": 8.1,
-   "outlets": [
-    "WSJ",
-    "The New York Times",
-    "PBS",
-    "CNN",
-    "U.S. Department of State (.gov)",
-    "The Guardian"
-   ],
-   "n_outlets": 6,
-   "first_seen": "2026-12-19T16:16:45Z",
-   "last_seen": "2026-12-19T17:43:00Z",
-   "ai": false
-  },
-  {
-   "id": "e3d879cadd49",
-   "topic": "us-politics",
-   "headline": "Congress passes first farm bill in eight years, updating subsidies for farmers",
-   "outlet": "NPR",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6085592/congress-passes-first-farm-bill-in-eight-years-updating-subsidies-for-farmers",
-   "paywalled": false,
-   "summary": "Congress passed a Farm Bill for the first time in eight years. It updates farm subsidies and gives farmers some peace of mind.",
-   "importance": 8.0,
-   "outlets": [
-    "NPR",
-    "CNN",
-    "Reuters",
-    "The Hill",
-    "KTVQ",
-    "NOTUS"
-   ],
-   "n_outlets": 6,
-   "first_seen": "2026-12-18T15:55:16Z",
-   "last_seen": "2026-12-19T12:37:34Z",
-   "ai": false
-  },
-  {
-   "id": "be6292e1c39f",
-   "topic": "us-politics",
-   "headline": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
-   "outlet": "AP News",
-   "url": "https://apnews.com/article/weather-snow-rain-christmas-travel-c942ee3c4aee9c25d021020842536f7b",
-   "paywalled": false,
-   "summary": "Also reported as “Heavy rain could snarl Christmas week travel plans” (Yahoo) and “Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding” (FOX Weather).",
+   "summary": "An acrid smell is lingering on a major Dunedin road after a chemical spill.",
    "importance": 7.7,
    "outlets": [
-    "AP News",
-    "FOX Weather",
-    "The Washington Post",
-    "Yahoo",
-    "WMUR"
+    "Stuff",
+    "RNZ",
+    "NZ Herald",
+    "ODT",
+    "1News"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-19T18:51:00Z",
-   "last_seen": "2026-12-19T18:51:00Z",
+   "first_seen": "2026-12-19T23:22:17Z",
+   "last_seen": "2026-12-19T23:22:17Z",
+   "ai": false
+  },
+  {
+   "id": "4cbce0b5cccc",
+   "topic": "nz",
+   "headline": "Christmas is in five days - here's what the weather has in store",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/weather/3279570/christmas-is-in-five-days-here-s-what-the-weather-has-in-store",
+   "paywalled": false,
+   "summary": "Much of the country is expected to experience unsettled weather conditions in the lead-up to Christmas with rain and wind moving south through the country.",
+   "importance": 7.7,
+   "outlets": [
+    "RNZ",
+    "Stuff",
+    "NZ Herald",
+    "ODT",
+    "WeatherWatch"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-19T22:04:21Z",
+   "last_seen": "2026-12-19T22:04:21Z",
+   "ai": false
+  },
+  {
+   "id": "7f870992e074",
+   "topic": "nz",
+   "headline": "Wrong way: Police track down motorist filmed driving over Christchurch footbridge",
+   "outlet": "NZ Herald",
+   "url": "https://www.nzherald.co.nz/nz/christchurch/car-driven-over-christchurch-footbridge-rogue-driver-tracked-down-by-police/MDHCUSNSG5ACPIQERBAIIUWYE4/",
+   "paywalled": false,
+   "summary": "A 46-year-old man was arrested on unrelated matters and is assisting police.",
+   "importance": 7.7,
+   "outlets": [
+    "NZ Herald",
+    "Stuff",
+    "The Press",
+    "New Zealand Police",
+    "Chris Lynch Media"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-19T20:00:44Z",
+   "last_seen": "2026-12-19T20:00:44Z",
+   "ai": false
+  },
+  {
+   "id": "3e600784ce45",
+   "topic": "us-politics",
+   "headline": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+   "paywalled": false,
+   "summary": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk",
+   "importance": 7.7,
+   "outlets": [
+    "The Guardian",
+    "The New York Times",
+    "ABC News - Breaking News, Latest News and Videos",
+    "CNN",
+    "Politico"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-19T22:38:37Z",
+   "last_seen": "2026-12-19T22:51:00Z",
+   "ai": false
+  },
+  {
+   "id": "b5aa2508846b",
+   "topic": "us-politics",
+   "headline": "3 people survive US strike on alleged drug boat",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/news/2026/12/19/us-boat-strike-survivors-south-america-01222002",
+   "paywalled": false,
+   "summary": "Also reported as “US strike on alleged drug vessel in Pacific Ocean leaves three survivors” (The Guardian) and “Three survive US strike on alleged drug-smuggling boat in Pacific” (KOMO).",
+   "importance": 7.7,
+   "outlets": [
+    "Politico",
+    "The Guardian",
+    "KOMO",
+    "AP News",
+    "The Hill"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-19T22:49:00Z",
+   "last_seen": "2026-12-19T22:49:00Z",
+   "ai": false
+  },
+  {
+   "id": "968e2c749523",
+   "topic": "us-politics",
+   "headline": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+   "paywalled": false,
+   "summary": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
+   "importance": 7.7,
+   "outlets": [
+    "NPR",
+    "Yahoo",
+    "FOX Weather",
+    "The New York Times",
+    "The Washington Post"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-19T22:31:42Z",
+   "last_seen": "2026-12-19T22:31:42Z",
    "ai": false
   },
   {
@@ -229,144 +290,57 @@
    "importance": 7.7,
    "outlets": [
     "NBC News",
-    "KTVU",
     "The New York Times",
+    "KRON4",
     "ABC7 Bay Area",
-    "KRON4"
+    "KTVU"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-19T18:44:25Z",
-   "last_seen": "2026-12-19T18:44:25Z",
+   "first_seen": "2026-12-19T20:34:25Z",
+   "last_seen": "2026-12-19T20:34:25Z",
    "ai": false
   },
   {
-   "id": "cfbb9ac79b2c",
+   "id": "3bb2fa2d3585",
    "topic": "us-politics",
-   "headline": "Vance tests 2028 message with young conservatives after Republican midterm losses",
-   "outlet": "Reuters",
-   "url": "https://www.reuters.com/world/us/vance-tests-2028-message-with-young-conservatives-after-republican-midterm-2026-12-19/",
+   "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "outlet": "BBC",
+   "url": "https://www.bbc.com/news/articles/cqy7r713k6m4o",
    "paywalled": false,
-   "summary": "Also reported as “Demoralized young conservatives are divided on their future — and Vance” (CNN) and “Vance is taking center stage at the Turning Point conference as he considers a run for president” (AP News).",
-   "importance": 7.7,
-   "outlets": [
-    "Reuters",
-    "The New York Times",
-    "CNN",
-    "Politico",
-    "AP News"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-19T15:24:58Z",
-   "last_seen": "2026-12-19T15:24:58Z",
-   "ai": false
-  },
-  {
-   "id": "118e389f005f",
-   "topic": "nz",
-   "headline": "Wayne Brown accused of making inappropriate comments at gala dinner",
-   "outlet": "Stuff",
-   "url": "https://www.stuff.co.nz/nz-news/361072990/wayne-brown-accused-making-inappropriate-comments-gala-dinner",
-   "paywalled": false,
-   "summary": "Rochelle Moffitt says she was shocked by what the mayor said.",
+   "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
    "importance": 7.6,
    "outlets": [
-    "Stuff",
-    "NZ Herald",
     "BBC",
-    "RNZ",
-    "The Post NZ"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-19T04:55:13Z",
-   "last_seen": "2026-12-19T04:55:13Z",
-   "ai": false
-  },
-  {
-   "id": "92361d8299d5",
-   "topic": "us-politics",
-   "headline": "A year after ICE killings in Minneapolis shocked the US, justice remains elusive",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/ice-raids-minneapolis-justice",
-   "paywalled": false,
-   "summary": "Alex Pretti’s killer has been charged, but in Minneapolis victims and advocates say the Trump administration has helped other officials involved in Operation Metro Surge avoid accountability",
-   "importance": 7.6,
-   "outlets": [
-    "The Guardian",
-    "Yahoo",
-    "CNN",
-    "NBC News",
-    "The New York Times"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-19T12:00:00Z",
-   "last_seen": "2026-12-19T12:00:39Z",
-   "ai": false
-  },
-  {
-   "id": "2a73eda394b0",
-   "topic": "us-politics",
-   "headline": "Supreme Court to hear DOJ's appeal on E. Jean Carroll's case",
-   "outlet": "NPR",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6081635/supreme-court-to-hear-dojs-appeal-on-e-jean-carrolls-case",
-   "paywalled": false,
-   "summary": "The Supreme Court has revived President Trump's challenge to a multimillion-dollar jury award won by writer E. Jean Carroll.",
-   "importance": 7.6,
-   "outlets": [
-    "SCOTUSblog",
-    "NPR",
-    "PBS",
-    "BBC",
-    "Al Jazeera",
-    "AP News",
-    "The Guardian",
-    "Politico",
-    "The New York Times"
-   ],
-   "n_outlets": 9,
-   "first_seen": "2026-12-16T14:41:36Z",
-   "last_seen": "2026-12-19T01:28:00Z",
-   "ai": false
-  },
-  {
-   "id": "99aa4f2240f2",
-   "topic": "us-politics",
-   "headline": "Trump says he’ll meet with Kim Jong Un ‘sometime next year,’ threatens to pull troops from South Korea",
-   "outlet": "NBC News",
-   "url": "https://www.nbcnews.com/world/north-korea/trump-says-ll-meet-kim-jong-un-sometime-year-threatens-pull-troops-sou-rcna615459",
-   "paywalled": false,
-   "summary": "During a meeting at his Mar-a-Lago estate with South Korean President Lee Jae Myung, Trump bristled at the cost of U.S. forces providing protection to South Korea.",
-   "importance": 7.6,
-   "outlets": [
-    "NBC News",
-    "The Guardian",
-    "Reuters",
     "The Washington Post",
-    "The New York Times"
+    "The New York Times",
+    "The Guardian",
+    "The Times of Israel"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-19T09:33:27Z",
-   "last_seen": "2026-12-19T09:33:27Z",
+   "first_seen": "2026-12-19T19:12:38Z",
+   "last_seen": "2026-12-19T19:12:38Z",
    "ai": false
   },
   {
-   "id": "cb80b37f2703",
+   "id": "6904a4f2a1b2",
    "topic": "tech",
-   "headline": "Are TV companies cheating on benchmarks?",
-   "outlet": "The Verge",
-   "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+   "headline": "The 12 Best Family-Friendly Video Games Of 2026 To Play With Your Kids Or Siblings",
+   "outlet": "GameSpot",
+   "url": "https://www.gamespot.com/articles/best-family-friendly-video-games/",
    "paywalled": false,
-   "summary": "Rtings found its tests referenced in the firmware on multiple TVs.",
-   "importance": 7.6,
+   "summary": "Also reported as “Here are 4 of the best new family games for your Christmas break” (KSL News) and “Sleigh All Day, Play All Night” (Deccan Chronicle).",
+   "importance": 7.5,
    "outlets": [
-    "The Verge",
-    "Ars Technica",
-    "Hackaday",
-    "VideoCardz.com",
-    "The Korea Times"
+    "GameSpot",
+    "The Guardian",
+    "KSL News",
+    "Deccan Chronicle",
+    "LadiesGamers",
+    "Bloomberg.com"
    ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-19T14:00:00Z",
-   "last_seen": "2026-12-19T14:00:00Z",
+   "n_outlets": 6,
+   "first_seen": "2026-12-18T18:00:01Z",
+   "last_seen": "2026-12-19T16:01:54Z",
    "ai": false
   },
   {
@@ -383,7 +357,7 @@
     "Electronic Frontier Foundation",
     "Lifehacker",
     "The Register",
-    "CNET"
+    "iClarified"
    ],
    "n_outlets": 5,
    "first_seen": "2026-12-18T22:19:44Z",
@@ -391,24 +365,155 @@
    "ai": false
   },
   {
-   "id": "691fac62cb76",
-   "topic": "tech",
-   "headline": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-   "outlet": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "id": "e3d879cadd49",
+   "topic": "us-politics",
+   "headline": "Congress passes first farm bill in eight years, updating subsidies for farmers",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6085592/congress-passes-first-farm-bill-in-eight-years-updating-subsidies-for-farmers",
    "paywalled": false,
-   "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-   "importance": 7.5,
+   "summary": "Congress passed a Farm Bill for the first time in eight years. It updates farm subsidies and gives farmers some peace of mind.",
+   "importance": 7.4,
    "outlets": [
-    "Ars Technica",
-    "blog.google",
-    "Yahoo Finance",
-    "The GitHub Blog",
-    "Google for Developers Blog"
+    "NPR",
+    "The Hill",
+    "WCAX",
+    "Politico",
+    "CBS News",
+    "NOTUS"
+   ],
+   "n_outlets": 6,
+   "first_seen": "2026-12-18T15:55:16Z",
+   "last_seen": "2026-12-19T12:37:34Z",
+   "ai": false
+  },
+  {
+   "id": "4c42a837dd07",
+   "topic": "nz",
+   "headline": "One Christchurch store sells 13 Lotto Second Division winning lines",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/20/one-christchurch-store-sells-13-lotto-second-division-winning-lines/",
+   "paywalled": false,
+   "summary": "A Lotto NZ spokesperson said it was \"very likely\" one player had repeated the same Lotto numbers across multiple lines, a strategy that paid off when the numbers matched for Second Division.",
+   "importance": 7.2,
+   "outlets": [
+    "1News",
+    "Stuff",
+    "NZ Herald",
+    "Chris Lynch Media"
+   ],
+   "n_outlets": 4,
+   "first_seen": "2026-12-20T00:36:35Z",
+   "last_seen": "2026-12-20T00:36:35Z",
+   "ai": false
+  },
+  {
+   "id": "2857e8f3bd76",
+   "topic": "us-politics",
+   "headline": "Supreme Court won’t stop Texas from requiring display of Ten Commandments in public schools",
+   "outlet": "CNN",
+   "url": "https://www.cnn.com/2026/12/14/politics/supreme-court-texas-10-commandments",
+   "paywalled": false,
+   "summary": "The Supreme Court declined Monday to review a challenge to state laws that require the Ten Commandments to be posted in public schools, letting stand a decision from a conservative appeals court that permitted those displays.",
+   "importance": 7.2,
+   "outlets": [
+    "Louisiana Illuminator",
+    "Truthout",
+    "Deseret News",
+    "Houston Public Media",
+    "Yahoo",
+    "The Guardian",
+    "SCOTUSblog",
+    "American Civil Liberties Union",
+    "CNN"
+   ],
+   "n_outlets": 9,
+   "first_seen": "2026-12-14T14:35:42Z",
+   "last_seen": "2026-12-15T00:20:36Z",
+   "ai": false
+  },
+  {
+   "id": "bc6f287cdfa0",
+   "topic": "us-politics",
+   "headline": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
+   "paywalled": false,
+   "summary": "Also reported as “Lutnick Raised Interesting Questions About Bessent and Greer” (Bloomberg) and “A Kill Switch for AI Chips Is a Security Nightmare” (WIRED).",
+   "importance": 7.2,
+   "outlets": [
+    "CBS News",
+    "WIRED",
+    "NBC News",
+    "Bloomberg"
+   ],
+   "n_outlets": 4,
+   "first_seen": "2026-12-19T21:52:31Z",
+   "last_seen": "2026-12-19T21:52:31Z",
+   "ai": false
+  },
+  {
+   "id": "6ef126e6f132",
+   "topic": "golf",
+   "headline": "Former LIV players Brooks Koepka, Henrik Stenson tee off at PNC Championship",
+   "outlet": "ESPN",
+   "url": "https://www.espn.com/golf/story/_/id/50821785/former-liv-players-koepka-stenson-playing-pnc-championship",
+   "paywalled": false,
+   "summary": "Also reported as “Full return for Koepka and Stenson. The former LIV players are at the PNC Championship” (The Killeen Daily Herald) and “koepka-stenson-liv-golf-pnc-championship: Latest Updates” (Audacy).",
+   "importance": 7.1,
+   "outlets": [
+    "Dallas Hoops Journal",
+    "ESPN",
+    "Audacy",
+    "Ottumwa Courier",
+    "The Killeen Daily Herald",
+    "Cecil Daily",
+    "KFOR"
+   ],
+   "n_outlets": 7,
+   "first_seen": "2026-12-17T22:02:19Z",
+   "last_seen": "2026-12-19T05:23:47Z",
+   "ai": false
+  },
+  {
+   "id": "b72f89d021e1",
+   "topic": "tech",
+   "headline": "James Bond Will Return In a ‘007 First Light’ Sequel",
+   "outlet": "Gizmodo",
+   "url": "https://gizmodo.com/james-bond-will-return-in-a-007-first-light-sequel-2000854418",
+   "paywalled": false,
+   "summary": "Also reported as “007 First Light will return - IO Interactive working on sequel to James Bond game” (BBC) and “Marvel Officially Makes Controversial Change to Post-Credits Release” (Collider).",
+   "importance": 7.1,
+   "outlets": [
+    "Gizmodo",
+    "The Guardian",
+    "Collider",
+    "BBC",
+    "IGN"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-18T16:33:45Z",
-   "last_seen": "2026-12-18T16:33:45Z",
+   "first_seen": "2026-12-19T19:50:50Z",
+   "last_seen": "2026-12-19T19:50:50Z",
+   "ai": false
+  },
+  {
+   "id": "4f3dcbdcab6f",
+   "topic": "tech",
+   "headline": "The security nightmare hiding inside OpenAI's Skydive",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+   "paywalled": false,
+   "summary": "Also reported as “ChatGPT’s Skydive voice control is now on Windows” (The Verge) and “Will We Just Tell Our Computers What to Do?” (New York Magazine).",
+   "importance": 7.1,
+   "outlets": [
+    "Axios",
+    "OpenAI",
+    "New York Magazine",
+    "The Verge",
+    "PCMag"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-19T15:26:24Z",
+   "last_seen": "2026-12-19T15:26:24Z",
    "ai": false
   },
   {
@@ -419,9 +524,8 @@
    "url": "https://www.tradingview.com/news/tradingview:dc38254c6d29c:0-hyperscale-data-inc-gpus-gets-permit-for-20-mw-data-center-build-out/",
    "paywalled": false,
    "summary": "Hyperscale Data received city approval to complete the initial 20 MW of critical AI compute capacity at its Michigan data center. The company expects all 20 MW to be operating by Q2 2027.Material DetailsContext by AI AnalystThis advances a previously announced data-center services agreement and mov…",
-   "importance": 7.4,
+   "importance": 7.1,
    "outlets": [
-    "TipRanks",
     "Nasdaq",
     "StockTitan",
     "TradingView",
@@ -432,72 +536,9 @@
     "www.marketscreener.com",
     "PR Newswire"
    ],
-   "n_outlets": 10,
+   "n_outlets": 9,
    "first_seen": "2026-12-18T18:01:00Z",
-   "last_seen": "2026-12-19T08:14:39Z",
-   "ai": false
-  },
-  {
-   "id": "4f3dcbdcab6f",
-   "topic": "tech",
-   "headline": "The security nightmare hiding inside OpenAI's Skydive",
-   "outlet": "Axios",
-   "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
-   "paywalled": false,
-   "summary": "Also reported as “Sam Altman Says Skydive Is the Next iPhone. I Tried It, and It's More Like the iPhone Duo” (PCMag) and “ChatGPT’s Skydive voice control is now on Windows” (The Verge).",
-   "importance": 7.2,
-   "outlets": [
-    "Axios",
-    "OpenAI",
-    "New York Magazine",
-    "The Verge",
-    "PCMag"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-19T15:24:57Z",
-   "last_seen": "2026-12-19T15:24:57Z",
-   "ai": false
-  },
-  {
-   "id": "48717577cb7d",
-   "topic": "tech",
-   "headline": "Moto Razr Flex pictured next to iPhone Duo, vivo S70 arrives, Week 51 in review - GSMArena.com news",
-   "outlet": "GSMArena.com",
-   "url": "https://www.gsmarena.com/moto_razr_flex_pictured_next_to_iphone_duo_vivo_s70_arrives_week_51_in_review-news-75985.php",
-   "paywalled": false,
-   "summary": "Also reported as “Motorola’s compact iPhone Duo rival poses for real-life photos” (Notebookcheck) and “Motorola's Galaxy Z Fold 8 competitor may launch with a year-old chip, but with a twist” (PhoneArena).",
-   "importance": 7.2,
-   "outlets": [
-    "GSMArena.com",
-    "Android Police",
-    "HotHardware",
-    "PhoneArena",
-    "Notebookcheck"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-19T14:42:41Z",
-   "last_seen": "2026-12-19T14:42:41Z",
-   "ai": false
-  },
-  {
-   "id": "5e0ceeb67b88",
-   "topic": "nz",
-   "headline": "223kg of meth found in duffel bags in shipping container at Tauranga",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/19/223kg-of-meth-seized-in-duffel-bags-in-shipping-container-at-tauranga/",
-   "paywalled": false,
-   "summary": "It's the second big bust announced in as many days, after police revealed a record-setting 781kg methamphetamine seizure on Friday.",
-   "importance": 7.1,
-   "outlets": [
-    "1News",
-    "NZ Herald",
-    "Stuff",
-    "New Zealand Police",
-    "RNZ"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-19T18:40:48Z",
-   "last_seen": "2026-12-19T18:40:48Z",
+   "last_seen": "2026-12-19T02:08:00Z",
    "ai": false
   },
   {
@@ -507,7 +548,7 @@
    "outlet": "ESPN",
    "url": "https://www.espn.com/golf/story/_/id/50797787/scheffler-matches-woods-5th-straight-pga-tour-player-year",
    "paywalled": false,
-   "summary": "Also reported as “Scottie Scheffler wins fifth straight PGA Tour player of the year award” (Golf Channel) and “Scottie Scheffler wins PGA Tour's Player of the Year award for a fifth straight time, matching Tiger Woods' record” (Yahoo Sports).",
+   "summary": "Also reported as “Scottie Scheffler joins Tiger as only players to win PGA Tour player of the year 5 straight times” (Bozeman Daily Chronicle) and “Scottie Scheffler wins PGA Tour's Player of the Year award for a fifth straight time, matching Tiger Woods' record” (Yahoo Sports).",
    "importance": 7.0,
    "outlets": [
     "Golf Channel",
@@ -520,73 +561,113 @@
     "ESPN"
    ],
    "n_outlets": 8,
-   "first_seen": "2026-12-16T13:25:13Z",
+   "first_seen": "2026-12-16T13:30:00Z",
    "last_seen": "2026-12-16T23:37:09Z",
    "ai": false
   },
   {
-   "id": "2c4d473c78c8",
+   "id": "0288f0912159",
    "topic": "tech",
-   "headline": "ChatGPT Voice on iPhone gets full-duplex video",
-   "outlet": "9to5Mac",
-   "url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/",
+   "headline": "GTA 6 Online Year-End Bet Sits at 1% as 77% of Market Volume Lands in 24 Hours",
+   "outlet": "shattered.io",
+   "url": "https://shattered.io/gta-6-online-market-1-percent-manifold-77-percent-volume-dec-18/",
    "paywalled": false,
-   "summary": "ChatGPT Voice on iPhone can follow your screen or camera while it talks. Here’s how to use GPT-Live-1.2 and which plans include video.",
+   "summary": "A Manifold market on a GTA 6 Online launch by December 31 sits at just 1% as of December 18, 2026, after 77% of its lifetime volume traded in 24 hours.",
    "importance": 7.0,
+   "outlets": [
+    "shattered.io",
+    "Yahoo Tech",
+    "GameRant",
+    "GameGPU",
+    "OpenCritic"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-18T17:03:03Z",
+   "last_seen": "2026-12-18T17:03:03Z",
+   "ai": false
+  },
+  {
+   "id": "a367a16582b0",
+   "topic": "tech",
+   "headline": "Google launches Gemini Helium AI model that can cut coding costs",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+   "paywalled": false,
+   "summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+   "importance": 7.0,
+   "outlets": [
+    "CNBC",
+    "The GitHub Blog",
+    "Ars Technica",
+    "Yahoo Finance",
+    "blog.google"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-18T16:00:01Z",
+   "last_seen": "2026-12-18T16:00:01Z",
+   "ai": false
+  },
+  {
+   "id": "118e389f005f",
+   "topic": "nz",
+   "headline": "Wayne Brown accused of making inappropriate comments at gala dinner",
+   "outlet": "Stuff",
+   "url": "https://www.stuff.co.nz/nz-news/361072990/wayne-brown-accused-making-inappropriate-comments-gala-dinner",
+   "paywalled": false,
+   "summary": "Rochelle Moffitt says she was shocked by what the mayor said.",
+   "importance": 6.9,
+   "outlets": [
+    "Stuff",
+    "NZ Herald",
+    "BBC",
+    "RNZ",
+    "1News"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-19T04:55:13Z",
+   "last_seen": "2026-12-19T04:55:13Z",
+   "ai": false
+  },
+  {
+   "id": "429b6ea5eef8",
+   "topic": "tech",
+   "headline": "Dummy units reveal new iPhone 18, iPhone 18e, and iPhone Air 2 details",
+   "outlet": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/",
+   "paywalled": false,
+   "summary": "Dummy units hint at separate iPhone 18 camera lenses, a Dynamic Island for iPhone 18e, and a second rear camera for iPhone Air 2.",
+   "importance": 6.9,
    "outlets": [
     "9to5Mac",
-    "OpenAI",
-    "TechCrunch",
-    "Gizmodo",
-    "Engadget"
+    "Forbes",
+    "MacRumors",
+    "Notebookcheck",
+    "AppleInsider"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-18T16:15:00Z",
-   "last_seen": "2026-12-18T16:15:00Z",
+   "first_seen": "2026-12-18T13:23:00Z",
+   "last_seen": "2026-12-18T13:23:00Z",
    "ai": false
   },
   {
-   "id": "aabc74e66790",
+   "id": "8e5d4485e2e7",
    "topic": "tech",
-   "headline": "007 First Light Is Officially Getting A Sequel From IO Interactive",
-   "outlet": "Game Informer",
-   "url": "https://gameinformer.com/2026/12/18/007-first-light-is-officially-getting-a-sequel-from-io-interactive",
+   "headline": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+   "outlet": "The Verge",
+   "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
    "paywalled": false,
-   "summary": "The studio's take on James Bond will return. - Game Informer",
-   "importance": 7.0,
+   "summary": "See you at the Vampire Party.",
+   "importance": 6.9,
    "outlets": [
-    "Game Informer",
-    "BBC",
-    "The Guardian",
-    "The Hollywood Reporter",
-    "IGN"
+    "The Verge",
+    "PC Gamer",
+    "Kotaku",
+    "Insider Gaming",
+    "Nintendo Life"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-18T16:07:00Z",
-   "last_seen": "2026-12-18T16:07:00Z",
-   "ai": false
-  },
-  {
-   "id": "8fb6a53e7cae",
-   "topic": "film",
-   "headline": "Rotterdam International Film Festival Unveils 2027 Lineup",
-   "outlet": "Deadline",
-   "url": "https://deadline.com/2026/12/rotterdam-international-film-festival-2027-lineup-1237251906/",
-   "paywalled": false,
-   "summary": "The International Film Festival Rotterdam unveiled the lineup of films across the Tiger, Big Screen and Tiger Short competitions for its 56th edition.",
-   "importance": 7.0,
-   "outlets": [
-    "Daytona Beach News-Journal",
-    "Battle Creek Enquirer",
-    "The Tennessean",
-    "IndyStar",
-    "Akron Beacon Journal",
-    "Screen Daily",
-    "Deadline"
-   ],
-   "n_outlets": 7,
-   "first_seen": "2026-12-16T10:01:00Z",
-   "last_seen": "2026-12-18T17:19:07Z",
+   "first_seen": "2026-12-18T19:01:12Z",
+   "last_seen": "2026-12-18T19:01:12Z",
    "ai": false
   },
   {
@@ -597,7 +678,7 @@
    "url": "https://www.1news.co.nz/2026/12/15/all-blacks-wing-moorby-recommits-to-nz-rugby/",
    "paywalled": false,
    "summary": "The breakthrough Super Rugby star has extended through until the end of 2029.",
-   "importance": 6.9,
+   "importance": 6.8,
    "outlets": [
     "Talking Rugby Union",
     "Read Rugby Union",
@@ -613,86 +694,110 @@
    "ai": false
   },
   {
-   "id": "d4d079d76179",
-   "topic": "tech",
-   "headline": "PBS station learned “important lessons” after losing access to 50TB of data",
-   "outlet": "Ars Technica",
-   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+   "id": "3bd82d4885ee",
+   "topic": "arsenal",
+   "headline": "Arsenal latest: Mikel Arteta confirms new Martin Odegaard contract talks",
+   "outlet": "Sky Sports",
+   "url": "https://www.skysports.com/football/video/13625341/arsenal-latest-mikel-arteta-confirms-new-martin-odegaard-contract-talks",
    "paywalled": false,
-   "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-   "importance": 6.9,
-   "outlets": [
-    "Ars Technica",
-    "STLtoday.com",
-    "Tom's Hardware",
-    "KarloBag.eu",
-    "Pasquale Pillitteri"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-18T22:55:08Z",
-   "last_seen": "2026-12-18T22:55:08Z",
-   "ai": false
-  },
-  {
-   "id": "6ef126e6f132",
-   "topic": "golf",
-   "headline": "Former LIV players Brooks Koepka, Henrik Stenson tee off at PNC Championship",
-   "outlet": "ESPN",
-   "url": "https://www.espn.com/golf/story/_/id/50821785/former-liv-players-koepka-stenson-playing-pnc-championship",
-   "paywalled": false,
-   "summary": "Also reported as “Ex-LIV Stars Brooks Koepka, Henrik Stenson Join PNC” (Dallas Hoops Journal) and “Full return for Koepka and Stenson. The former LIV players are at the PNC Championship” (Ottumwa Courier).",
+   "summary": "Arsenal head coach Mikel Arteta confirms talks are ongoing with Martin Ødegaard over a new contract and expects it to be completed by the end of the season.",
    "importance": 6.8,
    "outlets": [
-    "Dallas Hoops Journal",
-    "ESPN",
-    "Audacy",
-    "Ottumwa Courier",
-    "The Killeen Daily Herald",
-    "The Star Democrat"
+    "Dave.Sport",
+    "Goal.com",
+    "Sky Sports",
+    "The New York Times",
+    "AOL.co.uk",
+    "London Evening Standard"
    ],
    "n_outlets": 6,
-   "first_seen": "2026-12-18T23:04:16Z",
-   "last_seen": "2026-12-19T05:23:47Z",
+   "first_seen": "2026-12-18T13:53:04Z",
+   "last_seen": "2026-12-19T06:24:00Z",
    "ai": false
   },
   {
-   "id": "dae72587ce7b",
-   "topic": "nz",
-   "headline": "Six puppies found dead on Auckland motorway",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/crime-and-justice/3273680/six-puppies-found-dead-on-auckland-motorway",
+   "id": "8fb6a53e7cae",
+   "topic": "film",
+   "headline": "Rotterdam International Film Festival Unveils 2027 Lineup",
+   "outlet": "Deadline",
+   "url": "https://deadline.com/2026/12/rotterdam-international-film-festival-2027-lineup-1237251906/",
    "paywalled": false,
-   "summary": "An animal rescue charity is appealing for dashcam footage after six puppies were found dead on an Auckland motorway.",
-   "importance": 6.6,
+   "summary": "The International Film Festival Rotterdam unveiled the lineup of films across the Tiger, Big Screen and Tiger Short competitions for its 56th edition.",
+   "importance": 6.7,
+   "outlets": [
+    "Battle Creek Enquirer",
+    "The Tennessean",
+    "IndyStar",
+    "Akron Beacon Journal",
+    "Screen Daily",
+    "Deadline"
+   ],
+   "n_outlets": 6,
+   "first_seen": "2026-12-16T10:01:00Z",
+   "last_seen": "2026-12-18T17:14:06Z",
+   "ai": false
+  },
+  {
+   "id": "5e0ceeb67b88",
+   "topic": "nz",
+   "headline": "223kg of meth found in duffel bags in shipping container at Tauranga",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/19/223kg-of-meth-seized-in-duffel-bags-in-shipping-container-at-tauranga/",
+   "paywalled": false,
+   "summary": "It's the second big bust announced in as many days, after police revealed a record-setting 781kg methamphetamine seizure on Friday.",
+   "importance": 6.5,
    "outlets": [
     "1News",
     "NZ Herald",
     "Stuff",
+    "New Zealand Police",
     "RNZ"
    ],
-   "n_outlets": 4,
-   "first_seen": "2026-12-19T04:50:37Z",
-   "last_seen": "2026-12-19T17:23:53Z",
+   "n_outlets": 5,
+   "first_seen": "2026-12-19T21:46:54Z",
+   "last_seen": "2026-12-19T21:46:54Z",
    "ai": false
   },
   {
-   "id": "e9babfe19b51",
-   "topic": "nz",
-   "headline": "Several people injured after vacuum cleaner explosion on boat at Tauranga Marina",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/emergencies_local/3267057/several-people-injured-after-vacuum-cleaner-explosion-on-boat-at-tauranga-marina",
+   "id": "1baea1908258",
+   "topic": "film",
+   "headline": "‘Avengers: Doomsday’ Flies to Record $180M Opening Day, Topping ‘Spider-Man: Brand New Day’",
+   "outlet": "The Hollywood Reporter",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-day-record-spider-man-1236780686/",
    "paywalled": false,
-   "summary": "Several people have been injured after a vacuum cleaner exploded on a boat in the Tauranga Marina on Friday.",
+   "summary": "Dunesday is living up to expectations, as 'Dune: Part Three' also launches as part of the historic weekend.",
    "importance": 6.5,
    "outlets": [
-    "RNZ",
-    "NZ Herald",
-    "Stuff",
-    "1News"
+    "Page Six",
+    "ComicBook.com",
+    "The Hollywood Reporter",
+    "ScreenRant",
+    "MovieWeb"
    ],
-   "n_outlets": 4,
-   "first_seen": "2026-12-18T02:52:47Z",
-   "last_seen": "2026-12-19T04:54:49Z",
+   "n_outlets": 5,
+   "first_seen": "2026-12-18T16:54:48Z",
+   "last_seen": "2026-12-19T20:40:00Z",
+   "ai": false
+  },
+  {
+   "id": "a49a6de817db",
+   "topic": "nz",
+   "headline": "Man charged over Pike River 'should not be facing this alone', father of youngest victim says",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/crime-and-justice/3269271/man-charged-over-pike-river-should-not-be-facing-this-alone-father-of-youngest-victim-says",
+   "paywalled": false,
+   "summary": "The man charged with manslaughter over the Pike River Mine explosion is a fall guy and others should also face prosecution, the father of the youngest miner killed in the disaster says.",
+   "importance": 6.4,
+   "outlets": [
+    "ODT",
+    "RNZ",
+    "Stuff",
+    "NZ Herald",
+    "Newstalk ZB"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-18T19:23:26Z",
+   "last_seen": "2026-12-18T19:31:39Z",
    "ai": false
   },
   {
@@ -703,7 +808,7 @@
    "url": "https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/",
    "paywalled": false,
    "summary": "The Avengers have assembled once again, and the result is a record-breaking opening day.",
-   "importance": 6.5,
+   "importance": 6.4,
    "outlets": [
     "Variety",
     "ScreenRant",
@@ -743,10 +848,10 @@
    "outlet": "ESPN",
    "url": "https://www.espn.com/golf/story/_/id/50814200/patrick-reed-make-pga-tour-return-american-express",
    "paywalled": false,
-   "summary": "Also reported as “‘Feels like fate’: Patrick Reed announces official PGA Tour return date” (GOLF.com) and “Patrick Reed making PGA Tour return at American Express, Sentry” (San Luis Obispo Tribune).",
+   "summary": "Also reported as “Patrick Reed will tee it up at The American Express in return to PGA Tour” (Golf Channel) and “Patrick Reed returns to PGA Tour after four years with LIV Golf as two DP World Tour wins secure his come” (The Times of India).",
    "importance": 6.3,
    "outlets": [
-    "GOLF.com",
+    "The Times of India",
     "ESPN",
     "ziregolf.com",
     "San Luis Obispo Tribune",
@@ -754,92 +859,29 @@
    ],
    "n_outlets": 5,
    "first_seen": "2026-12-17T16:37:31Z",
-   "last_seen": "2026-12-18T17:00:37Z",
+   "last_seen": "2026-12-18T22:15:00Z",
    "ai": false
   },
   {
-   "id": "0c7a326f9279",
-   "topic": "nz",
-   "headline": "Police search shoreline for woman who went overboard from cruise ship off East Coast",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/emergencies_local/3267664/police-search-shoreline-for-woman-who-went-overboard-from-cruise-ship-off-east-coast",
+   "id": "5a7b676ea988",
+   "topic": "film",
+   "headline": "Culver City Film Festival 2026 Showcases the Skill and Artistry of Independent Films",
+   "outlet": "Salina Journal",
+   "url": "https://www.salina.com/press-release/story/159404/culver-city-film-festival-2026-showcases-the-skill-and-artistry-of-independent-films/",
    "paywalled": false,
-   "summary": "Police are searching the shoreline for a woman who went overboard from a cruise ship off the East Coast.",
+   "summary": "",
    "importance": 6.2,
    "outlets": [
-    "RNZ",
-    "NZ Herald",
-    "Stuff",
-    "1News",
-    "People.com"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-18T03:47:34Z",
-   "last_seen": "2026-12-18T03:51:42Z",
-   "ai": false
-  },
-  {
-   "id": "eb6b7dd2d5fc",
-   "topic": "datacentres",
-   "headline": "New Orleans moves hyperscale data center ban forward",
-   "outlet": "Axios",
-   "url": "https://www.axios.com/local/new-orleans/2026/12/17/data-center-ban-city-council-new-orleans",
-   "paywalled": false,
-   "summary": "Also reported as “Monticello City Council votes to allow hyperscale data center to move forward” (Alexandria Echo Press) and “Monticello City Council votes to allow hyperscale data center to move forward” (The Globe).",
-   "importance": 6.2,
-   "outlets": [
-    "Alexandria Echo Press",
-    "Park Rapids Enterprise",
-    "The Globe",
-    "The Globe | Worthington, Minnesota",
-    "MPR News",
-    "Axios"
+    "The Evening Sun",
+    "Daytona Beach News-Journal",
+    "Knoxville News Sentinel",
+    "Springfield News-Leader",
+    "Record Searchlight",
+    "Salina Journal"
    ],
    "n_outlets": 6,
-   "first_seen": "2026-12-17T20:28:59Z",
-   "last_seen": "2026-12-18T19:43:55Z",
-   "ai": false
-  },
-  {
-   "id": "a8e97b941181",
-   "topic": "datacentres",
-   "headline": "Sharon AI Secures US$400 Million GPU-Backed Debt Facility with Brookfield",
-   "outlet": "TradingView",
-   "url": "https://www.tradingview.com/news/prnewswire:80bce38d99e1c:0-sharon-ai-secures-us-400-million-gpu-backed-debt-facility-with-brookfield/",
-   "paywalled": false,
-   "summary": "Successfully deploys 8K B300 GPU cluster in AustraliaNEW YORK, Dec. 18, 2026 /PRNewswire/ -- SharonAI Holdings Inc. (NASDAQ:SHAZ) and its subsidiaries (\"Sharon AI\" or \"the Company\"), a global Neocloud with Australian and New Zealand operations delivering trusted AI infrastructure, today announced i…",
-   "importance": 6.2,
-   "outlets": [
-    "citybiz",
-    "BigGo Finance",
-    "www.tokenpost.com",
-    "MLQ.ai",
-    "Crypto Briefing",
-    "TradingView"
-   ],
-   "n_outlets": 6,
-   "first_seen": "2026-12-18T12:00:00Z",
-   "last_seen": "2026-12-18T14:25:54Z",
-   "ai": false
-  },
-  {
-   "id": "74b7cae88005",
-   "topic": "nz",
-   "headline": "Crews race to contain 140ha Canterbury forest fire in hot, gusty winds",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/15/heat-wind-and-low-humidity-create-bad-day-for-canterbury-fire-crews/",
-   "paywalled": false,
-   "summary": "Vegetation fires have broken out at Fernside and Swannanoa, and a straw shed is ablaze on a Medbury pig farm, as nearly 100 firefighters battle hot, gusty conditions.",
-   "importance": 6.1,
-   "outlets": [
-    "1News",
-    "RNZ",
-    "Newstalk ZB",
-    "NZ Herald"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-12-15T01:21:31Z",
-   "last_seen": "2026-12-15T01:21:31Z",
+   "first_seen": "2026-12-18T23:38:09Z",
+   "last_seen": "2026-12-18T23:55:04Z",
    "ai": false
   },
   {
@@ -849,38 +891,18 @@
    "outlet": "ESPN",
    "url": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
    "paywalled": false,
-   "summary": "Also reported as “Nuggets to trade Aaron Gordon to Clippers for Hachimura, Jones, Dunn” (UPI.com) and “NBA Trade Grades for Denver Nuggets and LA Clippers' Aaron Gordon-Rui Hachimura Deal” (Bleacher Report).",
+   "summary": "Also reported as “Nuggets to trade Aaron Gordon to Clippers for Hachimura, Jones, Dunn” (UPI.com) and ““Clippers Made The Nuggets Better For No Reason” – NBA World Reacts to Denver Trading Aaron Gordon For Rui Hachimura, Derrick Jones Jr. and Kris Dunn” (Yahoo Sports).",
    "importance": 6.1,
    "outlets": [
-    "Yahoo Sports",
     "UPI.com",
+    "Yahoo Sports",
     "The New York Times",
     "Bleacher Report",
     "ESPN"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-17T03:26:00Z",
-   "last_seen": "2026-12-17T13:46:31Z",
-   "ai": false
-  },
-  {
-   "id": "f8e5404ce026",
-   "topic": "nz",
-   "headline": "Man arrested after Epsom police operation",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/crime-and-justice/3270711/man-arrested-after-epsom-police-operation",
-   "paywalled": false,
-   "summary": "A man has been arrested following a police operation in the Auckland suburb of Epsom.",
-   "importance": 6.0,
-   "outlets": [
-    "1News",
-    "NZ Herald",
-    "RNZ",
-    "Stuff"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-12-18T21:55:22Z",
-   "last_seen": "2026-12-19T19:27:52Z",
+   "first_seen": "2026-12-17T03:21:24Z",
+   "last_seen": "2026-12-17T12:30:53Z",
    "ai": false
   },
   {
@@ -905,44 +927,66 @@
    "ai": false
   },
   {
-   "id": "003d5f56a32d",
+   "id": "5948d0eeb68e",
    "topic": "golf",
-   "headline": "Scottie Scheffler named 2026 PGA Tour Player of the Year, Kristoffer Reitan voted Rookie of the Year",
-   "outlet": "PGA Tour",
-   "url": "https://www.pgatour.com/article/news/latest/2026/12/16/scottie-scheffler-named-2026-pga-tour-player-of-the-year,--kristoffer-reitan-voted-rookie-of-the-year",
+   "headline": "Kristoffer Reitan: PGA Tour names Norwegian as Rookie of the Year and first European winner of Arnold Palmer Award",
+   "outlet": "Sky Sports",
+   "url": "https://www.skysports.com/golf/news/13624439/kristoffer-reitan-pga-tour-names-norwegian-as-rookie-of-the-year-and-first-european-winner-of-arnold-palmer-award",
    "paywalled": false,
-   "summary": "PONTE VEDRA BEACH, Fla. – The PGA Tour announced Wednesday the winners of the PGA Tour Player of the Year and Rookie of the Year for the 2026 season, with world",
+   "summary": "Kristoffer Reitan has claimed the Arnold Palmer Award as the PGA Tours Rookie of the Year for the 2026 season; Reitan was voted by PGA Tour members ahead of Alex Fitzpatrick, Marco Penge, Jackson Koivun and Ben James",
    "importance": 6.0,
    "outlets": [
     "Yahoo Sports",
     "Last Word On Sports",
     "Golfweek",
-    "Sky Sports",
-    "PGA Tour"
+    "PGA Tour",
+    "Sky Sports"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-16T13:34:51Z",
+   "first_seen": "2026-12-16T13:33:22Z",
    "last_seen": "2026-12-16T16:25:03Z",
    "ai": false
   },
   {
-   "id": "3bd82d4885ee",
-   "topic": "arsenal",
-   "headline": "Arsenal latest: Mikel Arteta confirms new Martin Odegaard contract talks",
-   "outlet": "Sky Sports",
-   "url": "https://www.skysports.com/football/video/13625341/arsenal-latest-mikel-arteta-confirms-new-martin-odegaard-contract-talks",
+   "id": "c094cf233f7b",
+   "topic": "film",
+   "headline": "Avengers: Doomsday Already Breaking Box Office Records After Just 1 Day",
+   "outlet": "ComicBook.com",
+   "url": "https://comicbook.com/movies/news/avengers-doomsday-already-breaking-box-office-records-after-just-1-day/",
    "paywalled": false,
-   "summary": "Arsenal head coach Mikel Arteta confirms talks are ongoing with Martin Ødegaard over a new contract and expects it to be completed by the end of the season.",
-   "importance": 5.9,
+   "summary": "Avengers: Doomsday is already out in the international market and it's already breaking records.",
+   "importance": 6.0,
    "outlets": [
-    "Dave.Sport",
-    "Goal.com",
-    "Sky Sports",
-    "Flash Scores"
+    "The New York Times",
+    "Kotaku",
+    "The Independent",
+    "ScreenRant",
+    "ComicBook.com"
    ],
-   "n_outlets": 4,
-   "first_seen": "2026-12-18T06:48:00Z",
-   "last_seen": "2026-12-19T06:24:00Z",
+   "n_outlets": 5,
+   "first_seen": "2026-12-18T00:33:06Z",
+   "last_seen": "2026-12-19T21:38:35Z",
+   "ai": false
+  },
+  {
+   "id": "eb6b7dd2d5fc",
+   "topic": "datacentres",
+   "headline": "New Orleans moves hyperscale data center ban forward",
+   "outlet": "Axios",
+   "url": "https://www.axios.com/local/new-orleans/2026/12/17/data-center-ban-city-council-new-orleans",
+   "paywalled": false,
+   "summary": "Also reported as “Monticello City Council votes to allow hyperscale data center to move forward” (The Globe | Worthington, Minnesota) and “Monticello City Council votes to allow hyperscale data center to move forward” (The Globe).",
+   "importance": 5.8,
+   "outlets": [
+    "Park Rapids Enterprise",
+    "The Globe",
+    "The Globe | Worthington, Minnesota",
+    "MPR News",
+    "Axios"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-17T20:28:59Z",
+   "last_seen": "2026-12-18T19:43:13Z",
    "ai": false
   },
   {
@@ -983,6 +1027,27 @@
    "n_outlets": 4,
    "first_seen": "2026-12-17T17:00:00Z",
    "last_seen": "2026-12-18T14:17:59Z",
+   "ai": false
+  },
+  {
+   "id": "a8e97b941181",
+   "topic": "datacentres",
+   "headline": "Sharon AI Secures US$400 Million GPU-Backed Debt Facility with Brookfield",
+   "outlet": "TradingView",
+   "url": "https://www.tradingview.com/news/prnewswire:80bce38d99e1c:0-sharon-ai-secures-us-400-million-gpu-backed-debt-facility-with-brookfield/",
+   "paywalled": false,
+   "summary": "Successfully deploys 8K B300 GPU cluster in AustraliaNEW YORK, Dec. 18, 2026 /PRNewswire/ -- SharonAI Holdings Inc. (NASDAQ:SHAZ) and its subsidiaries (\"Sharon AI\" or \"the Company\"), a global Neocloud with Australian and New Zealand operations delivering trusted AI infrastructure, today announced i…",
+   "importance": 5.7,
+   "outlets": [
+    "BigGo Finance",
+    "www.tokenpost.com",
+    "MLQ.ai",
+    "Crypto Briefing",
+    "TradingView"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-18T12:00:00Z",
+   "last_seen": "2026-12-18T13:25:00Z",
    "ai": false
   },
   {
@@ -1061,66 +1126,26 @@
    ],
    "n_outlets": 3,
    "first_seen": "2026-12-18T23:01:18Z",
-   "last_seen": "2026-12-19T18:46:17Z",
+   "last_seen": "2026-12-19T22:16:06Z",
    "ai": false
   },
   {
-   "id": "5a7b676ea988",
-   "topic": "film",
-   "headline": "Culver City Film Festival 2026 Showcases the Skill and Artistry of Independent Films",
-   "outlet": "Record Searchlight",
-   "url": "https://www.redding.com/press-release/story/155299/culver-city-film-festival-2026-showcases-the-skill-and-artistry-of-independent-films/",
+   "id": "4c852c39088e",
+   "topic": "arsenal",
+   "headline": "'We need to get that one done' - Arteta on Odegaard's contract",
+   "outlet": "BBC",
+   "url": "https://www.bbc.com/sport/football/articles/c623j3k8yd5no",
    "paywalled": false,
-   "summary": "",
-   "importance": 5.4,
-   "outlets": [
-    "The Evening Sun",
-    "Daytona Beach News-Journal",
-    "Knoxville News Sentinel",
-    "Record Searchlight"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-12-18T23:40:07Z",
-   "last_seen": "2026-12-18T23:55:04Z",
-   "ai": false
-  },
-  {
-   "id": "b750959dc2c7",
-   "topic": "datacentres",
-   "headline": "APG Anchors Digital Realty’s Stabilized Hyperscale Data Center Strategy",
-   "outlet": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/real-estate/articles/apg-anchors-digital-realty-stabilized-130000654.html",
-   "paywalled": false,
-   "summary": "APG joins Digital Realty as a cornerstone partner in new perpetual-life private capital strategy targeting stabilized hyperscale data centers across North AmericaAUSTIN, Texas and AMSTERDAM, Dec. 14, 2026 (GLOBE NEWSWIRE) -- Digital Realty (NYSE: DLR), the world’s largest cloud- and carrier neutral data center platform, and APG Asset Management (\"APG\"), one of the world's largest pension asset managers, today…",
+   "summary": "Arsenal news: Mikel Arteta hopeful over Martin Odegaard new contract",
    "importance": 5.2,
    "outlets": [
-    "Quantisnow",
-    "TradingView",
-    "www.marketscreener.com",
-    "Yahoo Finance"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-12-14T13:00:00Z",
-   "last_seen": "2026-12-18T03:34:23Z",
-   "ai": false
-  },
-  {
-   "id": "835083dc4f14",
-   "topic": "film",
-   "headline": "‘Avengers: Doomsday’ Breaks Box Office Record With $75 Million in Previews, Beating ‘Spider-Man: Brand New Day’",
-   "outlet": "Variety",
-   "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-record-previews-1236978222/",
-   "paywalled": false,
-   "summary": "'Avengers: Doomsday' sets a box office record with $75 million in previews, beating 'Spider-Man: Brand New Day.'",
-   "importance": 5.2,
-   "outlets": [
-    "IGN",
-    "Variety",
-    "ScreenRant"
+    "BBC",
+    "Sports Mole",
+    "LiveScore"
    ],
    "n_outlets": 3,
-   "first_seen": "2026-12-18T14:37:43Z",
-   "last_seen": "2026-12-18T20:18:40Z",
+   "first_seen": "2026-12-18T14:17:26Z",
+   "last_seen": "2026-12-18T16:26:42Z",
    "ai": false
   },
   {
@@ -1139,6 +1164,26 @@
    "n_outlets": 2,
    "first_seen": "2026-12-17T00:39:00Z",
    "last_seen": "2026-12-17T00:39:00Z",
+   "ai": false
+  },
+  {
+   "id": "9d4002c4752d",
+   "topic": "datacentres",
+   "headline": "Australia's Macquarie Technology signs Anthropic lease for $709.5 million data centre",
+   "outlet": "TradingView",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47Q01Z:0-australia-s-macquarie-technology-signs-anthropic-lease-for-709-5-million-data-centre/",
+   "paywalled": false,
+   "summary": "Macquarie Technology ASX:MAQ said on Tuesday it had signed a 15-year deal to lease a Sydney data centre to AI firm Anthropic NASDAQ:ANT, with the facility expected to cost about A$1.1 billion ($709.50 million) to build.The company expects the contract to contribute about A$230 million in annual acc…",
+   "importance": 5.0,
+   "outlets": [
+    "Webull",
+    "marketscreener.com",
+    "US News Money",
+    "TradingView"
+   ],
+   "n_outlets": 4,
+   "first_seen": "2026-12-15T01:17:00Z",
+   "last_seen": "2026-12-16T14:19:35Z",
    "ai": false
   },
   {
@@ -1184,7 +1229,7 @@
    "outlet": "Kalkine",
    "url": "https://kalkine.com.au/news/announcements/monash-ivf-group-obtains-supreme-court-injunction-after-stolen-patient-data-published-online",
    "paywalled": false,
-   "summary": "Also reported as “Monash IVF says stolen patient data published online” (AFR) and “Monash IVF Cyberattack: Patient Data and Healthcare Risks” (Spherical Insights).",
+   "summary": "Also reported as “Monash IVF says stolen patient data published online” (AFR) and “Monash IVF says stolen patient data was published online after cyberattack” (Crypto Briefing).",
    "importance": 5.0,
    "outlets": [
     "Spherical Insights",
@@ -1212,8 +1257,46 @@
     "Stuff"
    ],
    "n_outlets": 3,
-   "first_seen": "2026-12-16T20:00:00Z",
+   "first_seen": "2026-12-16T05:46:00Z",
    "last_seen": "2026-12-17T03:51:56Z",
+   "ai": false
+  },
+  {
+   "id": "56bf493bfd1a",
+   "topic": "blackcaps",
+   "headline": "Black Caps enforcer delivers body blows in Perth",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/14/black-caps-enforcer-delivers-body-blows-in-perth/",
+   "paywalled": false,
+   "summary": "Will O'Rourke made an opening statement to the Aussie batters in the opening Test.",
+   "importance": 4.9,
+   "outlets": [
+    "1News",
+    "The Standard",
+    "The Standard | Warrnambool, VIC"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-12-13T06:38:29Z",
+   "last_seen": "2026-12-13T19:06:30Z",
+   "ai": false
+  },
+  {
+   "id": "91ca3e93ee02",
+   "topic": "property",
+   "headline": "NZ economy set to outpace Australia in 2027 as fortunes reverse - Westpac",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/business/3222717/nz-economy-set-to-outpace-australia-in-2027-as-fortunes-reverse-westpac",
+   "paywalled": false,
+   "summary": "New Zealand's economic growth is expected to outpace Australia's in 2027, potentially boosting the NZ dollar and reducing the number of Kiwis moving across the Tasman.",
+   "importance": 4.9,
+   "outlets": [
+    "What’s On Invers",
+    "Stuff",
+    "RNZ"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-12-14T23:34:49Z",
+   "last_seen": "2026-12-16T02:04:55Z",
    "ai": false
   },
   {
@@ -1236,6 +1319,25 @@
    "ai": false
   },
   {
+   "id": "2a09a0bb6bdd",
+   "topic": "datacentres",
+   "headline": "Anger erupts as Monticello approves hyperscale data center",
+   "outlet": "hometownsource.com",
+   "url": "https://www.hometownsource.com/monticello_times/anger-erupts-as-monticello-approves-hyperscale-data-center/article_23e7a901-6d59-4aed-b078-223bb2983fc1.html",
+   "paywalled": false,
+   "summary": "Months of mounting tension over a proposed hyperscale data center erupted Thursday, Dec. 17, as the Monticello City Council voted 4-1 to advance the controversial development amid a chaotic scene",
+   "importance": 4.8,
+   "outlets": [
+    "MinneapoliMedia",
+    "NewsBreak: Local News & Alerts",
+    "hometownsource.com"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-12-18T03:03:00Z",
+   "last_seen": "2026-12-19T12:11:17Z",
+   "ai": false
+  },
+  {
    "id": "dc9dd2cd2500",
    "topic": "broncos",
    "headline": "Broncos practice without Jonathon Cooper – Denver Sports",
@@ -1245,51 +1347,31 @@
    "summary": "Cooper suffered an ankle injury in the second half of the Broncos' Week 14 win over the New York Jets",
    "importance": 4.7,
    "outlets": [
-    "Denver Broncos",
     "Mile High Sports",
+    "Denver Broncos",
     "Denver Sports 104.3 The Fan"
    ],
    "n_outlets": 3,
    "first_seen": "2026-12-16T21:35:22Z",
-   "last_seen": "2026-12-18T21:49:37Z",
+   "last_seen": "2026-12-18T22:42:42Z",
    "ai": false
   },
   {
-   "id": "e88fa64cb572",
-   "topic": "film",
-   "headline": "Gaza war documentary 'NAZA' makes Oscars shortlist for Best Documentary Feature",
-   "outlet": "Haaretz",
-   "url": "https://www.haaretz.com/gaza/2026-12-15/ty-article/.premium/gaza-documentary-naza-on-oscars-2027-shortlist-for-best-documentary-feature/000001a2-7b2a-de8a-abe2-7b3a49400000",
+   "id": "d9902eed87ff",
+   "topic": "arsenal",
+   "headline": "Every word from Arteta's post-Bournemouth press conference",
+   "outlet": "Arsenal.com",
+   "url": "https://www.arsenal.com/news/every-word-from-artetas-post-bournemouth-press-conference-aA4il1V1MO1N",
    "paywalled": false,
-   "summary": "Also reported as “Oscars 2027: Reaction to the ‘Best Live Action Short Film’ Shortlist” (Short of the Week) and “Portuguese Short Film Makes Oscars Shortlist” (portugal decoded).",
-   "importance": 4.6,
-   "outlets": [
-    "portugal decoded",
-    "Short of the Week",
-    "Haaretz"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-12-15T19:32:00Z",
-   "last_seen": "2026-12-18T04:36:25Z",
-   "ai": false
-  },
-  {
-   "id": "7b7a45ff8ba3",
-   "topic": "datacentres",
-   "headline": "Texas gives Chevron air permits for 2.7-gigawatt Permian Basin power plant",
-   "outlet": "Quartz",
-   "url": "https://qz.com/texas-chevron-air-permits-permian-power-plant-121626",
-   "paywalled": false,
-   "summary": "Project Kilby would supply a Microsoft data center, with first power targeted for 2028 and full operation by 2031",
+   "summary": "Find out everything Mikel Arteta had to say to the media in attendance at Emirates Stadium after our win against the Cherries",
    "importance": 4.5,
    "outlets": [
-    "TIKR.com",
-    "Yahoo Finance",
-    "Quartz"
+    "Arsenal.com",
+    "Football London"
    ],
-   "n_outlets": 3,
-   "first_seen": "2026-12-16T19:02:49Z",
-   "last_seen": "2026-12-17T15:27:14Z",
+   "n_outlets": 2,
+   "first_seen": "2026-12-13T17:49:50Z",
+   "last_seen": "2026-12-19T19:51:16Z",
    "ai": false
   },
   {
@@ -1299,7 +1381,7 @@
    "outlet": "Bozeman Daily Chronicle",
    "url": "https://www.bozemandailychronicle.com/wire/sports/all-blacks-great-beauden-barrett-moving-to-english-rugby-after-2027-world-cup/article_f818d31b-7ab8-566d-a0d1-e3696400d799.html",
    "paywalled": false,
-   "summary": "",
+   "summary": "All Blacks great Beauden Barrett is moving to Bristol Bears after next year’s Rugby World Cup for what might be the biggest signing in the history of the English game.",
    "importance": 4.4,
    "outlets": [
     "Morning Star",
@@ -1327,24 +1409,6 @@
    "n_outlets": 2,
    "first_seen": "2026-12-18T15:51:00Z",
    "last_seen": "2026-12-19T04:58:30Z",
-   "ai": false
-  },
-  {
-   "id": "bf7f207c044a",
-   "topic": "clippers",
-   "headline": "LA Clippers vs Miami Heat Dec 18, 2026 Play-by-Play",
-   "outlet": "NBA.com",
-   "url": "https://www.nba.com/game/lac-vs-mia-0022600385/play-by-play",
-   "paywalled": false,
-   "summary": "LA Clippers vs Miami Heat Dec 18, 2026 game play-by-play",
-   "importance": 4.4,
-   "outlets": [
-    "NBA.com",
-    "Bozeman Daily Chronicle"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-12-19T01:53:39Z",
-   "last_seen": "2026-12-19T08:32:22Z",
    "ai": false
   },
   {
@@ -1381,24 +1445,6 @@
    "n_outlets": 2,
    "first_seen": "2026-12-16T19:40:49Z",
    "last_seen": "2026-12-18T02:30:00Z",
-   "ai": false
-  },
-  {
-   "id": "93b6117a7404",
-   "topic": "arsenal",
-   "headline": "Jurrien Timber signs new long-term contract",
-   "outlet": "Arsenal.com",
-   "url": "https://www.arsenal.com/news/jurrien-timber-signs-new-long-term-contract-ahgrm2Z5nQva",
-   "paywalled": false,
-   "summary": "Jurrien Timber has signed a new contract to commit his long-term future at Arsenal",
-   "importance": 4.1,
-   "outlets": [
-    "London Evening Standard",
-    "Arsenal.com"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-12-16T10:21:45Z",
-   "last_seen": "2026-12-17T11:12:23Z",
    "ai": false
   },
   {
@@ -1597,42 +1643,6 @@
    "n_outlets": 2,
    "first_seen": "2026-12-14T01:32:49Z",
    "last_seen": "2026-12-15T04:02:00Z",
-   "ai": false
-  },
-  {
-   "id": "56bf493bfd1a",
-   "topic": "blackcaps",
-   "headline": "Black Caps enforcer delivers body blows in Perth",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/14/black-caps-enforcer-delivers-body-blows-in-perth/",
-   "paywalled": false,
-   "summary": "Will O'Rourke made an opening statement to the Aussie batters in the opening Test.",
-   "importance": 4.0,
-   "outlets": [
-    "1News",
-    "The Canberra Times"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-12-13T06:36:40Z",
-   "last_seen": "2026-12-13T19:06:30Z",
-   "ai": false
-  },
-  {
-   "id": "91ca3e93ee02",
-   "topic": "property",
-   "headline": "NZ economy set to outpace Australia in 2027 as fortunes reverse - Westpac",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/business/3222717/nz-economy-set-to-outpace-australia-in-2027-as-fortunes-reverse-westpac",
-   "paywalled": false,
-   "summary": "New Zealand's economic growth is expected to outpace Australia's in 2027, potentially boosting the NZ dollar and reducing the number of Kiwis moving across the Tasman.",
-   "importance": 4.0,
-   "outlets": [
-    "What’s On Invers",
-    "RNZ"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-12-14T23:34:49Z",
-   "last_seen": "2026-12-16T02:04:55Z",
    "ai": false
   }
  ]

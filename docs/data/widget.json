@@ -1,29 +1,37 @@
 {
- "generated_at": "2026-12-19T19:50:57Z",
+ "generated_at": "2026-12-20T01:27:27Z",
  "items": [
-  {
-   "group": "US Politics",
-   "topic": "US Politics",
-   "headline": "Rubio says Somali refugees in US without permanent residence status can be deported",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-   "importance": 8.1
-  },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Wayne Brown accused of making inappropriate comments at gala dinner",
+   "headline": "Chemical spill closes major Dunedin road, snarling traffic in the city",
    "outlet": "Stuff",
-   "url": "https://www.stuff.co.nz/nz-news/361072990/wayne-brown-accused-making-inappropriate-comments-gala-dinner",
-   "importance": 7.6
+   "url": "https://www.stuff.co.nz/nz-news/361073170/chemical-spill-closes-major-dunedin-road-snarling-traffic-city",
+   "importance": 7.7
+  },
+  {
+   "group": "US Politics",
+   "topic": "US Politics",
+   "headline": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+   "importance": 7.7
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "Are TV companies cheating on benchmarks?",
-   "outlet": "The Verge",
-   "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-   "importance": 7.6
+   "headline": "The 12 Best Family-Friendly Video Games Of 2026 To Play With Your Kids Or Siblings",
+   "outlet": "GameSpot",
+   "url": "https://www.gamespot.com/articles/best-family-friendly-video-games/",
+   "importance": 7.5
+  },
+  {
+   "group": "Sport",
+   "topic": "Golf",
+   "headline": "Former LIV players Brooks Koepka, Henrik Stenson tee off at PNC Championship",
+   "outlet": "ESPN",
+   "url": "https://www.espn.com/golf/story/_/id/50821785/former-liv-players-koepka-stenson-playing-pnc-championship",
+   "importance": 7.1
   },
   {
    "group": "Data Centres",
@@ -31,14 +39,14 @@
    "headline": "Hyperscale Data, Inc. (GPUS) Gets Permit for 20 MW Data Center Build-Out",
    "outlet": "TradingView",
    "url": "https://www.tradingview.com/news/tradingview:dc38254c6d29c:0-hyperscale-data-inc-gpus-gets-permit-for-20-mw-data-center-build-out/",
-   "importance": 7.4
+   "importance": 7.1
   },
   {
    "group": "Film",
    "topic": "Film",
-   "headline": "'Avengers: Doomsday' Breaks Opening Day Record with $180 Million",
-   "outlet": "Variety",
-   "url": "https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/",
+   "headline": "‘Avengers: Doomsday’ Flies to Record $180M Opening Day, Topping ‘Spider-Man: Brand New Day’",
+   "outlet": "The Hollywood Reporter",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-day-record-spider-man-1236780686/",
    "importance": 6.5
   }
  ]
