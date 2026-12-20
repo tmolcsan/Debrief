@@ -1,53 +1,45 @@
 {
- "generated_at": "2026-12-20T01:27:27Z",
+ "generated_at": "2026-12-20T20:06:58Z",
  "items": [
-  {
-   "group": "New Zealand",
-   "topic": "New Zealand",
-   "headline": "Chemical spill closes major Dunedin road, snarling traffic in the city",
-   "outlet": "Stuff",
-   "url": "https://www.stuff.co.nz/nz-news/361073170/chemical-spill-closes-major-dunedin-road-snarling-traffic-city",
-   "importance": 7.7
-  },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+   "headline": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+   "outlet": "AP News",
+   "url": "https://apnews.com/article/trump-senate-executive-branch-nominees-republicans-majority-3c43dd84ffb4c0ce7cc5305f3f347cad",
+   "importance": 8.5
+  },
+  {
+   "group": "New Zealand",
+   "topic": "New Zealand",
+   "headline": "Severe gales possible as rain threatens Christmas Day celebrations",
+   "outlet": "Stuff",
+   "url": "https://www.stuff.co.nz/nz-news/361073295/severe-gales-possible-rain-threatens-christmas-day-celebrations",
    "importance": 7.7
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "The 12 Best Family-Friendly Video Games Of 2026 To Play With Your Kids Or Siblings",
-   "outlet": "GameSpot",
-   "url": "https://www.gamespot.com/articles/best-family-friendly-video-games/",
-   "importance": 7.5
-  },
-  {
-   "group": "Sport",
-   "topic": "Golf",
-   "headline": "Former LIV players Brooks Koepka, Henrik Stenson tee off at PNC Championship",
-   "outlet": "ESPN",
-   "url": "https://www.espn.com/golf/story/_/id/50821785/former-liv-players-koepka-stenson-playing-pnc-championship",
-   "importance": 7.1
-  },
-  {
-   "group": "Data Centres",
-   "topic": "Data Centres",
-   "headline": "Hyperscale Data, Inc. (GPUS) Gets Permit for 20 MW Data Center Build-Out",
-   "outlet": "TradingView",
-   "url": "https://www.tradingview.com/news/tradingview:dc38254c6d29c:0-hyperscale-data-inc-gpus-gets-permit-for-20-mw-data-center-build-out/",
+   "headline": "Scientists Blasted Diamond With a Projectile Traveling at 6,500 MPH, And an Incredible Thing Happened",
+   "outlet": "ScienceAlert",
+   "url": "https://www.sciencealert.com/scientists-blasted-diamond-with-a-projectile-traveling-at-6500-mph-and-an-incredible-thing-happened",
    "importance": 7.1
   },
   {
    "group": "Film",
    "topic": "Film",
-   "headline": "‘Avengers: Doomsday’ Flies to Record $180M Opening Day, Topping ‘Spider-Man: Brand New Day’",
-   "outlet": "The Hollywood Reporter",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-day-record-spider-man-1236780686/",
-   "importance": 6.5
+   "headline": "'Avengers: Doomsday' Shatters Records With $975 Million Debut",
+   "outlet": "IndieWire",
+   "url": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-breaks-records-975-million-debut-mcu-problem-1235238331/",
+   "importance": 6.9
+  },
+  {
+   "group": "Sport",
+   "topic": "Arsenal",
+   "headline": "Arsenal XI vs Man Utd: Predicted lineup and confirmed team news",
+   "outlet": "London Evening Standard",
+   "url": "https://www.standard.co.uk/sport/football/arsenal-fc-xi-vs-man-utd-predicted-lineup-confirmed-team-news-injury-latest-2026-premier-league-b1309564.html",
+   "importance": 6.0
   }
  ]
 }
