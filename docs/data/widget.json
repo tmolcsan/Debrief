@@ -1,45 +1,37 @@
 {
- "generated_at": "2026-12-20T20:06:58Z",
+ "generated_at": "2026-12-21T01:34:02Z",
  "items": [
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
-   "outlet": "AP News",
-   "url": "https://apnews.com/article/trump-senate-executive-branch-nominees-republicans-majority-3c43dd84ffb4c0ce7cc5305f3f347cad",
+   "headline": "Winter storm warning issued as snow, strong winds threaten Christmas travel in SoCal",
+   "outlet": "KTLA",
+   "url": "https://ktla.com/weather/southern-california-winter-storm-warning-christmas-travel/",
    "importance": 8.5
   },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Severe gales possible as rain threatens Christmas Day celebrations",
-   "outlet": "Stuff",
-   "url": "https://www.stuff.co.nz/nz-news/361073295/severe-gales-possible-rain-threatens-christmas-day-celebrations",
+   "headline": "'If you're not sure, don't risk it': Mother's plea after beach drownings",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/21/if-youre-not-sure-dont-risk-it-mothers-plea-after-beach-drownings/",
    "importance": 7.7
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "Scientists Blasted Diamond With a Projectile Traveling at 6,500 MPH, And an Incredible Thing Happened",
-   "outlet": "ScienceAlert",
-   "url": "https://www.sciencealert.com/scientists-blasted-diamond-with-a-projectile-traveling-at-6500-mph-and-an-incredible-thing-happened",
-   "importance": 7.1
+   "headline": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
+   "outlet": "Polygon.com",
+   "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+   "importance": 7.2
   },
   {
-   "group": "Film",
-   "topic": "Film",
-   "headline": "'Avengers: Doomsday' Shatters Records With $975 Million Debut",
-   "outlet": "IndieWire",
-   "url": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-breaks-records-975-million-debut-mcu-problem-1235238331/",
-   "importance": 6.9
-  },
-  {
-   "group": "Sport",
-   "topic": "Arsenal",
-   "headline": "Arsenal XI vs Man Utd: Predicted lineup and confirmed team news",
-   "outlet": "London Evening Standard",
-   "url": "https://www.standard.co.uk/sport/football/arsenal-fc-xi-vs-man-utd-predicted-lineup-confirmed-team-news-injury-latest-2026-premier-league-b1309564.html",
-   "importance": 6.0
+   "group": "Fertility",
+   "topic": "Fertility",
+   "headline": "Telangana sets up ART control room to receive complaints against fertility centres",
+   "outlet": "The New Indian Express",
+   "url": "https://www.newindianexpress.com/states/telangana/2026/Dec/20/telangana-sets-up-art-control-room-to-receive-complaints-against-fertility-centres",
+   "importance": 6.4
   }
  ]
 }
