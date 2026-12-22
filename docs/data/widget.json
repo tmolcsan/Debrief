@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:03:14Z",
+ "generated_at": "2026-12-22T03:31:52Z",
  "items": [
   {
    "group": "Sport",
@@ -12,26 +12,18 @@
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate",
+   "headline": "Ex-Olympian moves to sue Trump administration over reflecting pool ‘smear campaign’",
    "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool",
    "importance": 8.1
   },
   {
    "group": "Film",
    "topic": "Film",
-   "headline": "'Avengers: Doomsday' Shatters Records With $975 Million Debut",
-   "outlet": "IndieWire",
-   "url": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-breaks-records-975-million-debut-mcu-problem-1235238331/",
-   "importance": 8.0
-  },
-  {
-   "group": "New Zealand",
-   "topic": "New Zealand",
-   "headline": "Christchurch forecast to hit 35C on Christmas Eve, heat alert possible",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/nz/christchurch-weather-heat-alert-possible-as-temperatures-could-hit-35c-on-christmas-eve/VZ7GKGQ42VHX7F5XQLDV4YFBSI/",
-   "importance": 7.7
+   "headline": "Bramwell-filmed movie ‘The Game’ to premiere at New York film festival",
+   "outlet": "KTTC",
+   "url": "https://www.kttc.com/video/2026/12/22/bramwell-filmed-movie-game-premiere-new-york-film-festival/",
+   "importance": 7.4
   },
   {
    "group": "Data Centres",
@@ -39,23 +31,7 @@
    "headline": "Investors sue Australian data centre developer NextDC over 42% share price crash",
    "outlet": "Reuters",
    "url": "https://www.reuters.com/legal/government/investors-sue-australian-data-centre-developer-nextdc-over-42-share-price-crash-2026-12-21/",
-   "importance": 7.7
-  },
-  {
-   "group": "Technology",
-   "topic": "Technology & Innovation",
-   "headline": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-   "outlet": "The Verge",
-   "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-   "importance": 7.6
-  },
-  {
-   "group": "Fertility",
-   "topic": "Fertility",
-   "headline": "Telangana sets up ART control room to receive complaints against fertility centres",
-   "outlet": "The New Indian Express",
-   "url": "https://www.newindianexpress.com/states/telangana/2026/Dec/20/telangana-sets-up-art-control-room-to-receive-complaints-against-fertility-centres",
-   "importance": 6.2
+   "importance": 7.2
   }
  ]
 }
