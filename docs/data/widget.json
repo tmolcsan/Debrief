@@ -1,29 +1,45 @@
 {
- "generated_at": "2026-12-22T21:29:25Z",
+ "generated_at": "2026-12-23T02:56:48Z",
  "items": [
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "National caucus to meet as it remains without deputy leader",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/political/3297113/national-caucus-to-meet-as-it-remains-without-deputy-leader",
+   "headline": "Three charged after man critically injured in Christchurch shooting",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/23/arrest-as-gun-incident-believed-linked-to-critical-christchurch-assault/",
    "importance": 7.7
   },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
-   "outlet": "NBC News",
-   "url": "https://www.nbcnews.com/politics/trump-administration/trump-administration-sell-red-cross-headquarters-presidents-library-rcna615951",
+   "headline": "Former Oakland mayor Sheng Thao found guilty of bribery",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
    "importance": 7.7
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "Dirty Wrap is the latest in a string of Linux kernel vulnerabilities",
-   "outlet": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-   "importance": 7.7
+   "headline": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "importance": 7.6
+  },
+  {
+   "group": "Sport",
+   "topic": "Golf",
+   "headline": "PGA Tour announces 2027 FedExCup Fall schedule",
+   "outlet": "PGA Tour",
+   "url": "https://www.pgatour.com/article/news/latest/2026/12/21/2027-fedexcup-fall-schedule-revealed",
+   "importance": 7.2
+  },
+  {
+   "group": "Data Centres",
+   "topic": "Data Centres",
+   "headline": "Southern Cross to build Tasman Express Sydney-Auckland cable",
+   "outlet": "IT Brief New Zealand",
+   "url": "https://itbrief.co.nz/story/southern-cross-to-build-tasman-express-sydney-auckland-cable",
+   "importance": 6.4
   },
   {
    "group": "Film",
@@ -31,7 +47,7 @@
    "headline": "Miguel Bernardeau to Receive Variety Award at Palm Springs International Film Festival",
    "outlet": "Variety",
    "url": "https://variety.com/2026/biz/news/miguel-bernardeau-palm-springs-international-film-festival-1236976157/",
-   "importance": 6.5
+   "importance": 6.4
   }
  ]
 }
