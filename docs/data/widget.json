@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-23T21:21:24Z",
+ "generated_at": "2026-12-24T02:55:59Z",
  "items": [
-  {
-   "group": "New Zealand",
-   "topic": "New Zealand",
-   "headline": "Councillor says he's been on 'rough end' of threats from mayor, wants Brown to tone down style",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/nz/councillor-maurice-williamson-claims-threats-levelled-at-him-by-mayor-calls-for-change/L3ZKKAYAZFDPNM7VMMJGOXR3SA/",
-   "importance": 7.7
-  },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+   "headline": "US and China agree to extend trade truce for another six months",
    "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+   "importance": 8.1
+  },
+  {
+   "group": "New Zealand",
+   "topic": "New Zealand",
+   "headline": "Christmas Eve brings the heat across NZ: Thursday's weather forecast",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/weather/3336872/christmas-eve-brings-the-heat-across-nz-thursday-s-weather-forecast",
    "importance": 7.7
   },
   {
@@ -28,9 +28,9 @@
   {
    "group": "Sport",
    "topic": "Golf",
-   "headline": "PGA Tour announces 2027 FedExCup Fall schedule",
+   "headline": "Tiger Woods to use career money exemption in 2027",
    "outlet": "PGA Tour",
-   "url": "https://www.pgatour.com/article/news/latest/2026/12/21/2027-fedexcup-fall-schedule-revealed",
+   "url": "https://www.pgatour.com/article/news/latest/2026/12/23/tiger-woods-to-use-career-money-list-exemption-in-2027",
    "importance": 7.5
   },
   {
