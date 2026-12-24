@@ -1,45 +1,45 @@
 {
- "generated_at": "2026-12-24T02:55:59Z",
+ "generated_at": "2026-12-24T21:19:01Z",
  "items": [
-  {
-   "group": "US Politics",
-   "topic": "US Politics",
-   "headline": "US and China agree to extend trade truce for another six months",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-   "importance": 8.1
-  },
-  {
-   "group": "New Zealand",
-   "topic": "New Zealand",
-   "headline": "Christmas Eve brings the heat across NZ: Thursday's weather forecast",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/weather/3336872/christmas-eve-brings-the-heat-across-nz-thursday-s-weather-forecast",
-   "importance": 7.7
-  },
-  {
-   "group": "Technology",
-   "topic": "Technology & Innovation",
-   "headline": "Friend’s AI pendant is now $999 per month",
-   "outlet": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-   "importance": 7.6
-  },
   {
    "group": "Sport",
    "topic": "Golf",
    "headline": "Tiger Woods to use career money exemption in 2027",
    "outlet": "PGA Tour",
    "url": "https://www.pgatour.com/article/news/latest/2026/12/23/tiger-woods-to-use-career-money-list-exemption-in-2027",
-   "importance": 7.5
+   "importance": 8.5
   },
   {
    "group": "Data Centres",
    "topic": "Data Centres",
-   "headline": "Southern Cross to build Tasman Express Sydney-Auckland cable",
-   "outlet": "IT Brief New Zealand",
-   "url": "https://itbrief.co.nz/story/southern-cross-to-build-tasman-express-sydney-auckland-cable",
-   "importance": 6.9
+   "headline": "Investors sue Australian data centre developer NextDC over 42% share price crash",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/government/investors-sue-australian-data-centre-developer-nextdc-over-42-share-price-crash-2026-12-21/",
+   "importance": 7.8
+  },
+  {
+   "group": "New Zealand",
+   "topic": "New Zealand",
+   "headline": "Ho ho no! Temps to plunge 10C in south as front moves in - but fine in north",
+   "outlet": "NZ Herald",
+   "url": "https://www.nzherald.co.nz/nz/christmas-weather-temperatures-to-plunge-around-10c-in-south-as-front-moves-in/NR5VPZHYEZFGPO27SNWDIDTJZY/",
+   "importance": 7.7
+  },
+  {
+   "group": "US Politics",
+   "topic": "US Politics",
+   "headline": "Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313",
+   "importance": 7.7
+  },
+  {
+   "group": "Technology",
+   "topic": "Technology & Innovation",
+   "headline": "The best tech of 2026 wasn’t the stuff companies wanted me to buy",
+   "outlet": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+   "importance": 7.6
   }
  ]
 }
