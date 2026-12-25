@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:19:01Z",
+ "generated_at": "2026-12-25T02:47:08Z",
  "items": [
   {
    "group": "Sport",
@@ -10,36 +10,28 @@
    "importance": 8.5
   },
   {
-   "group": "Data Centres",
-   "topic": "Data Centres",
-   "headline": "Investors sue Australian data centre developer NextDC over 42% share price crash",
-   "outlet": "Reuters",
-   "url": "https://www.reuters.com/legal/government/investors-sue-australian-data-centre-developer-nextdc-over-42-share-price-crash-2026-12-21/",
-   "importance": 7.8
-  },
-  {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Ho ho no! Temps to plunge 10C in south as front moves in - but fine in north",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/nz/christmas-weather-temperatures-to-plunge-around-10c-in-south-as-front-moves-in/NR5VPZHYEZFGPO27SNWDIDTJZY/",
+   "headline": "Why wildfires spread so fast and how we can help prevent them",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/25/why-wildfires-spread-so-fast-and-how-we-can-help-prevent-them/",
    "importance": 7.7
   },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba",
-   "outlet": "NBC News",
-   "url": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313",
+   "headline": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
+   "outlet": "AP News",
+   "url": "https://apnews.com/article/holiday-travel-storms-christmas-eve-b48c71ef0edba911f00fdfa9872fbc1f",
    "importance": 7.7
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "The best tech of 2026 wasn’t the stuff companies wanted me to buy",
-   "outlet": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-   "importance": 7.6
+   "headline": "Nothing officially teases cheaper Phone (4c), says it ‘won’t be for everyone’",
+   "outlet": "9to5Google",
+   "url": "https://9to5google.com/2026/12/24/nothing-phone-4c-official-teaser-date/",
+   "importance": 7.1
   }
  ]
 }
