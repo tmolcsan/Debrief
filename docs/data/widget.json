@@ -1,14 +1,6 @@
 {
- "generated_at": "2026-12-25T02:47:08Z",
+ "generated_at": "2026-12-25T21:20:27Z",
  "items": [
-  {
-   "group": "Sport",
-   "topic": "Golf",
-   "headline": "Tiger Woods to use career money exemption in 2027",
-   "outlet": "PGA Tour",
-   "url": "https://www.pgatour.com/article/news/latest/2026/12/23/tiger-woods-to-use-career-money-list-exemption-in-2027",
-   "importance": 8.5
-  },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
@@ -18,19 +10,11 @@
    "importance": 7.7
   },
   {
-   "group": "US Politics",
-   "topic": "US Politics",
-   "headline": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
-   "outlet": "AP News",
-   "url": "https://apnews.com/article/holiday-travel-storms-christmas-eve-b48c71ef0edba911f00fdfa9872fbc1f",
-   "importance": 7.7
-  },
-  {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "Nothing officially teases cheaper Phone (4c), says it ‘won’t be for everyone’",
-   "outlet": "9to5Google",
-   "url": "https://9to5google.com/2026/12/24/nothing-phone-4c-official-teaser-date/",
+   "headline": "Pokemon Winds and Waves beta battle gameplay footage has leaked",
+   "outlet": "Nintendo Everything",
+   "url": "https://nintendoeverything.com/pokemon-winds-and-waves-beta-battle-gameplay-footage-has-leaked/",
    "importance": 7.1
   }
  ]
