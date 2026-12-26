@@ -1,20 +1,28 @@
 {
- "generated_at": "2026-12-25T21:20:27Z",
+ "generated_at": "2026-12-26T02:39:24Z",
  "items": [
+  {
+   "group": "US Politics",
+   "topic": "US Politics",
+   "headline": "Stolen tractor-trailer takes authorities on a high-speed multi-county chase in Tennessee",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/stolen-tractor-trailer-high-speed-chase-tennessee-rcna616420",
+   "importance": 7.7
+  },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Why wildfires spread so fast and how we can help prevent them",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/25/why-wildfires-spread-so-fast-and-how-we-can-help-prevent-them/",
-   "importance": 7.7
+   "headline": "Child dies after water-related incident in Rotorua",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/emergencies_local/3361938/child-dies-after-water-related-incident-in-rotorua",
+   "importance": 7.6
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "Pokemon Winds and Waves beta battle gameplay footage has leaked",
-   "outlet": "Nintendo Everything",
-   "url": "https://nintendoeverything.com/pokemon-winds-and-waves-beta-battle-gameplay-footage-has-leaked/",
+   "headline": "7 of the best 2026 watches priced between US$1,000 – US$5,000",
+   "outlet": "Time+Tide Watches",
+   "url": "https://timeandtidewatches.com/7-of-the-best-2026-watches-priced-between-us1000-us5000-lists/",
    "importance": 7.1
   }
  ]
