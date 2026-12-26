@@ -1,29 +1,37 @@
 {
- "generated_at": "2026-12-26T02:39:24Z",
+ "generated_at": "2026-12-26T20:09:19Z",
  "items": [
-  {
-   "group": "US Politics",
-   "topic": "US Politics",
-   "headline": "Stolen tractor-trailer takes authorities on a high-speed multi-county chase in Tennessee",
-   "outlet": "NBC News",
-   "url": "https://www.nbcnews.com/news/us-news/stolen-tractor-trailer-high-speed-chase-tennessee-rcna616420",
-   "importance": 7.7
-  },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Child dies after water-related incident in Rotorua",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/emergencies_local/3361938/child-dies-after-water-related-incident-in-rotorua",
-   "importance": 7.6
+   "headline": "Firefighters face 'an enormous amount of work' as hundreds of Cantabrians without power",
+   "outlet": "NZ Herald",
+   "url": "https://www.nzherald.co.nz/nz/canterbury-wildfires-16-homes-destroyed-as-west-melton-fire-crews-face-two-more-weeks/3CQ2FOKLXVHPNL75P7GC3GOSZE/",
+   "importance": 7.7
+  },
+  {
+   "group": "US Politics",
+   "topic": "US Politics",
+   "headline": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
+   "importance": 7.7
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "7 of the best 2026 watches priced between US$1,000 – US$5,000",
-   "outlet": "Time+Tide Watches",
-   "url": "https://timeandtidewatches.com/7-of-the-best-2026-watches-priced-between-us1000-us5000-lists/",
-   "importance": 7.1
+   "headline": "AMD Radeon VII owner finds protective film still on VRM thermal pads after seven years",
+   "outlet": "VideoCardz.com",
+   "url": "https://videocardz.com/newz/amd-radeon-vii-owner-finds-protective-film-still-on-vrm-thermal-pads-after-seven-years",
+   "importance": 7.2
+  },
+  {
+   "group": "Data Centres",
+   "topic": "Data Centres",
+   "headline": "Hyperscale Data Announces Expiration of Exchange Offer",
+   "outlet": "Morningstar",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261221sf24553/hyperscale-data-announces-expiration-of-exchange-offer",
+   "importance": 7.0
   }
  ]
 }
