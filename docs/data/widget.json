@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-26T20:09:19Z",
+ "generated_at": "2026-12-27T01:55:59Z",
  "items": [
-  {
-   "group": "New Zealand",
-   "topic": "New Zealand",
-   "headline": "Firefighters face 'an enormous amount of work' as hundreds of Cantabrians without power",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/nz/canterbury-wildfires-16-homes-destroyed-as-west-melton-fire-crews-face-two-more-weeks/3CQ2FOKLXVHPNL75P7GC3GOSZE/",
-   "importance": 7.7
-  },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
-   "outlet": "NBC News",
-   "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
+   "headline": "Nor’easter could disrupt travel as millions head home after Christmas",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
    "importance": 7.7
+  },
+  {
+   "group": "New Zealand",
+   "topic": "New Zealand",
+   "headline": "Flights cancelled as police respond to security incident at Auckland Airport",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/emergencies_local/3370968/flights-cancelled-as-police-respond-to-security-incident-at-auckland-airport",
+   "importance": 7.2
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "AMD Radeon VII owner finds protective film still on VRM thermal pads after seven years",
-   "outlet": "VideoCardz.com",
-   "url": "https://videocardz.com/newz/amd-radeon-vii-owner-finds-protective-film-still-on-vrm-thermal-pads-after-seven-years",
+   "headline": "Xbox Game Pass: All Games Coming Soon In January 2027",
+   "outlet": "Pure Xbox",
+   "url": "https://www.purexbox.com/guides/xbox-game-pass-all-games-coming-soon-in-january-2027",
    "importance": 7.2
   },
   {
@@ -31,7 +31,15 @@
    "headline": "Hyperscale Data Announces Expiration of Exchange Offer",
    "outlet": "Morningstar",
    "url": "https://www.morningstar.com/news/pr-newswire/20261221sf24553/hyperscale-data-announces-expiration-of-exchange-offer",
-   "importance": 7.0
+   "importance": 6.9
+  },
+  {
+   "group": "Film",
+   "topic": "Film",
+   "headline": "Box Office: 'Doomsday' Leads Near Record Christmas Weekend",
+   "outlet": "Deadline",
+   "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
+   "importance": 6.8
   }
  ]
 }
