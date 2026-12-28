@@ -1,4 +1,37 @@
 {
- "generated_at": "2026-12-27T20:41:46Z",
- "items": []
+ "generated_at": "2026-12-28T02:24:32Z",
+ "items": [
+  {
+   "group": "New Zealand",
+   "topic": "New Zealand",
+   "headline": "Man charged after Sunday flight disruption at Auckland Airport",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/regional/3376777/man-charged-after-sunday-flight-disruption-at-auckland-airport",
+   "importance": 7.7
+  },
+  {
+   "group": "US Politics",
+   "topic": "US Politics",
+   "headline": "China completes US trade barrier probes, holds back findings",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+   "importance": 7.7
+  },
+  {
+   "group": "Technology",
+   "topic": "Technology & Innovation",
+   "headline": "Tired of doomscrolling? Try these apps instead",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+   "importance": 7.2
+  },
+  {
+   "group": "Sport",
+   "topic": "LA Clippers",
+   "headline": "Memphis Grizzlies vs LA Clippers Dec 26, 2026 Game Summary",
+   "outlet": "NBA.com",
+   "url": "https://www.nba.com/game/0022600445-grizzlies-vs-clippers-inglewood-ca-12-26-2026",
+   "importance": 6.3
+  }
+ ]
 }
