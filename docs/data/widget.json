@@ -1,37 +1,29 @@
 {
- "generated_at": "2026-12-29T00:38:07Z",
+ "generated_at": "2026-12-29T04:25:23Z",
  "items": [
+  {
+   "group": "US Politics",
+   "topic": "US Politics",
+   "headline": "Scott Hutchins arrested after DNA helps crack 33-year-old cold case in the murder of Julie Barnyock in Lansdale, Pennsylvania",
+   "outlet": "6abc Philadelphia",
+   "url": "https://6abc.com/post/scott-hutchins-arrested-dna-helps-crack-33-year-old-cold-case-murder-julie-barnyock-lansdale-pennsylvania/20202078/",
+   "importance": 8.1
+  },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
    "headline": "Got a new Mac? Here are five apps I can’t live without",
    "outlet": "9to5Mac",
    "url": "https://9to5mac.com/2026/12/28/here-are-five-mac-apps-i-cant-live-without/",
-   "importance": 8.4
-  },
-  {
-   "group": "US Politics",
-   "topic": "US Politics",
-   "headline": "Georgia Supreme Court pauses order overturning state House Democrat’s victory",
-   "outlet": "The Hill",
-   "url": "https://thehill.com/regulation/court-battles/6304697-house-election-residency-challenge/",
-   "importance": 7.9
+   "importance": 8.1
   },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Person critically injured in 'serious incident' near Waimarino",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/29/person-critically-injured-in-serious-incident-near-waimarino/",
-   "importance": 7.2
-  },
-  {
-   "group": "Sport",
-   "topic": "Denver Broncos",
-   "headline": "Denver Post photo casts doubt on Pat Bryant fumble that sank Broncos against Bills",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/sport/2026/dec/26/nfl-broncos-bills-pat-bryant-fumble-photo-controversy",
-   "importance": 6.0
+   "headline": "Rain helps West Melton fire crews",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/regional/3382253/rain-helps-west-melton-fire-crews",
+   "importance": 7.7
   },
   {
    "group": "Data Centres",
@@ -39,15 +31,15 @@
    "headline": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control",
    "outlet": "Reuters",
    "url": "https://www.reuters.com/world/asia-pacific/australias-nextdc-rebuffs-goodman-digital-realty-proposal-tells-them-pay-up-2026-12-28/",
-   "importance": 6.0
+   "importance": 7.2
   },
   {
-   "group": "Film",
-   "topic": "Film",
-   "headline": "Possible Love — Lee Chang-dong’s Film Wins Best International Film at Capri",
-   "outlet": "The Korea Daily",
-   "url": "https://en.koreadaily.com/possible-love-capri-film-festival/",
-   "importance": 6.0
+   "group": "Sport",
+   "topic": "LA Clippers",
+   "headline": "Philadelphia 76ers vs LA Clippers Dec 27, 2026 Game Summary",
+   "outlet": "NBA.com",
+   "url": "https://www.nba.com/game/0022600456?utm_source=ko_5i9cstcpzsvoanh2x&utm_campaign=nba_onramp&utm_medium=social_partner_widget&utm_term=Clippers&utm_content=0022600456&partnerRef=Clippers&howToWatch=false&cp1=web&cp2=schedule&cp3={cp_3}&cp4={cp_4}&referrer=utm_source%3Dko_5i9cstcpzsvoanh2x%26utm_campaign%3D{campaign_id}%26utm_medium%3DClippers%26utm_term%3D%7BpartnerRef%7D%26utm_content%3D%7Bgame_id%7D",
+   "importance": 6.3
   }
  ]
 }
