@@ -1,37 +1,45 @@
 {
- "generated_at": "2026-12-30T03:01:44Z",
+ "generated_at": "2026-12-30T23:46:16Z",
  "items": [
   {
-   "group": "Data Centres",
-   "topic": "Data Centres",
-   "headline": "Goodman-Digital Realty venture disappointed by NEXTDC response to board, asset proposals",
-   "outlet": "Reuters",
-   "url": "https://www.reuters.com/legal/transactional/goodman-digital-realty-venture-disappointed-by-nextdc-response-board-asset-2026-12-30/",
-   "importance": 8.5
-  },
-  {
-   "group": "Sport",
-   "topic": "Golf",
-   "headline": "Tiger Woods to use career money exemption in 2027",
-   "outlet": "PGA Tour",
-   "url": "https://www.pgatour.com/article/news/latest/2026/12/23/tiger-woods-to-use-career-money-list-exemption-in-2027",
-   "importance": 8.4
+   "group": "New Zealand",
+   "topic": "New Zealand",
+   "headline": "Arise, Sir Kane: Cricket great Williamson knighted in New Year Honours",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/31/arise-sir-kane-cricket-great-williamson-knighted-in-new-year-honours/",
+   "importance": 7.7
   },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "A Florida family spent Christmas together as divorce loomed. Then the dad stabbed his estranged wife and kids.",
-   "outlet": "NBC News",
-   "url": "https://www.nbcnews.com/news/us-news/jonathan-haight-dies-killing-estranged-wife-angel-haight-3-kids-st-pet-rcna616810",
+   "headline": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
    "importance": 7.7
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "A new app tries to redefine your relationship with phone calls",
-   "outlet": "The Verge",
-   "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-   "importance": 7.6
+   "headline": "Samsung Is Bringing A TV-Sized OLED Gaming Monitor To CES",
+   "outlet": "Engadget",
+   "url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
+   "importance": 7.2
+  },
+  {
+   "group": "Data Centres",
+   "topic": "Data Centres",
+   "headline": "Goodman-Digital Realty venture disappointed as NextDC rejects board, asset deal",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/transactional/goodman-digital-realty-venture-disappointed-by-nextdc-response-board-asset-2026-12-30/",
+   "importance": 6.3
+  },
+  {
+   "group": "Film",
+   "topic": "Film",
+   "headline": "'Possible Love' wins best int'l film at Capri festival",
+   "outlet": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/entertainment/films/20261229/possible-love-wins-best-intl-film-at-capri-festival",
+   "importance": 6.0
   }
  ]
 }
