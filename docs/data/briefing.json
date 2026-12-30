@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:14:25Z",
+ "generated_at": "2026-12-30T03:01:44Z",
  "ai": {
   "provider": "auto",
   "calls": 0,
@@ -154,182 +154,101 @@
  ],
  "stories": [
   {
-   "id": "9a00638752bc",
+   "id": "c32d81756f3f",
    "topic": "datacentres",
-   "headline": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control",
+   "headline": "Goodman-Digital Realty venture disappointed by NEXTDC response to board, asset proposals",
    "outlet": "Reuters",
-   "url": "https://www.reuters.com/world/asia-pacific/australias-nextdc-rebuffs-goodman-digital-realty-proposal-tells-them-pay-up-2026-12-28/",
+   "url": "https://www.reuters.com/legal/transactional/goodman-digital-realty-venture-disappointed-by-nextdc-response-board-asset-2026-12-30/",
    "paywalled": false,
-   "summary": "Also reported as “NEXTDC Limited: Ackland Proposal - Board Unanimously Rejects Control without a Premium” (TradingView) and “NEXTDC rejects Goodman and Digital Realty's asset deal” (Certified Strategic).",
+   "summary": "Also reported as “NEXTDC Rejects Goodman And Digital Realty Proposal For Board Seats, Control Without Premium” (Nasdaq) and “Australia’s NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control” (95.7 KELO-FM).",
    "importance": 8.5,
    "outlets": [
+    "JournalArta",
+    "Reuters",
     "Mingtiandi",
+    "The Australian",
     "Nasdaq",
+    "Next Unicorn Ventures",
     "WTVB",
+    "The West Australian",
     "BigGo Finance",
     "Certified Strategic",
+    "Kalkine",
+    "WDEZ"
+   ],
+   "n_outlets": 20,
+   "first_seen": "2026-12-28T21:37:45Z",
+   "last_seen": "2026-12-30T00:38:00Z",
+   "ai": false
+  },
+  {
+   "id": "2b145785e788",
+   "topic": "golf",
+   "headline": "Tiger Woods to use career money exemption in 2027",
+   "outlet": "PGA Tour",
+   "url": "https://www.pgatour.com/article/news/latest/2026/12/23/tiger-woods-to-use-career-money-list-exemption-in-2027",
+   "paywalled": false,
+   "summary": "Tiger Woods will utilize his Top 25 Career Money Exemption to compete on the PGA Tour in 2027. Woods ranks No. 2 on the Tour’s career money list, behind only Sc",
+   "importance": 8.4,
+   "outlets": [
+    "Yahoo Sports",
+    "The Times of India",
+    "BVM Sports",
+    "RTE.ie",
+    "New York Post",
     "Reuters",
-    "www.suaralandak.co.id",
-    "SRN News",
-    "AFR",
-    "Finimize",
-    "Digg",
-    "Bloomberg.com"
+    "Golfmagic",
+    "Golf Channel",
+    "BBC",
+    "Golfweek",
+    "PGA Tour",
+    "New Haven Register"
    ],
    "n_outlets": 13,
-   "first_seen": "2026-12-28T21:37:45Z",
-   "last_seen": "2026-12-29T13:24:49Z",
+   "first_seen": "2026-12-23T08:00:00Z",
+   "last_seen": "2026-12-29T05:40:00Z",
    "ai": false
   },
   {
-   "id": "b1b4a4d84511",
-   "topic": "nz",
-   "headline": "West Melton fire crews brace for hot and windy New Year’s Eve",
-   "outlet": "Stuff",
-   "url": "https://www.stuff.co.nz/nz-news/361075556/west-melton-fire-crews-brace-hot-and-windy-new-years-eve",
-   "paywalled": false,
-   "summary": "A further 75 hotspots have been identified overnight as 100 firefighters race to strengthen containment lines ahead of challenging weather conditions.",
-   "importance": 7.7,
-   "outlets": [
-    "Stuff",
-    "NZ Herald",
-    "The Press",
-    "Chris Lynch Media",
-    "RNZ"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-29T21:07:25Z",
-   "last_seen": "2026-12-29T21:07:25Z",
-   "ai": false
-  },
-  {
-   "id": "e286c0eddae4",
+   "id": "43996920c0b0",
    "topic": "us-politics",
-   "headline": "Georgia Supreme Court pauses order overturning state House Democrat’s victory",
-   "outlet": "The Hill",
-   "url": "https://thehill.com/regulation/court-battles/6304697-house-election-residency-challenge/",
-   "paywalled": false,
-   "summary": "Also reported as “Georgia judge overturns victory of Democratic state House candidate after eligibility challenge” (New York Post) and “Georgia Supreme Court fast-tracks appeal with Democratic House majority at stake” (The Atlanta Journal-Constitution).",
-   "importance": 7.7,
-   "outlets": [
-    "Baltimore Sun",
-    "The Hill",
-    "CBS News",
-    "upi",
-    "FOX 5 Atlanta",
-    "The Atlanta Journal-Constitution",
-    "Atlanta News First",
-    "New York Post",
-    "The New York Times"
-   ],
-   "n_outlets": 9,
-   "first_seen": "2026-12-22T23:29:29Z",
-   "last_seen": "2026-12-29T12:40:59Z",
-   "ai": false
-  },
-  {
-   "id": "2c9468ca1841",
-   "topic": "us-politics",
-   "headline": "US and Cuban diplomats spar at United Nations over airstrikes",
-   "outlet": "AP News",
-   "url": "https://apnews.com/article/us-cuba-strikes-trump-weapons-criticism-6abbc8ff56392875063e3f21aeb073dd",
-   "paywalled": false,
-   "summary": "Also reported as “U.S. and Cuba spar over air strikes at the United Nations” (NBC News) and “US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting” (BBC).",
-   "importance": 7.7,
-   "outlets": [
-    "AP News",
-    "BBC",
-    "NBC News",
-    "Yahoo",
-    "ABC7 Los Angeles"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-29T20:40:00Z",
-   "last_seen": "2026-12-29T20:40:00Z",
-   "ai": false
-  },
-  {
-   "id": "281c5a21fabf",
-   "topic": "us-politics",
-   "headline": "House to vote next week on Cuba war powers resolution limiting Trump",
-   "outlet": "The Hill",
-   "url": "https://thehill.com/homenews/house/6306450-house-democrats-plan-cuba-war-powers-resolution/",
-   "paywalled": false,
-   "summary": "Also reported as “Congress' role in military intervention abroad has eroded. Cuba is the latest example” (NPR) and “Hakeem Jeffries announces Cuba war powers action next week in the House” (Politico).",
-   "importance": 7.7,
-   "outlets": [
-    "The Hill",
-    "NBC News",
-    "NPR",
-    "Politico",
-    "The Guardian"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-29T19:37:00Z",
-   "last_seen": "2026-12-29T19:37:00Z",
-   "ai": false
-  },
-  {
-   "id": "867ebc3bdd39",
-   "topic": "us-politics",
-   "headline": "One dead and five injured after California Sikh temple shooting",
-   "outlet": "BBC",
-   "url": "https://www.bbc.com/news/articles/c63ee4ne5k4wo",
-   "paywalled": false,
-   "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-   "importance": 7.6,
-   "outlets": [
-    "BBC",
-    "Sacramento Bee",
-    "KCRA",
-    "NBC Bay Area",
-    "The Stockton Record"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-29T14:27:41Z",
-   "last_seen": "2026-12-29T14:27:41Z",
-   "ai": false
-  },
-  {
-   "id": "a0479752078c",
-   "topic": "us-politics",
-   "headline": "New details emerge after Oregon police officer shoots and kills woman on her way home to Utah for Christmas",
-   "outlet": "CBS News",
-   "url": "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/",
-   "paywalled": false,
-   "summary": "Also reported as “Oregon State Police release new details in Katie Timmerman’s death investigation” (KOIN.com) and “Woman killed in Oregon police shooting was unarmed, investigators say” (FOX 13 Tampa Bay).",
-   "importance": 7.6,
-   "outlets": [
-    "CBS News",
-    "The New York Times",
-    "The Guardian",
-    "KOIN.com",
-    "FOX 13 Tampa Bay"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-29T11:51:00Z",
-   "last_seen": "2026-12-29T11:51:00Z",
-   "ai": false
-  },
-  {
-   "id": "40d64c49e525",
-   "topic": "us-politics",
-   "headline": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader",
+   "headline": "A Florida family spent Christmas together as divorce loomed. Then the dad stabbed his estranged wife and kids.",
    "outlet": "NBC News",
-   "url": "https://www.nbcnews.com/news/us-news/man-charged-1970-cold-case-killing-colorado-cheerleader-rcna616851",
+   "url": "https://www.nbcnews.com/news/us-news/jonathan-haight-dies-killing-estranged-wife-angel-haight-3-kids-st-pet-rcna616810",
    "paywalled": false,
-   "summary": "The defendant was 18 when 15-year-old Marilee Burt was last seen talking to someone who pulled up in a vehicle on Feb. 26, 1970, in Littleton, Colorado, authorities said.",
-   "importance": 7.6,
+   "summary": "Jonathan Haight died from self-inflicted injuries days after police say he killed Angel Haight and three of their five children Saturday morning.",
+   "importance": 7.7,
    "outlets": [
     "NBC News",
-    "CNN",
-    "The New York Times",
-    "KKTV",
-    "9News"
+    "Tampa Bay Times",
+    "FOX 13 Tampa Bay",
+    "Bay News 9",
+    "WINK News"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-29T04:19:00Z",
-   "last_seen": "2026-12-29T04:19:00Z",
+   "first_seen": "2026-12-29T22:38:20Z",
+   "last_seen": "2026-12-29T22:38:20Z",
+   "ai": false
+  },
+  {
+   "id": "712d8b24f53e",
+   "topic": "us-politics",
+   "headline": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+   "paywalled": false,
+   "summary": "President rebuked over service giving firms access to market-moving information sooner than general public",
+   "importance": 7.7,
+   "outlets": [
+    "The Guardian",
+    "AP News",
+    "Reuters",
+    "The Hill",
+    "Politico"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-29T21:59:00Z",
+   "last_seen": "2026-12-29T21:59:00Z",
    "ai": false
   },
   {
@@ -344,34 +263,13 @@
    "outlets": [
     "The Verge",
     "CNET",
-    "Yahoo Finance",
-    "Stuff",
+    "Digital Trends",
+    "Business Insider",
     "The Tech Buzz"
    ],
    "n_outlets": 5,
    "first_seen": "2026-12-29T14:00:00Z",
    "last_seen": "2026-12-29T14:00:00Z",
-   "ai": false
-  },
-  {
-   "id": "264392051ec5",
-   "topic": "nz",
-   "headline": "Over 30C forecast for New Year’s Eve and New Year’s Day in Hawke’s Bay",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/hawkes-bay-today/news/rain-before-the-norm-30c-boilers-forecast-for-hawkes-bay-new-year-celebrations/52YJ4ENKYBCHRIPISYU75LB5SQ/",
-   "paywalled": false,
-   "summary": "Peak temperatures have already exceeded 30C in Hastings on nine days in December.",
-   "importance": 7.5,
-   "outlets": [
-    "NZ Herald",
-    "RNZ",
-    "Stuff",
-    "The Post NZ",
-    "WeatherWatch"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-29T02:39:53Z",
-   "last_seen": "2026-12-29T02:39:53Z",
    "ai": false
   },
   {
@@ -387,9 +285,9 @@
     "upi",
     "The Guardian",
     "The Washington Post",
-    "The New York Times",
-    "SCOTUSblog",
     "The Business Journals",
+    "SCOTUSblog",
+    "The New York Times",
     "Reuters",
     "The Hill"
    ],
@@ -399,106 +297,170 @@
    "ai": false
   },
   {
-   "id": "1cd68390950b",
-   "topic": "nz",
-   "headline": "Dozens of fines in a day: Waikato attraction shut over reckless drivers",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/30/dozens-of-fines-in-a-day-waikato-attraction-shut-over-reckless-drivers/",
-   "paywalled": false,
-   "summary": "South Waikato District Council says it can no longer safely manage the traffic at Putāruru's Blue Spring after visitors parked illegally on narrow roads and blind corners.",
-   "importance": 7.2,
-   "outlets": [
-    "1News",
-    "NZ Herald",
-    "Stuff",
-    "Waikato Times"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-12-29T21:09:30Z",
-   "last_seen": "2026-12-29T21:09:30Z",
-   "ai": false
-  },
-  {
-   "id": "efa5b2f78591",
+   "id": "22551b78d471",
    "topic": "us-politics",
-   "headline": "‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us",
+   "headline": "Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\"",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/",
    "paywalled": false,
-   "summary": "Rudimentary drones would struggle to even reach ‘outermost part’ of a country defended by world’s most powerful military",
+   "summary": "Also reported as “'Realize you have lost': Fidel Castro's exiled daughter sends message to family in Cuba” (Israel Hayom) and “Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba” (Yahoo).",
    "importance": 7.2,
    "outlets": [
-    "The Guardian",
-    "AP News",
-    "USA Today",
-    "ABC News - Breaking News, Latest News and Videos"
+    "CBS News",
+    "Israel Hayom",
+    "New York Post",
+    "Yahoo"
    ],
    "n_outlets": 4,
-   "first_seen": "2026-12-29T18:54:00Z",
-   "last_seen": "2026-12-29T18:54:00Z",
+   "first_seen": "2026-12-30T00:20:30Z",
+   "last_seen": "2026-12-30T00:20:30Z",
    "ai": false
   },
   {
-   "id": "035d44658704",
-   "topic": "tech",
-   "headline": "Fitbit Air is already tracking your breathing quality stats ahead of Google Health support",
-   "outlet": "9to5Google",
-   "url": "https://9to5google.com/2026/12/29/fitbit-air-breathing-quality-stats/",
-   "paywalled": false,
-   "summary": "Google Health’s new breathing quality metric is promised to come to Fitbit Air eventually and, as it turns out, trackers...",
+   "id": "4765b8ec6eb1",
+   "topic": "us-politics",
+   "headline": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+   "paywalled": true,
+   "summary": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
    "importance": 7.2,
    "outlets": [
-    "9to5Google",
-    "PhoneArena",
-    "Digital Trends",
-    "Android Headlines",
-    "Gagadget.com"
+    "The New York Times",
+    "Politico",
+    "WZTV",
+    "NBC News",
+    "WSJ"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-29T16:55:00Z",
-   "last_seen": "2026-12-29T16:55:00Z",
+   "first_seen": "2026-12-30T01:42:01Z",
+   "last_seen": "2026-12-30T01:42:01Z",
    "ai": false
   },
   {
-   "id": "3bf6203ddcca",
-   "topic": "tech",
-   "headline": "Galaxy S27, S27 Plus, S27 Pro, and S27 Ultra could debut with two incredible new features",
-   "outlet": "PhoneArena",
-   "url": "https://www.phonearena.com/news/samsung-tips-app-reveals-two-unreleased-oneui-9.5-features_id185842",
-   "paywalled": false,
-   "summary": "Also reported as “Exclusive first look at how Samsung One UI 9.5 could show a photo's history from the moment it's taken” (SamMobile) and “Samsung's Tips app shows off One UI 9.5's text copying and one-tap framing tools before they work” (Android Authority).",
-   "importance": 7.2,
-   "outlets": [
-    "PhoneArena",
-    "SamMobile",
-    "GSMArena.com",
-    "Forbes",
-    "Android Authority"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-29T16:47:29Z",
-   "last_seen": "2026-12-29T16:47:29Z",
-   "ai": false
-  },
-  {
-   "id": "f0aa02a3e3eb",
-   "topic": "nz",
-   "headline": "Homicide probe after man dies near Waimarino",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/29/homicide-investigation-launched-after-man-dies-near-waimarino/",
-   "paywalled": false,
-   "summary": "A woman was taken to hospital after she was found with \"significant injuries\".",
+   "id": "b01fb430d834",
+   "topic": "us-politics",
+   "headline": "Evacuations Ordered on Hawaii’s Big Island as Kona Brush Fire Grows",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/29/us/hawaii-brush-fire-evacuations-kona.html",
+   "paywalled": true,
+   "summary": "At least 2,600 homes were facing a fire threat, forcing about 1,500 people to evacuate, the Federal Emergency Management Agency said.",
    "importance": 7.1,
    "outlets": [
-    "1News",
-    "Stuff",
-    "RNZ",
-    "NZ Herald",
-    "ODT"
+    "The New York Times",
+    "KITV",
+    "Hawaii Tribune-Herald",
+    "Hawaii County (.gov)",
+    "USA Today"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-29T19:23:35Z",
-   "last_seen": "2026-12-29T19:23:35Z",
+   "first_seen": "2026-12-29T21:20:31Z",
+   "last_seen": "2026-12-29T21:20:31Z",
+   "ai": false
+  },
+  {
+   "id": "a540a0957432",
+   "topic": "us-politics",
+   "headline": "Oregon fatal police shooting update says Katie Timmerman wasn't armed",
+   "outlet": "USA Today",
+   "url": "https://www.usatoday.com/story/news/crime/2026/12/29/oregon-police-shooting-katherine-timmerman/93411088007/",
+   "paywalled": false,
+   "summary": "Also reported as “Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say” (The New York Times) and “Two weeks after Burns officer fatally shot Katie Timmerman, bodycam release unclear” (KATU).",
+   "importance": 7.1,
+   "outlets": [
+    "USA Today",
+    "KATU",
+    "KUTV",
+    "Yahoo",
+    "The New York Times"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-29T20:09:00Z",
+   "last_seen": "2026-12-29T20:09:00Z",
+   "ai": false
+  },
+  {
+   "id": "5edc29d696cc",
+   "topic": "us-politics",
+   "headline": "Tahoe-area grocery stores a 'war zone' ahead of blizzard",
+   "outlet": "SFGATE",
+   "url": "https://www.sfgate.com/renotahoe/article/tahoe-storm-grocery-stores-22601581.php",
+   "paywalled": false,
+   "summary": "Also reported as “Winter Weather Advisory Issued as 11 Feet of Snow, 100 mph Winds Approach” (Men's Journal) and “Numerous warnings take effect as major storm approaches California” (KSBW).",
+   "importance": 7.1,
+   "outlets": [
+    "SFGATE",
+    "KCRA",
+    "KSBW",
+    "Men's Journal",
+    "The Mercury News"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-29T19:05:32Z",
+   "last_seen": "2026-12-29T19:05:32Z",
+   "ai": false
+  },
+  {
+   "id": "cde5e6346197",
+   "topic": "tech",
+   "headline": "Wooting Announces 100HE Full Size Gaming Keyboard Coming in 2027",
+   "outlet": "TechPowerUp",
+   "url": "https://www.techpowerup.com/356221/wooting-announces-100he-full-size-gaming-keyboard-coming-in-2027",
+   "paywalled": false,
+   "summary": "Also reported as “Wooting Unveils Full-Size 100HE Hall-Effect Keyboard, Targets Q3 2027 Production” (Windows Forum) and “Wooting 100HE full-size keyboard is coming in 2027” (YugaTech Gaming).",
+   "importance": 7.1,
+   "outlets": [
+    "TechPowerUp",
+    "The Verge",
+    "Digg",
+    "Windows Forum",
+    "YugaTech Gaming"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-29T17:22:12Z",
+   "last_seen": "2026-12-29T17:22:12Z",
+   "ai": false
+  },
+  {
+   "id": "1ba88db897c1",
+   "topic": "tech",
+   "headline": "Introducing the Lunar New Year Special Edition Controller",
+   "outlet": "XBOX Wire",
+   "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+   "paywalled": false,
+   "summary": "The Breaker Series started with three. Now it's time to meet the fourth and final member of the lineup: the XBOX Wireless Controller – Lunar New Year It's time to meet the fourth and final member of the Breaker family: the XBOX Wireless Controller – Lunar New Year Special Edition.",
+   "importance": 7.1,
+   "outlets": [
+    "XBOX Wire",
+    "Pure Xbox",
+    "The Verge",
+    "Windows Central",
+    "ScreenRant"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-29T17:07:35Z",
+   "last_seen": "2026-12-29T17:07:35Z",
+   "ai": false
+  },
+  {
+   "id": "71df14ce927e",
+   "topic": "tech",
+   "headline": "Apple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch",
+   "outlet": "Forbes",
+   "url": "https://www.forbes.com/sites/davidphelan/2026/12/29/apple-iphone-18-release-date-new-design-report-sheds-light-on-march-2027-launch/",
+   "paywalled": false,
+   "summary": "Also reported as “Apple tipped to unveil three more iPhone models on this date” (PhoneArena) and “iPhone 18e Rumored to Feature Camera Control” (MacRumors).",
+   "importance": 7.1,
+   "outlets": [
+    "Forbes",
+    "MacRumors",
+    "AppleInsider",
+    "Cleveland.com",
+    "PhoneArena"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-29T15:52:00Z",
+   "last_seen": "2026-12-29T15:52:00Z",
    "ai": false
   },
   {
@@ -514,8 +476,8 @@
     "9to5Mac",
     "THE ELEC, Korea Electronics Industry Media",
     "MacRumors",
-    "Notebookcheck",
-    "Apple World Today"
+    "GSMArena.com",
+    "PhoneArena"
    ],
    "n_outlets": 5,
    "first_seen": "2026-12-29T15:52:00Z",
@@ -523,24 +485,45 @@
    "ai": false
   },
   {
-   "id": "898f6ea927b4",
+   "id": "27bb88c6ed68",
    "topic": "tech",
-   "headline": "Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6, But There's A Snag",
-   "outlet": "Pure Xbox",
-   "url": "https://www.purexbox.com/news/2026/12/rockstar-adds-highly-requested-vignette-removal-to-gta-6-but-theres-a-snag",
+   "headline": "My First Time Using the Gemini Agent Was Both Frustrating and Impressive",
+   "outlet": "CNET",
+   "url": "https://www.cnet.com/tech/services-and-software/first-time-using-gemini-agent-google-frustrating-impressive/",
    "paywalled": false,
-   "summary": "Datamine reveals it's there, but where?",
+   "summary": "Sometimes Google's new AI agent is great, and sometimes it doesn’t even know what it can do.",
    "importance": 7.1,
    "outlets": [
-    "Pure Xbox",
-    "Forbes",
-    "VICE",
-    "TipRanks",
-    "GAMINGbible"
+    "CNET",
+    "Yahoo Tech",
+    "Meteora Web",
+    "The Software Report",
+    "Magzter"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-29T12:00:00Z",
-   "last_seen": "2026-12-29T12:00:00Z",
+   "first_seen": "2026-12-29T13:30:08Z",
+   "last_seen": "2026-12-29T13:30:08Z",
+   "ai": false
+  },
+  {
+   "id": "e8b989976b60",
+   "topic": "tech",
+   "headline": "Google could soon let you chat with Gemini even when your phone is offline",
+   "outlet": "Android Authority",
+   "url": "https://www.androidauthority.com/google-gemini-offline-chat-apk-teardown-3750608/",
+   "paywalled": false,
+   "summary": "Also reported as “Gemini may soon keep chatting offline with an on-device Gemma 4 model” (Arageek) and “Google is reportedly preparing Gemini without a connection to Gemma 4” (Brief IA).",
+   "importance": 7.1,
+   "outlets": [
+    "Android Authority",
+    "shattered.io",
+    "KarloBag.eu",
+    "Brief IA",
+    "Arageek"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-29T12:52:00Z",
+   "last_seen": "2026-12-29T12:52:00Z",
    "ai": false
   },
   {
@@ -554,160 +537,14 @@
    "importance": 7.1,
    "outlets": [
     "South China Morning Post",
-    "TechPowerUp",
     "Tom's Hardware",
+    "TechPowerUp",
     "Digital Trends",
     "Wccftech"
    ],
    "n_outlets": 5,
    "first_seen": "2026-12-29T11:30:25Z",
    "last_seen": "2026-12-29T11:30:25Z",
-   "ai": false
-  },
-  {
-   "id": "e031d6e2127d",
-   "topic": "nz",
-   "headline": "Total fire ban, fireworks ban amid devastation of West Melton wildfire",
-   "outlet": "The Press",
-   "url": "https://www.thepress.co.nz/nz-news/361141137/total-fire-ban-fireworks-ban-amid-devastation-west-melton-wildfire",
-   "paywalled": false,
-   "summary": "Also reported as “Should we be worried about more fires as El Niño sets in?” (Newstalk ZB) and “Outdoor fires restricted in Tāmaki Makaurau Auckland” (OurAuckland).",
-   "importance": 7.0,
-   "outlets": [
-    "The Press",
-    "ODT",
-    "NZ Herald",
-    "OurAuckland",
-    "Newstalk ZB"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-28T18:31:12Z",
-   "last_seen": "2026-12-28T18:31:12Z",
-   "ai": false
-  },
-  {
-   "id": "2b145785e788",
-   "topic": "golf",
-   "headline": "Tiger Woods to use career money exemption in 2027",
-   "outlet": "PGA Tour",
-   "url": "https://www.pgatour.com/article/news/latest/2026/12/23/tiger-woods-to-use-career-money-list-exemption-in-2027",
-   "paywalled": false,
-   "summary": "Tiger Woods will utilize his Top 25 Career Money Exemption to compete on the PGA Tour in 2027. Woods ranks No. 2 on the Tour’s career money list, behind only Sc",
-   "importance": 7.0,
-   "outlets": [
-    "Reuters",
-    "Golf Channel",
-    "BBC",
-    "Golfweek",
-    "Yahoo Sports",
-    "PGA Tour",
-    "New Haven Register",
-    "Stamford Advocate"
-   ],
-   "n_outlets": 8,
-   "first_seen": "2026-12-23T08:00:00Z",
-   "last_seen": "2026-12-23T22:41:47Z",
-   "ai": false
-  },
-  {
-   "id": "87e2c96171a6",
-   "topic": "tech",
-   "headline": "PlayStation has been training AI on your personal data for months",
-   "outlet": "The Verge",
-   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-   "paywalled": false,
-   "summary": "The policy update took effect in September and doesn’t give gamers a clear way to opt out.",
-   "importance": 7.0,
-   "outlets": [
-    "The Verge",
-    "Inven Global",
-    "Notebookcheck",
-    "Comic Book Resources",
-    "PC Gamer"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-29T13:57:14Z",
-   "last_seen": "2026-12-29T13:57:14Z",
-   "ai": false
-  },
-  {
-   "id": "35dd271e487e",
-   "topic": "nz",
-   "headline": "Iwi trying to stop spread of gold clams shaken by racist abuse",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/environment/3382809/iwi-trying-to-stop-spread-of-gold-clams-shaken-by-racist-abuse",
-   "paywalled": false,
-   "summary": "Te Arawa Lakes Trust says kaimahi tasked with inspecting boats and informing visitors of their responsibilities to prevent the spread of gold clams have been shaken by racial abuse directed towards them.",
-   "importance": 6.7,
-   "outlets": [
-    "ODT",
-    "RNZ",
-    "1News",
-    "NZ Herald"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-12-29T15:59:54Z",
-   "last_seen": "2026-12-29T18:55:31Z",
-   "ai": false
-  },
-  {
-   "id": "a2c76303238c",
-   "topic": "nz",
-   "headline": "Three injured, one critically, in crash on East Coast highway",
-   "outlet": "Stuff",
-   "url": "https://www.stuff.co.nz/nz-news/361075555/three-injured-one-critically-crash-east-coast-highway",
-   "paywalled": false,
-   "summary": "State Highway 35 has been closed following a two-vehicle crash near the Motu River Bridge.",
-   "importance": 6.6,
-   "outlets": [
-    "Stuff",
-    "NZ Herald",
-    "ODT"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-12-29T20:48:36Z",
-   "last_seen": "2026-12-29T20:48:36Z",
-   "ai": false
-  },
-  {
-   "id": "491307a5e141",
-   "topic": "nz",
-   "headline": "Police search for Peter Matiu-Webby last seen on Christmas morning",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/regions_auckland/3382808/police-search-for-peter-matiu-webby-last-seen-on-christmas-morning",
-   "paywalled": false,
-   "summary": "Police are searching for an Auckland man who was last seen in Manurewa at 8am on Christmas Day.",
-   "importance": 6.5,
-   "outlets": [
-    "RNZ",
-    "NZ Herald",
-    "Stuff",
-    "1News"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-12-29T08:24:06Z",
-   "last_seen": "2026-12-29T08:24:06Z",
-   "ai": false
-  },
-  {
-   "id": "1ba88db897c1",
-   "topic": "tech",
-   "headline": "Introducing the Lunar New Year Special Edition Controller",
-   "outlet": "XBOX Wire",
-   "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
-   "paywalled": false,
-   "summary": "The Breaker Series started with three. Now it's time to meet the fourth and final member of the lineup: the XBOX Wireless Controller – Lunar New Year It's time to meet the fourth and final member of the Breaker family: the XBOX Wireless Controller – Lunar New Year Special Edition.",
-   "importance": 6.5,
-   "outlets": [
-    "XBOX Wire",
-    "The Verge",
-    "Pure Xbox",
-    "Windows Central",
-    "OpenCritic"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-29T17:07:35Z",
-   "last_seen": "2026-12-29T17:07:35Z",
    "ai": false
   },
   {
@@ -718,16 +555,17 @@
    "url": "https://www.golfchannel.com/news/news/report-bryson-dechambeau-among-former-liv-players-forfeiting-bankruptcy-claims",
    "paywalled": false,
    "summary": "The Financial Times reported that DeChambeau and Talor Gooch have officially filed to subordinate their unsecured claims with the now-defunct league, which filed for Chapter 11 bankruptcy in September, and other former players were expected to follow suit.",
-   "importance": 6.4,
+   "importance": 6.7,
    "outlets": [
     "ABC News",
     "ABC News - Breaking News, Latest News and Videos",
-    "Ottumwa Courier",
     "The Star Democrat",
+    "Herald Bulletin",
+    "Yahoo Sports",
     "Indiana Gazette Online",
     "Golf Channel"
    ],
-   "n_outlets": 6,
+   "n_outlets": 7,
    "first_seen": "2026-12-29T16:42:26Z",
    "last_seen": "2026-12-29T20:38:18Z",
    "ai": false
@@ -755,27 +593,6 @@
    "ai": false
   },
   {
-   "id": "474db93c4296",
-   "topic": "clippers",
-   "headline": "Philadelphia 76ers vs LA Clippers Dec 27, 2026 Game Summary",
-   "outlet": "NBA.com",
-   "url": "https://www.nba.com/game/0022600456?utm_source=ko_5i9cstcpzsvoanh2x&utm_campaign=nba_onramp&utm_medium=social_partner_widget&utm_term=Clippers&utm_content=0022600456&partnerRef=Clippers&howToWatch=false&cp1=web&cp2=schedule&cp3={cp_3}&cp4={cp_4}&referrer=utm_source%3Dko_5i9cstcpzsvoanh2x%26utm_campaign%3D{campaign_id}%26utm_medium%3DClippers%26utm_term%3D%7BpartnerRef%7D%26utm_content%3D%7Bgame_id%7D",
-   "paywalled": false,
-   "summary": "Philadelphia 76ers vs LA Clippers Dec 27, 2026 game result including recap, highlights and game information",
-   "importance": 6.2,
-   "outlets": [
-    "The Lufkin Daily News",
-    "USA Today",
-    "theScore",
-    "Bolavip US",
-    "NBA.com"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-27T08:00:00Z",
-   "last_seen": "2026-12-28T04:50:08Z",
-   "ai": false
-  },
-  {
    "id": "2b06e10a63f6",
    "topic": "datacentres",
    "headline": "Hyperscale Data Announces Intent to Launch a Cash Tender Offer to Acquire Up to $5,000,000 of Outstanding Shares at $0.19 Per Share",
@@ -799,44 +616,66 @@
    "ai": false
   },
   {
-   "id": "0f2f77be85e7",
-   "topic": "all-blacks",
-   "headline": "Former All Black Akira Ioane learns punishment for Japanese brawl",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/sport/rugby/all-blacks/akira-ioane-former-all-black-learns-punishment-for-japanese-brawl-video-avoids-contract-termination/I3LCAX4ULRBWHP4LDKCFJF3CTE/",
+   "id": "4cea05d25d53",
+   "topic": "golf",
+   "headline": "Bryson DeChambeau pulls bankruptcy claim, released from LIV Golf",
+   "outlet": "WKZO",
+   "url": "https://wkzo.com/2026/12/29/reports-bryson-dechambeau-other-players-forgoing-liv-golf-claims/",
    "paywalled": false,
-   "summary": "The 31-year-old will be free to return to his team once his punishment is served.",
-   "importance": 6.1,
+   "summary": "By Field Level Media Dec 29 (Field Level Media) - Bryson DeChambeau officially withdrew his claim of $14.95 million against LIV Golf as part of a settlement agreement. According to court documents ​obtained by multiple outlets Tuesday, DeChambeau subor...",
+   "importance": 6.0,
    "outlets": [
-    "SABC Sport",
-    "Rugby365",
-    "RNZ",
-    "Stuff",
-    "NZ Herald"
+    "The Lufkin Daily News",
+    "The Daily News",
+    "The Daily News | Texas' Oldest Newspaper",
+    "The Straits Times",
+    "WKZO"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-25T16:04:46Z",
-   "last_seen": "2026-12-27T10:12:19Z",
+   "first_seen": "2026-12-29T20:58:40Z",
+   "last_seen": "2026-12-29T23:59:21Z",
    "ai": false
   },
   {
-   "id": "7e26a56a963d",
-   "topic": "nba",
-   "headline": "Reports: Wizards trade Anthony Davis to Warriors",
-   "outlet": "NBA.com",
-   "url": "https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors",
+   "id": "bf5aa03cafca",
+   "topic": "golf",
+   "headline": "Bryson DeChambeau reaches bankruptcy settlement with LIV Golf",
+   "outlet": "ESPN",
+   "url": "https://www.espn.com/golf/story/_/id/50910924/bryson-dechambeau-reaches-bankruptcy-settlement-liv-golf",
    "paywalled": false,
-   "summary": "The Washington Wizards are reportedly trading Anthony Davis to the Golden State Warriors for a package centered around Draymond Green.",
+   "summary": "Also reported as “Bryson DeChambeau Reaches LIV Golf Bankruptcy Settlement, Free to Join Any Tour” (RG.org) and “Report: DeChambeau Reaches Bankruptcy Settlement with LIV Golf” (KMJ Now).",
    "importance": 6.0,
    "outlets": [
-    "NBA.com",
-    "The New York Times",
-    "ESPN",
-    "Yahoo Sports"
+    "RG.org",
+    "KMJ Now",
+    "TSN",
+    "ESPN"
    ],
    "n_outlets": 4,
-   "first_seen": "2026-12-29T18:44:00Z",
-   "last_seen": "2026-12-29T21:56:15Z",
+   "first_seen": "2026-12-29T17:28:00Z",
+   "last_seen": "2026-12-29T20:00:17Z",
+   "ai": false
+  },
+  {
+   "id": "f327f1e7ada7",
+   "topic": "fertility",
+   "headline": "Karnataka Orders Surprise Checks at IVF and Surrogacy Clinics to Stop Illegal Egg Harvesting",
+   "outlet": "The Bengaluru Live",
+   "url": "https://thebengalurulive.com/karnataka-surprise-inspection-ivf-surrogacy-clinics-illegal-egg-harvesting/",
+   "paywalled": false,
+   "summary": "Karnataka health officers told to inspect all IVF, ART and surrogacy centres at once to stop illegal egg harvesting, agents and fake documents.",
+   "importance": 5.9,
+   "outlets": [
+    "Decode Civils",
+    "TechnoSports Media Group",
+    "TimelineDaily",
+    "The Hindu",
+    "Deccan Herald",
+    "The Bengaluru Live"
+   ],
+   "n_outlets": 6,
+   "first_seen": "2026-12-24T17:18:00Z",
+   "last_seen": "2026-12-27T01:30:00Z",
    "ai": false
   },
   {
@@ -860,103 +699,102 @@
    "ai": false
   },
   {
-   "id": "e47b58f738ba",
-   "topic": "golf",
-   "headline": "Reports: Bryson DeChambeau, other players forgoing LIV Golf claims",
-   "outlet": "Fresno Bee",
-   "url": "https://www.fresnobee.com/sports/golf/article318780558.html",
+   "id": "95405e7af3a8",
+   "topic": "datacentres",
+   "headline": "Fast bowlers Cummins, Hazlewood back for Australia in 3rd cricket test against New Zealand",
+   "outlet": "New Castle News",
+   "url": "https://www.ncnewsonline.com/sports/national_sports/fast-bowlers-cummins-hazlewood-back-for-australia-in-3rd-cricket-test-against-new-zealand/article_107227e5-2b20-5412-9731-4306d31fa047.html",
    "paywalled": false,
-   "summary": "",
+   "summary": "Also reported as “New Zealand takes a 146-run lead over Australia after the 1st innings of the MCG cricket test” (Madison Courier) and “Australia New Zealand Cricket” (GazetteXtra).",
    "importance": 5.5,
    "outlets": [
-    "SRN News",
-    "Fresno Bee",
-    "Kansas City Star",
-    "Macon Telegraph"
+    "GazetteXtra",
+    "Madison Courier",
+    "Dosya Haber",
+    "New Castle News"
    ],
    "n_outlets": 4,
-   "first_seen": "2026-12-29T19:22:06Z",
-   "last_seen": "2026-12-29T20:55:56Z",
+   "first_seen": "2026-12-25T01:29:27Z",
+   "last_seen": "2026-12-29T23:33:56Z",
    "ai": false
   },
   {
-   "id": "f327f1e7ada7",
+   "id": "06033ae30194",
    "topic": "fertility",
-   "headline": "Karnataka Orders Surprise Checks at IVF and Surrogacy Clinics to Stop Illegal Egg Harvesting",
-   "outlet": "The Bengaluru Live",
-   "url": "https://thebengalurulive.com/karnataka-surprise-inspection-ivf-surrogacy-clinics-illegal-egg-harvesting/",
+   "headline": "Delhi High Court Orders Preservation of IVF Records in DNA Mismatch Case",
+   "outlet": "Asianet Newsable",
+   "url": "https://newsable.asianetnews.com/india/delhi-high-court-orders-preservation-of-ivf-records-in-dna-mismatch-case-articleshow-xqylgov",
    "paywalled": false,
-   "summary": "Karnataka health officers told to inspect all IVF, ART and surrogacy centres at once to stop illegal egg harvesting, agents and fake documents.",
-   "importance": 5.5,
-   "outlets": [
-    "Decode Civils",
-    "TechnoSports Media Group",
-    "TimelineDaily",
-    "Deccan Herald",
-    "The Bengaluru Live"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-24T17:18:00Z",
-   "last_seen": "2026-12-27T01:30:00Z",
-   "ai": false
-  },
-  {
-   "id": "73c2f8795179",
-   "topic": "fertility",
-   "headline": "Delhi HC orders preservation of IVF records in DNA mismatch case | Tap to know more | Inshorts",
-   "outlet": "Inshorts",
-   "url": "https://inshorts.com/en/news/delhi-hc-orders-ivf-records-preserved-in-dna-mismatch-case-1798102663092",
-   "paywalled": false,
-   "summary": "The Delhi High Court directed preservation of all physical and electronic IVF treatment records after a couple alleged their biological samples were swapped, causing a DNA mismatch with their twins. Justice Amit Mahajan passed the order on December 23, while refusing interim relief pending responses from other parties. An FIR has been registered at Greater Kailash Police Station.",
+   "summary": "The Delhi High Court has ordered the preservation of IVF records for a couple alleging a DNA mismatch. The petitioners are challenging an authority's decision to pause proceedings against the hospital pending a separate criminal investigation.",
    "importance": 5.5,
    "outlets": [
     "ETV Bharat",
     "Hindusthan Samachar English",
     "The Indian Express",
-    "The News Mill",
-    "Inshorts"
+    "Inshorts",
+    "Asianet Newsable"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-24T08:57:43Z",
+   "first_seen": "2026-12-24T08:30:04Z",
    "last_seen": "2026-12-24T12:54:48Z",
    "ai": false
   },
   {
-   "id": "0a2d7ccf6987",
-   "topic": "all-blacks",
-   "headline": "‘Congratulations team’: All Black star announces engagement",
-   "outlet": "Stuff",
-   "url": "https://www.stuff.co.nz/sport/361075347/congratulations-team-all-black-star-announces-engagement",
-   "paywalled": false,
-   "summary": "Damian McKenzie asked his partner Georgia O’Sullivan to marry him, the couple announced on social media on Tuesday.",
-   "importance": 5.4,
-   "outlets": [
-    "1News",
-    "www.mcgoo.com.au",
-    "Stuff"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-12-29T00:48:48Z",
-   "last_seen": "2026-12-29T21:46:38Z",
-   "ai": false
-  },
-  {
-   "id": "bf5aa03cafca",
-   "topic": "golf",
-   "headline": "Bryson DeChambeau reaches bankruptcy settlement with LIV Golf",
+   "id": "370027310a04",
+   "topic": "nba",
+   "headline": "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
    "outlet": "ESPN",
-   "url": "https://www.espn.com/golf/story/_/id/50910924/bryson-dechambeau-reaches-bankruptcy-settlement-liv-golf",
+   "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
    "paywalled": false,
-   "summary": "Also reported as “Report: DeChambeau Reaches Bankruptcy Settlement with LIV Golf” (KMJ Now) and “Bryson DeChambeau Reaches LIV Golf Bankruptcy Settlement, Free to Join Any Tour” (RG.org).",
-   "importance": 5.4,
+   "summary": "Also reported as “NBA rumors: How Draymond Green is really feeling about Wizards after Warriors’ Anthony Davis trade” (Yahoo Sports) and “NBA trade grades: Davis to Warriors, Green to Wizards” (ESPN).",
+   "importance": 5.3,
    "outlets": [
-    "RG.org",
-    "KMJ Now",
+    "Yahoo Sports",
+    "NBA.com",
     "ESPN"
    ],
    "n_outlets": 3,
-   "first_seen": "2026-12-29T17:28:00Z",
-   "last_seen": "2026-12-29T20:00:17Z",
+   "first_seen": "2026-12-29T18:34:00Z",
+   "last_seen": "2026-12-29T23:17:52Z",
+   "ai": false
+  },
+  {
+   "id": "0381700226b9",
+   "topic": "nba",
+   "headline": "Victor Wembanyama, Giannis Antetokounmpo lead in first fan returns of NBA All-Star Voting 2027",
+   "outlet": "NBA.com",
+   "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+   "paywalled": false,
+   "summary": "Victor Wembanyama leads all players in total votes, while Giannis Antetokounmpo is No. 1 in the East.",
+   "importance": 5.3,
+   "outlets": [
+    "ESPN",
+    "CBS Sports",
+    "NBA.com"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-12-29T18:05:49Z",
+   "last_seen": "2026-12-29T21:46:00Z",
+   "ai": false
+  },
+  {
+   "id": "28465dd7a1ba",
+   "topic": "golf",
+   "headline": "Bryson DeChambeau Confirms First DP World Tour Start Of 2027",
+   "outlet": "Golf Monthly",
+   "url": "https://www.golfmonthly.com/news/bryson-dechambeau-confirms-first-dp-world-tour-start-of-2027",
+   "paywalled": false,
+   "summary": "The former LIV Golfer will play in January's Hero Dubai Desert Classic, which he won in 2019",
+   "importance": 5.3,
+   "outlets": [
+    "NewsBreak: Local News & Alerts",
+    "ziregolf.com",
+    "Golf Monthly",
+    "Yahoo Sports"
+   ],
+   "n_outlets": 4,
+   "first_seen": "2026-12-28T13:08:31Z",
+   "last_seen": "2026-12-29T01:55:45Z",
    "ai": false
   },
   {
@@ -1000,18 +838,37 @@
    "ai": false
   },
   {
-   "id": "5dd8279ed1ea",
-   "topic": "broncos",
-   "headline": "Denver Post photo casts doubt on Pat Bryant fumble that sank Broncos against Bills",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/sport/2026/dec/26/nfl-broncos-bills-pat-bryant-fumble-photo-controversy",
+   "id": "0a2d7ccf6987",
+   "topic": "all-blacks",
+   "headline": "‘Congratulations team’: All Black star announces engagement",
+   "outlet": "Stuff",
+   "url": "https://www.stuff.co.nz/sport/361075347/congratulations-team-all-black-star-announces-engagement",
    "paywalled": false,
-   "summary": "A photograph published by the Denver Post suggests Pat Bryant may have been down by contact before the fumble that sealed Denver’s defeat by Buffalo",
+   "summary": "Damian McKenzie asked his partner Georgia O’Sullivan to marry him, the couple announced on social media on Tuesday.",
+   "importance": 5.2,
+   "outlets": [
+    "www.mcgoo.com.au",
+    "1News",
+    "Stuff"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-12-29T00:48:48Z",
+   "last_seen": "2026-12-29T06:57:32Z",
+   "ai": false
+  },
+  {
+   "id": "4bc234e821fb",
+   "topic": "broncos",
+   "headline": "A Denver Post photo fuels new doubt over Pat Bryant fumble that sank the Broncos in loss to Bills",
+   "outlet": "AP News",
+   "url": "https://apnews.com/article/denver-broncos-buffalo-bills-bryant-fumble-d8d7d8d1ea223a172085efe5909b9f71",
+   "paywalled": false,
+   "summary": "Also reported as “NFL replay officials didn't receive clear evidence Broncos' Bryant should have been down by contact prior to game-ending fumble” (9News) and “Was Pat Bryant down? Broncos WR’s game-ending fumble, frame-by-frame.” (The Denver Post).",
    "importance": 5.2,
    "outlets": [
     "The Denver Post",
-    "The Guardian",
-    "9News"
+    "9News",
+    "AP News"
    ],
    "n_outlets": 3,
    "first_seen": "2026-12-26T07:09:41Z",
@@ -1057,82 +914,6 @@
    "ai": false
   },
   {
-   "id": "147d185afbe0",
-   "topic": "clippers",
-   "headline": "76ers rule out LeBron James (lower back) vs. Clippers",
-   "outlet": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50895374/76ers-rule-lebron-james-lower-back-vs-clippers",
-   "paywalled": false,
-   "summary": "Also reported as “NBA: LeBron James sits out 76ers-Clippers game with lower back sciatica” (Inquirer.net) and “LeBron James (back) ruled out as 76ers visit Clippers” (Reuters).",
-   "importance": 5.1,
-   "outlets": [
-    "Inquirer.net",
-    "Reuters",
-    "ESPN"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-12-27T23:01:00Z",
-   "last_seen": "2026-12-28T03:06:00Z",
-   "ai": false
-  },
-  {
-   "id": "e37bb39c5a04",
-   "topic": "bills",
-   "headline": "Bills 24-20 Broncos (Dec 25, 2026) Game Recap",
-   "outlet": "ESPN",
-   "url": "https://www.espn.com/nfl/recap?gameId=401873142",
-   "paywalled": false,
-   "summary": "Also reported as “Bills 24, Broncos 20 | Final Score, recap + highlights” (Buffalo Bills) and “NFL Week 16 Recap: Buffalo Bills 24, Denver Broncos 20” (PFF).",
-   "importance": 5.0,
-   "outlets": [
-    "PFF",
-    "ESPN",
-    "Buffalo Bills"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-12-26T01:41:31Z",
-   "last_seen": "2026-12-27T14:01:16Z",
-   "ai": false
-  },
-  {
-   "id": "703d1470c185",
-   "topic": "blackcaps",
-   "headline": "Rain halts Black Caps' pursuit of more Aussie wickets at MCG",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/26/rain-halts-black-caps-pursuit-of-more-aussie-wickets-at-mcg/",
-   "paywalled": false,
-   "summary": "Persistent rain has halted the Black Caps' momentum on Boxing Day, with an early tea called with Australia 3-81.",
-   "importance": 4.9,
-   "outlets": [
-    "The Guardian",
-    "Sport Nation",
-    "1News"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-12-26T05:01:20Z",
-   "last_seen": "2026-12-26T15:29:00Z",
-   "ai": false
-  },
-  {
-   "id": "0e73755f7652",
-   "topic": "film",
-   "headline": "Domestic Box Office Hits $10 Billion for First Time Since COVID",
-   "outlet": "Variety",
-   "url": "https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/",
-   "paywalled": false,
-   "summary": "It’s the biggest year at the box office since COVID, thanks to \"Avengers: Doomsday,\" \"The Odyssey\" and \"Spider-Man: Brand New Day\" and more.",
-   "importance": 4.9,
-   "outlets": [
-    "IndieWire",
-    "Variety",
-    "Bloomberg.com"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-12-23T00:03:00Z",
-   "last_seen": "2026-12-23T00:10:23Z",
-   "ai": false
-  },
-  {
    "id": "8fa1169d33ed",
    "topic": "datacentres",
    "headline": "Pennsylvania teacher asks residents what a proposed 3-gigawatt data center should owe them",
@@ -1171,111 +952,21 @@
    "ai": false
   },
   {
-   "id": "46510aee5530",
-   "topic": "arsenal",
-   "headline": "Carragher gives Arteta face-to-face advice on how to improve Arsenal",
-   "outlet": "The Independent",
-   "url": "https://www.independent.co.uk/sport/football/arsenal-mikel-arteta-jamie-carragher-transfer-news-b3108809.html",
-   "paywalled": false,
-   "summary": "Arsenal won the Premier League title last season but fell agonisingly short against PSG in the Champions League final, with Mikel Arteta plotting how to lift the Gunners to that next level",
-   "importance": 4.5,
-   "outlets": [
-    "SPORTbible",
-    "Newswav",
-    "The Independent"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-12-27T12:32:00Z",
-   "last_seen": "2026-12-27T14:04:04Z",
-   "ai": false
-  },
-  {
-   "id": "558c60dc526b",
+   "id": "e14afcf0892e",
    "topic": "blackcaps",
-   "headline": "Cricket: Fans to the fore, as gritty Black Caps sniff history-making win at MCG",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/sport/3379700/cricket-fans-to-the-fore-as-gritty-black-caps-sniff-history-making-win-at-mcg",
+   "headline": "Australia stumble before rain halts New Zealand momentum in Boxing Day Test",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/sport/2026/dec/26/australia-new-zealand-third-test-boxing-day-one-report",
    "paywalled": false,
-   "summary": "Analysis: All things being equal, New Zealand should continue to outplay their Australian rivals on Tuesday at the MCG, bat as long as they can for time and runs, hope for 150 runs ahead or more, then bowl at a dispirited top order sapped by the heat.",
+   "summary": "Travis Head falls short of half-century after fast start while Kyle Jamieson becomes equal-fastest Black Caps bowler to 100 wickets on day one at MCG",
    "importance": 4.5,
    "outlets": [
-    "1News",
-    "RNZ"
+    "Sport Nation",
+    "The Guardian"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-12-29T03:33:15Z",
-   "last_seen": "2026-12-29T19:39:54Z",
-   "ai": false
-  },
-  {
-   "id": "5673db06a1a8",
-   "topic": "blackcaps",
-   "headline": "The courageous Carey act that has given Australia hope to break down Black Caps",
-   "outlet": "Brisbane Times",
-   "url": "https://www.brisbanetimes.com.au/sport/cricket/the-courageous-alex-carey-act-that-has-given-australia-hope-to-break-down-black-caps-20261227-p61owx.html",
-   "paywalled": false,
-   "summary": "Hometown heroes Scott Boland and Todd Murphy breathed life into Australia’s flagging campaign with crucial late strikes, but the hosts face a brutal day in the heat to keep any hopes alive.",
-   "importance": 4.5,
-   "outlets": [
-    "Brisbane Times",
-    "SMH.com.au",
-    "The Age"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-12-27T08:10:04Z",
-   "last_seen": "2026-12-27T08:10:04Z",
-   "ai": false
-  },
-  {
-   "id": "156e505b23bd",
-   "topic": "datacentres",
-   "headline": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/world/musk-zuckerberg-altman-to-face-us-congress-ai-hearing/OJBIH55XGRDMDA4OBIN2SSMHGE/",
-   "paywalled": false,
-   "summary": "Trump ordered agencies to challenge state AI laws in December 2025.",
-   "importance": 4.5,
-   "outlets": [
-    "NZ Herald"
-   ],
-   "n_outlets": 1,
-   "first_seen": "2026-12-29T20:01:04Z",
-   "last_seen": "2026-12-29T20:01:04Z",
-   "ai": false
-  },
-  {
-   "id": "61887d902744",
-   "topic": "datacentres",
-   "headline": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/",
-   "paywalled": false,
-   "summary": "The cloud-computing firm faces two charges alleging the transfer of 576 servers containing Nvidia's advanced chips to another Singapore firm.",
-   "importance": 4.5,
-   "outlets": [
-    "1News"
-   ],
-   "n_outlets": 1,
-   "first_seen": "2026-12-29T15:23:54Z",
-   "last_seen": "2026-12-29T15:23:54Z",
-   "ai": false
-  },
-  {
-   "id": "28a87c9411b7",
-   "topic": "film",
-   "headline": "Best Documentary Films Of 2026 -- Deadline Hollywood",
-   "outlet": "Deadline",
-   "url": "https://deadline.com/lists/best-documentary-films-2026/",
-   "paywalled": false,
-   "summary": "Deadline's Matthew Carey picks his Top 10 documentary films of 2026, a list that includes You Can See Everything, NAZA and more.",
-   "importance": 4.5,
-   "outlets": [
-    "Deadline",
-    "The American Bazaar"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-12-28T17:05:59Z",
-   "last_seen": "2026-12-29T21:00:00Z",
+   "first_seen": "2026-12-26T15:29:00Z",
+   "last_seen": "2026-12-30T02:26:33Z",
    "ai": false
   },
   {
@@ -1294,6 +985,23 @@
    "n_outlets": 2,
    "first_seen": "2026-12-29T08:32:28Z",
    "last_seen": "2026-12-29T09:16:25Z",
+   "ai": false
+  },
+  {
+   "id": "61887d902744",
+   "topic": "datacentres",
+   "headline": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/",
+   "paywalled": false,
+   "summary": "The cloud-computing firm faces two charges alleging the transfer of 576 servers containing Nvidia's advanced chips to another Singapore firm.",
+   "importance": 4.4,
+   "outlets": [
+    "1News"
+   ],
+   "n_outlets": 1,
+   "first_seen": "2026-12-29T15:23:54Z",
+   "last_seen": "2026-12-29T15:23:54Z",
    "ai": false
   },
   {
@@ -1352,39 +1060,21 @@
    "ai": false
   },
   {
-   "id": "117f4c1aae27",
-   "topic": "arsenal",
-   "headline": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+   "id": "274ebb9ae83a",
+   "topic": "blackcaps",
+   "headline": "Fans fired up as Black Caps sniff history-making win at MCG",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/29/fans-fired-up-as-black-caps-sniff-history-making-win-at-mcg/",
    "paywalled": false,
-   "summary": "David Raya admitted: ‘What was good enough last year is not good enough this year’ as the Gunners dropped points at struggling Crystal Palace on Sunday",
+   "summary": "Three things stand out at the Melbourne Cricket Ground as our New Zealand heroes grind their way towards an historic cricketing series victory, Jeremy Rees reports from \"The G\".",
    "importance": 4.3,
    "outlets": [
-    "The Guardian",
-    "The Times"
+    "RNZ",
+    "1News"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-12-28T06:00:00Z",
-   "last_seen": "2026-12-28T13:00:20Z",
-   "ai": false
-  },
-  {
-   "id": "7a6a2a78e23b",
-   "topic": "clippers",
-   "headline": "Tyrese Maxey nets season-high 39 with 7 3s in 76ers' win: 'He's back to himself'",
-   "outlet": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50898632/tyrese-maxey-scores-season-high-39-points-76ers-win-vs-clippers",
-   "paywalled": false,
-   "summary": "Also reported as “Tyrese Maxey Scores Season-High 39 Points in 76ers' Clutch Win vs Clippers” (NBA.com).",
-   "importance": 4.3,
-   "outlets": [
-    "NBA.com",
-    "ESPN"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-12-28T07:22:00Z",
-   "last_seen": "2026-12-28T14:52:00Z",
+   "first_seen": "2026-12-28T23:15:30Z",
+   "last_seen": "2026-12-29T03:33:15Z",
    "ai": false
   },
   {
@@ -1406,6 +1096,60 @@
    "ai": false
   },
   {
+   "id": "117f4c1aae27",
+   "topic": "arsenal",
+   "headline": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+   "paywalled": false,
+   "summary": "David Raya admitted: ‘What was good enough last year is not good enough this year’ as the Gunners dropped points at struggling Crystal Palace on Sunday",
+   "importance": 4.2,
+   "outlets": [
+    "The Guardian",
+    "The Times"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-12-28T06:00:00Z",
+   "last_seen": "2026-12-28T13:00:20Z",
+   "ai": false
+  },
+  {
+   "id": "7a6a2a78e23b",
+   "topic": "clippers",
+   "headline": "Tyrese Maxey nets season-high 39 with 7 3s in 76ers' win: 'He's back to himself'",
+   "outlet": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50898632/tyrese-maxey-scores-season-high-39-points-76ers-win-vs-clippers",
+   "paywalled": false,
+   "summary": "Also reported as “Tyrese Maxey Scores Season-High 39 Points in 76ers' Clutch Win vs Clippers” (NBA.com).",
+   "importance": 4.2,
+   "outlets": [
+    "NBA.com",
+    "ESPN"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-12-28T07:22:00Z",
+   "last_seen": "2026-12-28T14:52:00Z",
+   "ai": false
+  },
+  {
+   "id": "147d185afbe0",
+   "topic": "clippers",
+   "headline": "76ers rule out LeBron James (lower back) vs. Clippers",
+   "outlet": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50895374/76ers-rule-lebron-james-lower-back-vs-clippers",
+   "paywalled": false,
+   "summary": "Also reported as “NBA: LeBron James sits out 76ers-Clippers game with lower back sciatica” (Inquirer.net).",
+   "importance": 4.2,
+   "outlets": [
+    "Inquirer.net",
+    "ESPN"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-12-27T23:01:00Z",
+   "last_seen": "2026-12-28T03:06:00Z",
+   "ai": false
+  },
+  {
    "id": "8730cc88ae84",
    "topic": "broncos",
    "headline": "Broncos clinch third straight playoff berth thanks to Patriots' loss to Jets",
@@ -1413,7 +1157,7 @@
    "url": "https://www.nfl.com/news/broncos-clinch-playoff-berth",
    "paywalled": false,
    "summary": "The Denver Broncos earned their third straight postseason appearance thanks to Patriots' loss to the Jets.",
-   "importance": 4.2,
+   "importance": 4.1,
    "outlets": [
     "CBS News",
     "NFL.com"
@@ -1424,6 +1168,24 @@
    "ai": false
   },
   {
+   "id": "a06895ee29a9",
+   "topic": "broncos",
+   "headline": "Bills 24-20 Broncos (Dec 25, 2026) Game Recap",
+   "outlet": "ESPN",
+   "url": "https://www.espn.com/nfl/recap?gameId=401873142",
+   "paywalled": false,
+   "summary": "Also reported as “NFL Week 16 Recap: Buffalo Bills 24, Denver Broncos 20” (PFF).",
+   "importance": 4.1,
+   "outlets": [
+    "PFF",
+    "ESPN"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-12-26T03:40:53Z",
+   "last_seen": "2026-12-27T14:01:16Z",
+   "ai": false
+  },
+  {
    "id": "cde77d97d3bc",
    "topic": "film",
    "headline": "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office",
@@ -1431,7 +1193,7 @@
    "url": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/",
    "paywalled": false,
    "summary": "Walt Disney Becomes First Studio In 2026 To Cross $6 Billion WW",
-   "importance": 4.2,
+   "importance": 4.1,
    "outlets": [
     "The Hollywood Reporter",
     "Deadline"
@@ -1442,39 +1204,39 @@
    "ai": false
   },
   {
-   "id": "506075caffb8",
-   "topic": "clippers",
-   "headline": "Grizzlies remain comfortable on road, cruise past Clippers 122-100",
-   "outlet": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50889647",
+   "id": "632d6e9d5ef4",
+   "topic": "film",
+   "headline": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
+   "outlet": "Variety",
+   "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/",
    "paywalled": false,
-   "summary": "",
+   "summary": "Disney's Marvel sequel \"Avengers: Doomsday\" dominated at the box office over the Christmas stretch with $118 million.",
    "importance": 4.1,
    "outlets": [
-    "ESPN",
-    "Bozeman Daily Chronicle"
+    "Variety",
+    "Boxoffice Pro"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-12-27T06:12:51Z",
-   "last_seen": "2026-12-27T06:13:00Z",
+   "first_seen": "2026-12-23T19:15:17Z",
+   "last_seen": "2026-12-27T16:26:00Z",
    "ai": false
   },
   {
-   "id": "5c4c195bcf3b",
-   "topic": "clippers",
-   "headline": "Memphis Grizzlies vs LA Clippers Dec 26, 2026 NBA Blueprint",
-   "outlet": "NBA.com",
-   "url": "https://www.nba.com/game/mem-vs-lac-0022600445/blueprint",
+   "id": "0f2f77be85e7",
+   "topic": "all-blacks",
+   "headline": "Former All Black Akira Ioane learns punishment for Japanese brawl",
+   "outlet": "NZ Herald",
+   "url": "https://www.nzherald.co.nz/sport/rugby/all-blacks/akira-ioane-former-all-black-learns-punishment-for-japanese-brawl-video-avoids-contract-termination/I3LCAX4ULRBWHP4LDKCFJF3CTE/",
    "paywalled": false,
-   "summary": "Memphis Grizzlies vs LA Clippers Dec 26, 2026 game NBA Blueprint",
-   "importance": 4.1,
+   "summary": "The 31-year-old will be free to return to his team once his punishment is served.",
+   "importance": 4.0,
    "outlets": [
-    "NBA.com",
-    "USA Today"
+    "Stuff",
+    "NZ Herald"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-12-27T03:56:22Z",
-   "last_seen": "2026-12-27T06:09:58Z",
+   "first_seen": "2026-12-25T16:04:46Z",
+   "last_seen": "2026-12-25T18:01:43Z",
    "ai": false
   },
   {
@@ -1496,6 +1258,42 @@
    "ai": false
   },
   {
+   "id": "506075caffb8",
+   "topic": "clippers",
+   "headline": "Grizzlies remain comfortable on road, cruise past Clippers 122-100",
+   "outlet": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50889647",
+   "paywalled": false,
+   "summary": "",
+   "importance": 4.0,
+   "outlets": [
+    "ESPN",
+    "Bozeman Daily Chronicle"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-12-27T06:12:51Z",
+   "last_seen": "2026-12-27T06:13:00Z",
+   "ai": false
+  },
+  {
+   "id": "b9d96ff61266",
+   "topic": "clippers",
+   "headline": "Golden State Warriors vs LA Clippers Dec 23, 2026 Game Details",
+   "outlet": "NBA.com",
+   "url": "https://www.nba.com/warriors/game/0022600437-warriors-vs-clippers-inglewood-ca-12-23-2026/box-score",
+   "paywalled": false,
+   "summary": "Golden State Warriors vs LA Clippers game details for Dec 23, 2026, including tickets, event info, live scores, stats, highlights and recap.",
+   "importance": 4.0,
+   "outlets": [
+    "NBA.com",
+    "Action Network"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-12-23T08:00:00Z",
+   "last_seen": "2026-12-25T11:11:13Z",
+   "ai": false
+  },
+  {
    "id": "95f8699a4770",
    "topic": "clippers",
    "headline": "Clippers 114-109 Warriors (Dec 23, 2026) Game Recap",
@@ -1511,6 +1309,24 @@
    "n_outlets": 2,
    "first_seen": "2026-12-24T06:17:35Z",
    "last_seen": "2026-12-24T07:39:52Z",
+   "ai": false
+  },
+  {
+   "id": "703d1470c185",
+   "topic": "blackcaps",
+   "headline": "Rain halts Black Caps' pursuit of more Aussie wickets at MCG",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/26/rain-halts-black-caps-pursuit-of-more-aussie-wickets-at-mcg/",
+   "paywalled": false,
+   "summary": "Persistent rain has halted the Black Caps' momentum on Boxing Day, with an early tea called with Australia 3-81.",
+   "importance": 4.0,
+   "outlets": [
+    "Sport Nation",
+    "1News"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-12-26T05:01:20Z",
+   "last_seen": "2026-12-26T12:52:28Z",
    "ai": false
   },
   {
