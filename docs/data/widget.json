@@ -1,45 +1,37 @@
 {
- "generated_at": "2026-12-31T03:06:27Z",
+ "generated_at": "2026-12-31T21:52:58Z",
  "items": [
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Firefighters brace for shifting winds at West Melton",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/emergencies_local/3388441/firefighters-brace-for-shifting-winds-at-west-melton",
+   "headline": "Homicide probe: Man dies, woman injured in Ōpōtiki",
+   "outlet": "NZ Herald",
+   "url": "https://www.nzherald.co.nz/nz/opotiki-homicide-investigation-after-man-dies-and-woman-is-injured/TAHUCEQEGJHP7LRUJFMMKA3E7U/",
    "importance": 7.7
   },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+   "headline": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains",
+   "outlet": "AP News",
+   "url": "https://apnews.com/article/california-storm-blizzard-b3f3794cac154266e826daae489be130",
    "importance": 7.7
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-   "outlet": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-   "importance": 7.6
+   "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/",
+   "importance": 7.7
   },
   {
    "group": "Data Centres",
    "topic": "Data Centres",
-   "headline": "Goodman-Digital Realty venture disappointed as NextDC rejects board, asset deal",
-   "outlet": "Reuters",
-   "url": "https://www.reuters.com/legal/transactional/goodman-digital-realty-venture-disappointed-by-nextdc-response-board-asset-2026-12-30/",
-   "importance": 6.4
-  },
-  {
-   "group": "Film",
-   "topic": "Film",
-   "headline": "'Possible Love' wins best int'l film at Capri festival",
-   "outlet": "The Korea Times",
-   "url": "https://www.koreatimes.co.kr/amp/entertainment/films/20261229/possible-love-wins-best-intl-film-at-capri-festival",
-   "importance": 6.0
+   "headline": "Hyperscale Data Customer Adds B300 Servers in Michigan",
+   "outlet": "StockTitan",
+   "url": "https://www.stocktitan.net/news/GPUS/hyperscale-data-s-alliance-cloud-services-announces-existing-4enf3yhy80cw.html",
+   "importance": 6.3
   }
  ]
 }
