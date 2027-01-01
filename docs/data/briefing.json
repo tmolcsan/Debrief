@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:52:58Z",
+ "generated_at": "2027-01-01T03:16:53Z",
  "ai": {
   "provider": "auto",
   "calls": 0,
@@ -154,193 +154,45 @@
  ],
  "stories": [
   {
-   "id": "ad8dc1e21b6e",
+   "id": "46e115c82436",
    "topic": "nz",
-   "headline": "Two people die in hospital after separate Boxing Day crashes",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/emergencies_local/3387215/two-people-die-in-hospital-after-separate-boxing-day-crashes",
+   "headline": "'Devastating': Annual road deaths increase for first time since 2022",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2027/01/01/devastating-annual-road-deaths-increase-for-first-time-since-2022/",
    "paywalled": false,
-   "summary": "Two people have died in hospital after separate crashes on Boxing Day",
-   "importance": 7.9,
+   "summary": "Provisional road toll figures show 311 people lost their lives in 2026, an increase of 40 from 2025.",
+   "importance": 7.7,
    "outlets": [
-    "NZ Herald",
-    "The Post NZ",
     "1News",
     "RNZ",
+    "NZ Herald",
     "Stuff",
-    "ODT"
+    "Scoop - New Zealand News"
    ],
-   "n_outlets": 6,
-   "first_seen": "2026-12-30T18:36:28Z",
-   "last_seen": "2026-12-30T19:16:24Z",
+   "n_outlets": 5,
+   "first_seen": "2027-01-01T00:37:24Z",
+   "last_seen": "2027-01-01T00:37:24Z",
    "ai": false
   },
   {
-   "id": "aa9a709c3e09",
+   "id": "23a469c59188",
    "topic": "nz",
-   "headline": "Homicide probe: Man dies, woman injured in Ōpōtiki",
+   "headline": "Ready to swelter or shelter this NY? Some face 33C heat, others a drenching",
    "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/nz/opotiki-homicide-investigation-after-man-dies-and-woman-is-injured/TAHUCEQEGJHP7LRUJFMMKA3E7U/",
+   "url": "https://www.nzherald.co.nz/nz/east-coast-to-reach-32c-and-above-as-other-regions-brace-for-heavy-rain/PASDOZAUUNFMPESGE2W5GREZJU/",
    "paywalled": false,
-   "summary": "Police want witnesses and anyone with CCTV or dashcam footage to call 105.",
+   "summary": "Seven orange warnings are out for the South Island and central North Island.",
    "importance": 7.7,
    "outlets": [
     "NZ Herald",
     "Stuff",
     "RNZ",
-    "1News",
-    "ODT"
+    "The Press",
+    "The Post NZ"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-31T18:59:00Z",
-   "last_seen": "2026-12-31T18:59:00Z",
-   "ai": false
-  },
-  {
-   "id": "745ec2ed4e54",
-   "topic": "us-politics",
-   "headline": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains",
-   "outlet": "AP News",
-   "url": "https://apnews.com/article/california-storm-blizzard-b3f3794cac154266e826daae489be130",
-   "paywalled": false,
-   "summary": "Also reported as “Live updates: Powerful storm brings flood risk to LA on New Year's Eve” (NBC Los Angeles) and “Tornadoes, flooding, mudslides, wind: Why forecasters are so alarmed by this L.A. storm” (Los Angeles Times).",
-   "importance": 7.7,
-   "outlets": [
-    "AP News",
-    "KTLA",
-    "Los Angeles Times",
-    "The Guardian",
-    "NBC Los Angeles"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-31T21:22:00Z",
-   "last_seen": "2026-12-31T21:22:00Z",
-   "ai": false
-  },
-  {
-   "id": "d5fd85864e19",
-   "topic": "us-politics",
-   "headline": "Virginia becomes 5th state this month to declare emergency due to escalating cyberattacks",
-   "outlet": "CBS News",
-   "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
-   "paywalled": false,
-   "summary": "Also reported as “Virginia declares state of emergency, deploys National Guard over cyberattacks” (The Washington Post) and “Virginia governor declares state of emergency over ‘escalating cyber threats’” (NBC News).",
-   "importance": 7.7,
-   "outlets": [
-    "CBS News",
-    "Axios",
-    "The Hill",
-    "The Washington Post",
-    "NBC News"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-31T20:55:24Z",
-   "last_seen": "2026-12-31T20:55:24Z",
-   "ai": false
-  },
-  {
-   "id": "82c6618e8019",
-   "topic": "us-politics",
-   "headline": "Four of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve planning meeting",
-   "outlet": "NBC News",
-   "url": "https://www.nbcnews.com/politics/trump-administration/national-capital-planning-commission-east-potomac-park-golf-course-rcna617050",
-   "paywalled": false,
-   "summary": "The National Capital Planning Commission meeting comes days before the new Congress begins and the political balance of the panel changes.",
-   "importance": 7.7,
-   "outlets": [
-    "NBC News",
-    "The Guardian",
-    "CNN",
-    "The New York Times",
-    "The Hill"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-31T18:41:23Z",
-   "last_seen": "2026-12-31T18:41:23Z",
-   "ai": false
-  },
-  {
-   "id": "a9ccf3dd3a2c",
-   "topic": "us-politics",
-   "headline": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
-   "outlet": "AP News",
-   "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
-   "paywalled": false,
-   "summary": "Also reported as “The U.S. Has Banned Chinese Cars. Here Are Five Things to Know.” (WSJ) and “Trump signs 15-year ban on Chinese autos” (Fast Company).",
-   "importance": 7.7,
-   "outlets": [
-    "AP News",
-    "CNN",
-    "Fast Company",
-    "WSJ",
-    "Bloomberg"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-31T17:28:00Z",
-   "last_seen": "2026-12-31T17:28:00Z",
-   "ai": false
-  },
-  {
-   "id": "9f11c2deede8",
-   "topic": "us-politics",
-   "headline": "Louisiana man found dead in canal after alligator attack caught on security camera video",
-   "outlet": "CBS News",
-   "url": "https://www.cbsnews.com/news/louisiana-alligator-attack-camera-derrick-randle-cause-of-death/",
-   "paywalled": false,
-   "summary": "Also reported as “Sheriff reveals cause of death for LaPlace man killed in suspected alligator attack” (NOLA.com) and “Missing man found dead a week after video showed ‘violent’ attack by possibly 11-foot-long alligator” (New York Post).",
-   "importance": 7.7,
-   "outlets": [
-    "CBS News",
-    "WDSU",
-    "NOLA.com",
-    "ABC7 WWSB",
-    "New York Post"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-31T16:28:56Z",
-   "last_seen": "2026-12-31T16:28:56Z",
-   "ai": false
-  },
-  {
-   "id": "4764d158f29f",
-   "topic": "tech",
-   "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-   "outlet": "Reuters",
-   "url": "https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/",
-   "paywalled": false,
-   "summary": "Also reported as “Millions of iPhones may be vulnerable to hackers, experts say. Here's how to protect your device.” (CBS News) and “Hackers race to develop Apple iPhone exploit that could affect millions of devices: report (AAPL)” (Seeking Alpha).",
-   "importance": 7.7,
-   "outlets": [
-    "Reuters",
-    "iVerify",
-    "CBS News",
-    "Seeking Alpha",
-    "MacRumors"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-31T17:44:15Z",
-   "last_seen": "2026-12-31T17:44:15Z",
-   "ai": false
-  },
-  {
-   "id": "21a77bdf6173",
-   "topic": "nz",
-   "headline": "'Really disappointing': People caught having BBQs inside West Melton fire cordon",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/nz/west-melton-fire-christchurch-state-of-emergency-extended-for-seven-days/EK2YND6RNRC7TJ4WCIL6FH5R2U/",
-   "paywalled": false,
-   "summary": "Meanwhile, Christchurch has just canned its official NYE fireworks display tonight.",
-   "importance": 7.6,
-   "outlets": [
-    "NZ Herald",
-    "ODT",
-    "Wanaka App",
-    "OurAuckland",
-    "Chris Lynch Media"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-31T08:57:04Z",
-   "last_seen": "2026-12-31T08:57:04Z",
+   "first_seen": "2026-12-31T23:57:02Z",
+   "last_seen": "2026-12-31T23:57:02Z",
    "ai": false
   },
   {
@@ -351,58 +203,101 @@
    "url": "https://www.rnz.co.nz/news/emergencies_local/3388441/strike-teams-on-standby-as-fire-crews-tackle-west-melton-hotspots",
    "paywalled": false,
    "summary": "Firefighters say they are making steady progress at the site of the West Melton fire, with strike teams, heavy machinery and aircraft on standby in case of flare-ups.",
-   "importance": 7.6,
+   "importance": 7.7,
    "outlets": [
-    "RNZ",
-    "ODT",
     "Stuff",
-    "The Press",
-    "NZ Herald"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-31T01:19:18Z",
-   "last_seen": "2026-12-31T03:52:53Z",
-   "ai": false
-  },
-  {
-   "id": "9c22d008a090",
-   "topic": "nz",
-   "headline": "Wellington sticking to New Year's Eve fireworks plan despite forecast winds",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/weather/3389489/wellington-sticking-to-new-year-s-eve-fireworks-plan-despite-forecast-winds",
-   "paywalled": false,
-   "summary": "The event producer for Wellington City Council's New Year's Eve fireworks display and celebrations says it will keep with plans to procede until \"the bitter end\" despite strong winds forecast for the evening.",
-   "importance": 7.5,
-   "outlets": [
     "RNZ",
     "NZ Herald",
-    "Stuff",
-    "1News",
-    "WeatherWatch"
+    "ODT",
+    "The Press"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-31T02:03:23Z",
-   "last_seen": "2026-12-31T02:03:23Z",
+   "first_seen": "2026-12-31T03:52:53Z",
+   "last_seen": "2026-12-31T23:12:59Z",
    "ai": false
   },
   {
-   "id": "6bd48f81c631",
-   "topic": "us-politics",
-   "headline": "Oil surges 7% as Trump weighs resuming Iran strikes",
-   "outlet": "Reuters",
-   "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+   "id": "0fcefc67751d",
+   "topic": "nz",
+   "headline": "Fireworks on the beach threatened Marlborough Sounds campground",
+   "outlet": "Stuff",
+   "url": "https://www.stuff.co.nz/nz-news/361076068/fireworks-beach-threatened-marlborough-sounds-campground",
    "paywalled": false,
-   "summary": "Also reported as “Oil Prices Jump As Trump Says He Hasn’t Made Decision On Further Strikes In Iran” (Forbes) and “Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes” (WSJ).",
-   "importance": 7.2,
+   "summary": "People letting off fireworks at a Marlborough Sounds beach caused a fire that led to campers reportedly evacuating from a nearby campground in the early hours of New Year’s Day.",
+   "importance": 7.7,
    "outlets": [
-    "Reuters",
-    "WSJ",
-    "Forbes",
-    "The New York Times"
+    "Stuff",
+    "OurAuckland",
+    "ODT",
+    "Wanaka App",
+    "The Press"
    ],
-   "n_outlets": 4,
-   "first_seen": "2026-12-31T20:03:15Z",
-   "last_seen": "2026-12-31T20:03:15Z",
+   "n_outlets": 5,
+   "first_seen": "2026-12-31T22:46:33Z",
+   "last_seen": "2026-12-31T22:46:33Z",
+   "ai": false
+  },
+  {
+   "id": "a7bbd14b5178",
+   "topic": "us-politics",
+   "headline": "Rains hit California as a major atmospheric river storm soaks New Year’s Eve",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/weather/storms/rains-hit-california-major-atmospheric-river-storm-new-years-rcna617158",
+   "paywalled": false,
+   "summary": "The forecast of rain and winds caused the Rose Parade, a New Year’s Day tradition in Pasadena, to be postponed.",
+   "importance": 7.7,
+   "outlets": [
+    "NBC News",
+    "Los Angeles Times",
+    "NBC Los Angeles",
+    "The Guardian",
+    "The Weather Channel"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2027-01-01T01:46:00Z",
+   "last_seen": "2027-01-01T01:46:00Z",
+   "ai": false
+  },
+  {
+   "id": "b6db829f3560",
+   "topic": "us-politics",
+   "headline": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
+   "outlet": "AP News",
+   "url": "https://apnews.com/article/trump-united-nations-ambassador-lee-zeldin-epa-e0c31c957591173a85a9a415cc708626",
+   "paywalled": false,
+   "summary": "Also reported as “Lee Zeldin appointed acting US ambassador to the crisis-stricken UN” (Reuters) and “Trump chooses a replacement for Mike Waltz as he exits US ambassador to UN role” (Yahoo).",
+   "importance": 7.7,
+   "outlets": [
+    "AP News",
+    "The New York Times",
+    "Reuters",
+    "Yahoo",
+    "Axios"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-31T23:43:00Z",
+   "last_seen": "2026-12-31T23:43:00Z",
+   "ai": false
+  },
+  {
+   "id": "0b6f4bb1bcbe",
+   "topic": "us-politics",
+   "headline": "Roberts seeks ‘respect’ for courts from Trump, Congress in annual message",
+   "outlet": "Politico",
+   "url": "https://www.politico.com/news/2026/12/31/john-roberts-supreme-court-annual-message-2026-01231917",
+   "paywalled": false,
+   "summary": "Also reported as “On New Year’s Eve, Chief Justice John Roberts praises a president who held his tongue” (CNN) and “Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court” (The New York Times).",
+   "importance": 7.7,
+   "outlets": [
+    "Politico",
+    "The New York Times",
+    "CNN",
+    "SCOTUSblog",
+    "NBC News"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-31T23:00:00Z",
+   "last_seen": "2026-12-31T23:00:00Z",
    "ai": false
   },
   {
@@ -412,58 +307,230 @@
    "outlet": "Reuters",
    "url": "https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/",
    "paywalled": false,
-   "summary": "Also reported as “Before Cuba attack, CIA believed Cuban drones were not capable of hitting U.S. mainland, source says” (MS NOW) and “Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes” (CNN).",
-   "importance": 7.2,
+   "summary": "Also reported as “Trump administration's intel reportedly casts doubt on Cuban weapons threat as Havana braces for further U.S. attacks — latest updates” (Yahoo) and “Cuba’s Military Suffers From Fuel Shortages and Old Equipment” (The New York Times).",
+   "importance": 7.7,
    "outlets": [
     "Reuters",
-    "CNN",
-    "The Times of Israel",
-    "MS NOW"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-12-31T19:19:55Z",
-   "last_seen": "2026-12-31T19:19:55Z",
-   "ai": false
-  },
-  {
-   "id": "a07d63b02ac5",
-   "topic": "us-politics",
-   "headline": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
-   "outlet": "Axios",
-   "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
-   "paywalled": false,
-   "summary": "Also reported as “Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes” (The New York Times) and “Trump meets with national security team to weigh fresh strikes on Iran” (Axios).",
-   "importance": 7.2,
-   "outlets": [
-    "Axios",
-    "CNN",
-    "Al Jazeera",
-    "The New York Times"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-12-31T18:06:07Z",
-   "last_seen": "2026-12-31T18:06:07Z",
-   "ai": false
-  },
-  {
-   "id": "d18808c56b1e",
-   "topic": "nz",
-   "headline": "Roadside collection: Stolen vehicle suspect found hiding in rubbish bin",
-   "outlet": "1News",
-   "url": "https://www.1news.co.nz/2026/12/31/roadside-collection-stolen-vehicle-suspect-found-hiding-in-rubbish-bin/",
-   "paywalled": false,
-   "summary": "Vehcile was tracked by a Police helicopter after being involved multiple crashes along the Mount Wellington Highway in Auckland.",
-   "importance": 7.1,
-   "outlets": [
-    "1News",
-    "NZ Herald",
-    "RNZ",
-    "Stuff",
-    "ODT"
+    "Yahoo",
+    "ABC News - Breaking News, Latest News and Videos",
+    "The New York Times",
+    "CNN"
    ],
    "n_outlets": 5,
-   "first_seen": "2026-12-31T20:15:52Z",
-   "last_seen": "2026-12-31T20:15:52Z",
+   "first_seen": "2026-12-31T22:09:32Z",
+   "last_seen": "2026-12-31T22:09:32Z",
+   "ai": false
+  },
+  {
+   "id": "a4a9cd98cbaa",
+   "topic": "us-politics",
+   "headline": "These 5 states have declared emergencies over AI-driven cyberattacks",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/policy/technology/6310606-ai-states-of-emergency-cyberattacks-virginia-wyoming-kansas/",
+   "paywalled": false,
+   "summary": "Also reported as “Virginia governor declares state of emergency over ‘escalating cyber threats’” (NBC News) and “Virginia declares state of emergency, deploys National Guard over cyberattacks” (The Washington Post).",
+   "importance": 7.6,
+   "outlets": [
+    "The Hill",
+    "CBS News",
+    "The Washington Post",
+    "NBC News",
+    "WRIC ABC 8News"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-31T20:49:00Z",
+   "last_seen": "2026-12-31T20:49:00Z",
+   "ai": false
+  },
+  {
+   "id": "a018a2cd18c3",
+   "topic": "nz",
+   "headline": "Head-on crash victim, quad bike rider die after Boxing Day crashes",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/31/head-on-crash-victim-quad-bike-rider-die-after-boxing-day-crashes/",
+   "paywalled": false,
+   "summary": "A man died three days after a head-on crash in Orari, South Canterbury, and a quad bike rider died after a rollover at Riversdale Beach in Wairarapa, police announced today.",
+   "importance": 7.3,
+   "outlets": [
+    "NZ Herald",
+    "The Post NZ",
+    "1News",
+    "RNZ",
+    "ODT",
+    "The Press"
+   ],
+   "n_outlets": 6,
+   "first_seen": "2026-12-30T19:05:38Z",
+   "last_seen": "2026-12-30T19:16:24Z",
+   "ai": false
+  },
+  {
+   "id": "7910dc94e8b6",
+   "topic": "us-politics",
+   "headline": "California Supreme Court blocks Newsom's bid to commute hundreds of death sentences",
+   "outlet": "cbs8.com",
+   "url": "https://www.cbs8.com/article/news/politics/california-supreme-court-blocks-newsoms-commute-hundreds-death-sentences/509-ab0cf8f5-3010-43bc-a447-9bd42443da3f",
+   "paywalled": false,
+   "summary": "Also reported as “California Supreme Court Rejects Newsom’s Request to Clear Death Row” (The New York Times) and “Timeline: Gov. Newsom’s push for death row commutations” (KCRA).",
+   "importance": 7.3,
+   "outlets": [
+    "Los Angeles Times",
+    "KCRA",
+    "The New York Times",
+    "CNN",
+    "FOX40",
+    "NBC News",
+    "cbs8.com"
+   ],
+   "n_outlets": 7,
+   "first_seen": "2027-01-01T02:21:00Z",
+   "last_seen": "2027-01-01T03:07:00Z",
+   "ai": false
+  },
+  {
+   "id": "2006597e013a",
+   "topic": "nz",
+   "headline": "Homicide inquiry launched after teen dies in Wellington CBD",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/regional/3396921/homicide-inquiry-launched-after-teen-dies-in-wellington-cbd",
+   "paywalled": false,
+   "summary": "Police are hoping to find witnesses to a death in central Wellington overnight.",
+   "importance": 7.2,
+   "outlets": [
+    "RNZ",
+    "Stuff",
+    "NZ Herald",
+    "1News"
+   ],
+   "n_outlets": 4,
+   "first_seen": "2026-12-31T21:48:17Z",
+   "last_seen": "2026-12-31T21:48:17Z",
+   "ai": false
+  },
+  {
+   "id": "d802e153d0ec",
+   "topic": "us-politics",
+   "headline": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+   "outlet": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+   "paywalled": true,
+   "summary": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
+   "importance": 7.2,
+   "outlets": [
+    "The New York Times",
+    "CNN",
+    "NBC News",
+    "NPR",
+    "CNBC"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2027-01-01T02:39:53Z",
+   "last_seen": "2027-01-01T02:39:53Z",
+   "ai": false
+  },
+  {
+   "id": "41737b1d9520",
+   "topic": "us-politics",
+   "headline": "Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes",
+   "outlet": "WSJ",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026",
+   "paywalled": true,
+   "summary": "Also reported as “Trump Says Nothing Imminent on Iran Amid Worries of New Strikes” (Bloomberg.com) and “Trump warns that Iran is ‘misbehaving’ as he mulls renewed military action” (CNN).",
+   "importance": 7.2,
+   "outlets": [
+    "WSJ",
+    "CNN",
+    "Bloomberg.com",
+    "Al Jazeera",
+    "CNBC"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2027-01-01T01:00:00Z",
+   "last_seen": "2027-01-01T01:00:00Z",
+   "ai": false
+  },
+  {
+   "id": "469d42780238",
+   "topic": "tech",
+   "headline": "Millions of iPhones may be vulnerable to hackers, experts say. Here's how to protect your device.",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/iphone-vulnerable-hackers-update-ios-27/",
+   "paywalled": false,
+   "summary": "Also reported as “Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say” (Reuters) and “Why You Should Update Your iPhone Software Before the New Year” (MacRumors).",
+   "importance": 7.1,
+   "outlets": [
+    "CBS News",
+    "iVerify",
+    "Reuters",
+    "MacRumors",
+    "Seeking Alpha"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-31T21:30:00Z",
+   "last_seen": "2026-12-31T21:30:00Z",
+   "ai": false
+  },
+  {
+   "id": "137e7fada038",
+   "topic": "tech",
+   "headline": "The Best Video Game Moments Of 2026",
+   "outlet": "Kotaku",
+   "url": "https://kotaku.com/the-best-video-game-moments-of-2026-2001014918",
+   "paywalled": false,
+   "summary": "Also reported as “In the Hot Seat: What 15 games industry leaders taught us in 2026” (PocketGamer.biz) and “Jason Fanelli's Top 8 Gaming Moments of 2026” (Giant Bomb).",
+   "importance": 7.1,
+   "outlets": [
+    "Kotaku",
+    "The Guardian",
+    "Giant Bomb",
+    "PocketGamer.biz",
+    "PlayFront"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-31T16:00:39Z",
+   "last_seen": "2026-12-31T16:00:39Z",
+   "ai": false
+  },
+  {
+   "id": "74ad71e5fbc1",
+   "topic": "tech",
+   "headline": "The Oliver Mackenzie Collection 2026: Top 5 Games of the Year",
+   "outlet": "Digital Foundry",
+   "url": "https://www.digitalfoundry.net/features/the-oliver-mackenzie-collection-2026-top-5-games-of-the-year",
+   "paywalled": false,
+   "summary": "Highlights from a watershed year.",
+   "importance": 7.1,
+   "outlets": [
+    "Digital Foundry",
+    "The New York Times",
+    "PC Gamer",
+    "Kotaku",
+    "MMORPG.com"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-31T15:00:00Z",
+   "last_seen": "2026-12-31T15:00:00Z",
+   "ai": false
+  },
+  {
+   "id": "9add6b489012",
+   "topic": "tech",
+   "headline": "Fate/Extra Record Game Unveils Opening Sequence, Theme Song",
+   "outlet": "Anime News Network",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-31/fate-extra-record-game-unveils-opening-sequence-theme-song/.245359",
+   "paywalled": false,
+   "summary": "1st of 3 Fate/EXTRA Record: Kishinami Hakuno wa Wakarsetai anime shorts also streamed",
+   "importance": 7.1,
+   "outlets": [
+    "Anime News Network",
+    "Crunchyroll",
+    "dLcompare",
+    "Sortir à Paris",
+    "Nintendo Everything"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-31T14:45:36Z",
+   "last_seen": "2026-12-31T14:45:36Z",
    "ai": false
   },
   {
@@ -477,10 +544,10 @@
    "importance": 7.1,
    "outlets": [
     "Wccftech",
-    "Business Insider",
     "80 Level",
-    "Forbes",
-    "Mezha"
+    "Business Insider",
+    "Inven Global",
+    "Forbes"
    ],
    "n_outlets": 5,
    "first_seen": "2026-12-31T13:30:00Z",
@@ -509,48 +576,6 @@
    "ai": false
   },
   {
-   "id": "2f3dbed12eec",
-   "topic": "tech",
-   "headline": "The Best Gadgets of December 2026",
-   "outlet": "Gizmodo",
-   "url": "https://gizmodo.com/best-gadgets-december-2026-2000858234",
-   "paywalled": false,
-   "summary": "Also reported as “iPhone Duo To Ray-Ban Meta: 5 Key Tech Trends Of 2026 — And What’s Next” (Forbes) and “MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor” (The Guardian).",
-   "importance": 7.1,
-   "outlets": [
-    "Gizmodo",
-    "Esquire",
-    "The Guardian",
-    "Forbes",
-    "Core77"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-31T11:00:55Z",
-   "last_seen": "2026-12-31T11:00:55Z",
-   "ai": false
-  },
-  {
-   "id": "5082d5d4e750",
-   "topic": "nz",
-   "headline": "Police charge woman over fatal Swannanoa crash",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/emergencies_local/3389914/police-charge-woman-over-fatal-swannanoa-crash",
-   "paywalled": false,
-   "summary": "Police have charged a 60-year-old Waimakariri woman over the crash that killed Kathleen Anne Watkins in Swannanoa last month.",
-   "importance": 7.0,
-   "outlets": [
-    "RNZ",
-    "Stuff",
-    "NZ Herald",
-    "ODT",
-    "The Press"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-31T03:26:04Z",
-   "last_seen": "2026-12-31T03:26:04Z",
-   "ai": false
-  },
-  {
    "id": "3929af651c4f",
    "topic": "tech",
    "headline": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
@@ -561,118 +586,14 @@
    "importance": 7.0,
    "outlets": [
     "MacRumors",
-    "CNET",
     "AppleInsider",
     "Forbes",
-    "PhoneArena"
+    "GSMArena.com",
+    "CNET"
    ],
    "n_outlets": 5,
    "first_seen": "2026-12-30T21:43:59Z",
    "last_seen": "2026-12-30T21:43:59Z",
-   "ai": false
-  },
-  {
-   "id": "36d67e10e3e4",
-   "topic": "tech",
-   "headline": "Sony can now use PlayStation players' personal data to train AI. Here's what you can do about it",
-   "outlet": "Eurogamer.net",
-   "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
-   "paywalled": false,
-   "summary": "Sony's updated PlayStation privacy policy lets it use your personal data to develop and train AI, with no dedicated opt-out. Here's what it means for you.",
-   "importance": 7.0,
-   "outlets": [
-    "Eurogamer.net",
-    "Inven Global",
-    "USA Today",
-    "The Verge",
-    "PC Gamer"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-30T16:14:20Z",
-   "last_seen": "2026-12-30T16:14:20Z",
-   "ai": false
-  },
-  {
-   "id": "9017e12419aa",
-   "topic": "tech",
-   "headline": "Zenless Zone Zero version 3.5 update ‘In Our Times’ launches January 13, 2027",
-   "outlet": "Gematsu",
-   "url": "https://www.gematsu.com/2026/12/zenless-zone-zero-version-3-5-update-in-our-times-launches-january-13-2027",
-   "paywalled": false,
-   "summary": "The version 3.5 update for Zenless Zone Zero, dubbed “In Our Times,” will launch on January 13, 2027, developer miHoYo announced.",
-   "importance": 7.0,
-   "outlets": [
-    "Gematsu",
-    "Siliconera",
-    "Push Square",
-    "Beebom",
-    "게임메카"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-30T14:41:55Z",
-   "last_seen": "2026-12-30T14:41:55Z",
-   "ai": false
-  },
-  {
-   "id": "72875a032195",
-   "topic": "tech",
-   "headline": "The 2026 Garage Grown Gear of the Year",
-   "outlet": "BIKEPACKING.com",
-   "url": "https://bikepacking.com/news/2026-garage-grown-gear-of-the-year/",
-   "paywalled": false,
-   "summary": "Garage Grown Gear has released their standout gear for 2026, and it's filled with interesting picks that could prove useful for bikepackers...",
-   "importance": 7.0,
-   "outlets": [
-    "BIKEPACKING.com",
-    "Popular Science",
-    "GearJunkie",
-    "Backpacker Magazine",
-    "PetaPixel"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-30T14:05:52Z",
-   "last_seen": "2026-12-30T14:05:52Z",
-   "ai": false
-  },
-  {
-   "id": "75876069b7ca",
-   "topic": "nz",
-   "headline": "Boil water notice lifted in Ōamaru",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/regions_otago/3391016/boil-water-notice-lifted-in-oamaru",
-   "paywalled": false,
-   "summary": "Thousands of residents in Ōamaru can start 2027 without concerns about their tap water, following the lifting of a nearly week-long boil water notice.",
-   "importance": 6.5,
-   "outlets": [
-    "Stuff",
-    "RNZ",
-    "ODT",
-    "NZ Herald"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-12-31T06:29:59Z",
-   "last_seen": "2026-12-31T06:42:41Z",
-   "ai": false
-  },
-  {
-   "id": "e8be30bd8990",
-   "topic": "nba",
-   "headline": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
-   "outlet": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-   "paywalled": false,
-   "summary": "An Anthony Davis deal seems like a matter of when, not if. We have every angle covered, including five blockbusters the Wizards could consider.",
-   "importance": 6.3,
-   "outlets": [
-    "NBA.com",
-    "The New York Times",
-    "Yahoo Sports",
-    "USA Today",
-    "ESPN"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-28T12:30:00Z",
-   "last_seen": "2026-12-30T23:56:28Z",
    "ai": false
   },
   {
@@ -683,8 +604,9 @@
    "url": "https://www.stocktitan.net/news/GPUS/hyperscale-data-s-alliance-cloud-services-announces-existing-4enf3yhy80cw.html",
    "paywalled": false,
    "summary": "An existing Alliance Cloud Services customer completed its first NVIDIA B300 installation at Hyperscale Data’s Michigan site alongside its H200 servers.",
-   "importance": 6.3,
+   "importance": 6.7,
    "outlets": [
+    "BigGo Finance",
     "JournalArta",
     "marketscreener.com",
     "Kalkine Media",
@@ -692,9 +614,69 @@
     "PR Newswire",
     "StockTitan"
    ],
-   "n_outlets": 6,
+   "n_outlets": 7,
    "first_seen": "2026-12-31T11:45:00Z",
-   "last_seen": "2026-12-31T15:27:51Z",
+   "last_seen": "2027-01-01T00:05:00Z",
+   "ai": false
+  },
+  {
+   "id": "2beefb059213",
+   "topic": "nz",
+   "headline": "'One of the worst shifts I've had': ED nurse on New Year's Eve",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2026/12/31/one-of-the-worst-shifts-ive-had-ed-nurse-on-new-years-eve/",
+   "paywalled": false,
+   "summary": "Whangārei emergency nurse Rachel Thorn is urging people to celebrate safely, as ACC figures show New Year brings more injury claims than any other time of year.",
+   "importance": 6.6,
+   "outlets": [
+    "1News",
+    "Stuff",
+    "ODT",
+    "NZ Herald"
+   ],
+   "n_outlets": 4,
+   "first_seen": "2027-01-01T02:19:15Z",
+   "last_seen": "2027-01-01T02:19:15Z",
+   "ai": false
+  },
+  {
+   "id": "0c47f8c18e86",
+   "topic": "nz",
+   "headline": "Firefighters contain Hawke's Bay vegetation fire; SH2 reopens",
+   "outlet": "NZ Herald",
+   "url": "https://www.nzherald.co.nz/nz/lake-tutira-fire-helicopter-set-to-join-crews-near-state-highway-2/S7FTRUR6VJAXDCILPWXBRPNPHM/",
+   "paywalled": false,
+   "summary": "The fire covered about 3ha of grass and young trees but has been contained.",
+   "importance": 6.6,
+   "outlets": [
+    "NZ Herald",
+    "Stuff",
+    "1News"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2027-01-01T01:59:14Z",
+   "last_seen": "2027-01-01T01:59:14Z",
+   "ai": false
+  },
+  {
+   "id": "7f69aaf89d4b",
+   "topic": "tech",
+   "headline": "HBO Max, Paramount+ subscribers can now access select shows from both streamers",
+   "outlet": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/31/hbo-max-paramount-subscribers-can-now-access-select-shows-from-both-streamers/",
+   "paywalled": false,
+   "summary": "HBO Max and Paramount+ will eventually merge, and as a first step, select shows from each streaming service are now available across both.",
+   "importance": 6.5,
+   "outlets": [
+    "9to5Mac",
+    "Deadline",
+    "TheDesk.net",
+    "KarloBag.eu",
+    "Stuff"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-31T18:42:00Z",
+   "last_seen": "2026-12-31T18:42:00Z",
    "ai": false
   },
   {
@@ -704,8 +686,8 @@
    "outlet": "Reuters",
    "url": "https://www.reuters.com/legal/transactional/goodman-digital-realty-venture-disappointed-by-nextdc-response-board-asset-2026-12-30/",
    "paywalled": false,
-   "summary": "Also reported as “NEXTDC rejects Goodman and Digital Realty’s plan to combine data center assets” (ts2.tech) and “NEXTDC rejects Goodman–Digital Realty plan: want control? Make everyone an offer” (Digg).",
-   "importance": 6.2,
+   "summary": "Also reported as “NEXTDC Drops 1% in Morning ASX Trade After Board Rejects Rival Goodman and Digital Realty Proposal” (International Business Times Australia) and “NextDC Rejects Goodman-Digital Realty Proposal, Demands Premium for Control” (Mingtiandi).",
+   "importance": 6.1,
    "outlets": [
     "Reuters",
     "ts2.tech",
@@ -723,6 +705,27 @@
    "n_outlets": 19,
    "first_seen": "2026-12-28T21:37:45Z",
    "last_seen": "2026-12-30T17:48:07Z",
+   "ai": false
+  },
+  {
+   "id": "9bd50da6655b",
+   "topic": "film",
+   "headline": "Box Office: 'Doomsday' Leads Near Record Christmas Weekend",
+   "outlet": "Deadline",
+   "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
+   "paywalled": false,
+   "summary": "Christmas weekend 2026 is a near record for all films after 2015 with $273M led by 'Avengers: Doomsday' $118M, and 'Jumanji: Open World' which posted record $26M Christmas Day opening.",
+   "importance": 6.0,
+   "outlets": [
+    "Variety",
+    "Rotten Tomatoes",
+    "Boxoffice Pro",
+    "Bloomberg.com",
+    "Deadline"
+   ],
+   "n_outlets": 5,
+   "first_seen": "2026-12-27T16:15:00Z",
+   "last_seen": "2026-12-28T07:37:00Z",
    "ai": false
   },
   {
@@ -747,48 +750,6 @@
    "ai": false
   },
   {
-   "id": "22b197d75813",
-   "topic": "film",
-   "headline": "'Possible Love' wins best int'l film at Capri festival",
-   "outlet": "The Korea Times",
-   "url": "https://www.koreatimes.co.kr/entertainment/films/20261229/possible-love-wins-best-intl-film-at-capri-festival",
-   "paywalled": false,
-   "summary": "The Korean film \"Possible Love\" has won the Best International Film Award at the 31st Capri, Hollywood International Film Festival on Monday (Itali...",
-   "importance": 5.8,
-   "outlets": [
-    "Korea JoongAng Daily",
-    "Yonhap News Agency",
-    "헤럴드경제",
-    "The Korea Daily",
-    "The Korea Times"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-28T23:40:00Z",
-   "last_seen": "2026-12-31T01:18:02Z",
-   "ai": false
-  },
-  {
-   "id": "4cea05d25d53",
-   "topic": "golf",
-   "headline": "Bryson DeChambeau pulls bankruptcy claim, released from LIV Golf",
-   "outlet": "NewsBreak: Local News & Alerts",
-   "url": "https://www.newsbreak.com/field-level-media-353847889/5097610015131-reports-bryson-dechambeau-other-players-forgoing-liv-golf-claims",
-   "paywalled": false,
-   "summary": "Bryson DeChambeau officially withdrew his claim of $14.95 million against LIV Golf as part of a settlement agreement. According to court documents obtained",
-   "importance": 5.7,
-   "outlets": [
-    "Jefferson City News Tribune",
-    "The Lufkin Daily News",
-    "The Daily News",
-    "The Daily News | Texas' Oldest Newspaper",
-    "NewsBreak: Local News & Alerts"
-   ],
-   "n_outlets": 5,
-   "first_seen": "2026-12-29T19:44:25Z",
-   "last_seen": "2026-12-30T06:29:02Z",
-   "ai": false
-  },
-  {
    "id": "9ddde0318aa4",
    "topic": "datacentres",
    "headline": "Hyperscale Data, Inc. (GPUS) Receives $80M–$100M Financing Indications",
@@ -807,26 +768,6 @@
    "n_outlets": 5,
    "first_seen": "2026-12-30T11:30:00Z",
    "last_seen": "2026-12-30T11:35:10Z",
-   "ai": false
-  },
-  {
-   "id": "7fcaa7de15cd",
-   "topic": "arsenal",
-   "headline": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
-   "outlet": "The Guardian",
-   "url": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
-   "paywalled": false,
-   "summary": "The manager said after Arsenal made it nine consecutive games without a clean sheet: ‘We didn’t defend well enough and they scored a goal’",
-   "importance": 5.6,
-   "outlets": [
-    "Sky Sports",
-    "ESPN",
-    "The Guardian",
-    "NBC Sports"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-12-27T22:03:33Z",
-   "last_seen": "2026-12-29T10:43:41Z",
    "ai": false
   },
   {
@@ -851,13 +792,33 @@
    "ai": false
   },
   {
+   "id": "7fcaa7de15cd",
+   "topic": "arsenal",
+   "headline": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+   "paywalled": false,
+   "summary": "The manager said after Arsenal made it nine consecutive games without a clean sheet: ‘We didn’t defend well enough and they scored a goal’",
+   "importance": 5.5,
+   "outlets": [
+    "Sky Sports",
+    "ESPN",
+    "The Guardian",
+    "NBC Sports"
+   ],
+   "n_outlets": 4,
+   "first_seen": "2026-12-27T22:03:33Z",
+   "last_seen": "2026-12-29T10:43:41Z",
+   "ai": false
+  },
+  {
    "id": "c666eaa384ab",
    "topic": "clippers",
    "headline": "Maxey erupts for 39 points as the 76ers edge the scrappy Clippers 119-117",
    "outlet": "ESPN",
    "url": "https://www.espn.com/nba/story/_/id/50897907",
    "paywalled": false,
-   "summary": "— Tyrese Maxey scored a season-high 39 points, hitting a season-best seven 3-pointers, and the Philadelphia 76ers without LeBron James beat the short-handed yet scrappy Los Angeles Clippers 119-117 on Sunday night.",
+   "summary": "Also reported as “NBA highlights: 76ers 119, Clippers 117” (NBC Los Angeles) and “TST Images: 76ers defeat Clippers, 119-117, at Intuit Dome” (The Sporting Tribune).",
    "importance": 5.5,
    "outlets": [
     "NBC Los Angeles",
@@ -868,26 +829,6 @@
    "n_outlets": 4,
    "first_seen": "2026-12-28T04:35:00Z",
    "last_seen": "2026-12-28T08:26:36Z",
-   "ai": false
-  },
-  {
-   "id": "e6cc4b2ee9f0",
-   "topic": "blackcaps",
-   "headline": "Nothing to see here: Kiwis brush off suspect on-field act",
-   "outlet": "Herald Sun",
-   "url": "https://www.heraldsun.com.au/sport/cricket/black-caps-brush-off-innuendo-sparked-by-viral-clip/news-story/d62134601d606b8a91c499ebcac10a16",
-   "paywalled": false,
-   "summary": "",
-   "importance": 5.5,
-   "outlets": [
-    "Herald Sun",
-    "Adelaide Now",
-    "The Daily Telegraph",
-    "The Australian"
-   ],
-   "n_outlets": 4,
-   "first_seen": "2026-12-30T23:07:02Z",
-   "last_seen": "2026-12-31T18:52:08Z",
    "ai": false
   },
   {
@@ -906,7 +847,27 @@
    ],
    "n_outlets": 3,
    "first_seen": "2026-12-30T16:00:37Z",
-   "last_seen": "2026-12-31T20:28:56Z",
+   "last_seen": "2027-01-01T02:08:39Z",
+   "ai": false
+  },
+  {
+   "id": "e6cc4b2ee9f0",
+   "topic": "blackcaps",
+   "headline": "Nothing to see here: Kiwis brush off suspect on-field act",
+   "outlet": "Herald Sun",
+   "url": "https://www.heraldsun.com.au/sport/cricket/black-caps-brush-off-innuendo-sparked-by-viral-clip/news-story/d62134601d606b8a91c499ebcac10a16",
+   "paywalled": false,
+   "summary": "",
+   "importance": 5.4,
+   "outlets": [
+    "Herald Sun",
+    "Adelaide Now",
+    "The Courier Mail",
+    "The Australian"
+   ],
+   "n_outlets": 4,
+   "first_seen": "2026-12-30T23:07:02Z",
+   "last_seen": "2026-12-31T18:52:08Z",
    "ai": false
   },
   {
@@ -919,13 +880,32 @@
    "summary": "Max Dowman has committed his long-term future to Arsenal by signing his first professional contract with the club",
    "importance": 5.3,
    "outlets": [
-    "Arsenal.com",
     "London Evening Standard",
+    "Arsenal.com",
     "The Sun"
    ],
    "n_outlets": 3,
    "first_seen": "2026-12-29T13:01:34Z",
-   "last_seen": "2026-12-31T12:15:00Z",
+   "last_seen": "2026-12-31T13:02:32Z",
+   "ai": false
+  },
+  {
+   "id": "e382b05aac69",
+   "topic": "clippers",
+   "headline": "Donovan Mitchell goes off for 42 points vs. Clippers",
+   "outlet": "NBA.com",
+   "url": "https://www.nba.com/watch/video/donovan-mitchell-goes-off-for-42-points-vs-clippers?plsrc=nba&game-highlights=0022600479",
+   "paywalled": false,
+   "summary": "Donovan Mitchell goes off for 42 points vs. Clippers",
+   "importance": 5.3,
+   "outlets": [
+    "NBA.com",
+    "The Journal Gazette",
+    "Yahoo Sports"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-12-31T22:23:57Z",
+   "last_seen": "2026-12-31T23:30:21Z",
    "ai": false
   },
   {
@@ -948,22 +928,43 @@
    "ai": false
   },
   {
-   "id": "42930b97c766",
-   "topic": "nba",
-   "headline": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
-   "outlet": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027",
+   "id": "22b197d75813",
+   "topic": "film",
+   "headline": "'Possible Love' wins best int'l film at Capri festival",
+   "outlet": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/entertainment/films/20261229/possible-love-wins-best-intl-film-at-capri-festival",
    "paywalled": false,
-   "summary": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
+   "summary": "The Korean film \"Possible Love\" has won the Best International Film Award at the 31st Capri, Hollywood International Film Festival on Monday (Itali...",
+   "importance": 5.3,
+   "outlets": [
+    "Korea JoongAng Daily",
+    "Yonhap News Agency",
+    "The Korea Daily",
+    "The Korea Times"
+   ],
+   "n_outlets": 4,
+   "first_seen": "2026-12-28T23:40:00Z",
+   "last_seen": "2026-12-31T01:18:02Z",
+   "ai": false
+  },
+  {
+   "id": "4cea05d25d53",
+   "topic": "golf",
+   "headline": "Bryson DeChambeau pulls bankruptcy claim, released from LIV Golf",
+   "outlet": "The Lufkin Daily News",
+   "url": "https://lufkindailynews.com/news_reuters/sports/bryson-dechambeau-pulls-bankruptcy-claim-released-from-liv-golf/article_d0d9ace7-4e82-5a99-9425-acc0983c506b.html",
+   "paywalled": false,
+   "summary": "By Field Level Media Dec 29 (Field Level Media) - Bryson DeChambeau officially withdrew his claim of $14.95 million against LIV Golf as part of a settlement agreement.",
    "importance": 5.2,
    "outlets": [
-    "theScore",
-    "ESPN",
-    "NBC Sports"
+    "Jefferson City News Tribune",
+    "The Lufkin Daily News",
+    "The Daily News",
+    "The Daily News | Texas' Oldest Newspaper"
    ],
-   "n_outlets": 3,
-   "first_seen": "2026-12-28T12:51:58Z",
-   "last_seen": "2026-12-30T19:26:32Z",
+   "n_outlets": 4,
+   "first_seen": "2026-12-29T23:59:21Z",
+   "last_seen": "2026-12-30T06:29:02Z",
    "ai": false
   },
   {
@@ -986,28 +987,9 @@
    "ai": false
   },
   {
-   "id": "bf5aa03cafca",
-   "topic": "golf",
-   "headline": "Bryson DeChambeau reaches bankruptcy settlement with LIV Golf",
-   "outlet": "ESPN",
-   "url": "https://www.espn.com/golf/story/_/id/50910924/bryson-dechambeau-reaches-bankruptcy-settlement-liv-golf",
-   "paywalled": false,
-   "summary": "Bryson DeChambeau reached a settlement to subordinate his bankruptcy claim against LIV Golf and is \"discharged from any and all service\" to the defunct league.",
-   "importance": 5.0,
-   "outlets": [
-    "RG.org",
-    "KMJ Now",
-    "ESPN"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-12-29T17:28:00Z",
-   "last_seen": "2026-12-29T20:00:17Z",
-   "ai": false
-  },
-  {
-   "id": "0a2d7ccf6987",
+   "id": "7a2b874ae37c",
    "topic": "all-blacks",
-   "headline": "‘Congratulations team’: All Black star announces engagement",
+   "headline": "‘Congratulations team’: All Blacks star Damian McKenzie announces engagement",
    "outlet": "Stuff",
    "url": "https://www.stuff.co.nz/sport/361075347/congratulations-team-all-black-star-announces-engagement",
    "paywalled": false,
@@ -1040,44 +1022,6 @@
    "n_outlets": 3,
    "first_seen": "2026-12-28T05:54:25Z",
    "last_seen": "2026-12-28T10:12:00Z",
-   "ai": false
-  },
-  {
-   "id": "23ca5ff5f5b7",
-   "topic": "arsenal",
-   "headline": "Arsenal: Mikel Arteta reacts to Myles Lewis-Skelly chant and confirms transfer stance",
-   "outlet": "AOL.co.uk",
-   "url": "https://www.aol.co.uk/articles/arsenal-mikel-arteta-reacts-myles-224549000.html",
-   "paywalled": false,
-   "summary": "Mikel Arteta insisted Myles Lewis-Skelly is a “player that I love”, as he dismissed speculation over the midfielder’s future at Arsenal . Lewis-Skelly was left out of the squad for Arsenal’s win over Fulham on Wednesday night , the third match in a row that he has not even made the bench for. The Gunners’ strength in depth and an injury list that has now cleared means that first-team players have to be left out of…",
-   "importance": 4.9,
-   "outlets": [
-    "London Evening Standard",
-    "Daily Cannon",
-    "AOL.co.uk"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-12-30T22:45:49Z",
-   "last_seen": "2026-12-31T19:17:31Z",
-   "ai": false
-  },
-  {
-   "id": "8730cc88ae84",
-   "topic": "broncos",
-   "headline": "Broncos clinch third straight playoff berth thanks to Patriots' loss to Jets",
-   "outlet": "NFL.com",
-   "url": "https://www.nfl.com/news/broncos-clinch-playoff-berth",
-   "paywalled": false,
-   "summary": "The Denver Broncos earned their third straight postseason appearance thanks to Patriots' loss to the Jets.",
-   "importance": 4.9,
-   "outlets": [
-    "CBS News",
-    "NFL.com",
-    "Predominantly Orange"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-12-27T13:00:01Z",
-   "last_seen": "2026-12-27T23:15:00Z",
    "ai": false
   },
   {
@@ -1119,44 +1063,6 @@
    "ai": false
   },
   {
-   "id": "9bd50da6655b",
-   "topic": "film",
-   "headline": "Box Office: 'Doomsday' Leads Near Record Christmas Weekend",
-   "outlet": "Deadline",
-   "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
-   "paywalled": false,
-   "summary": "Christmas weekend 2026 is a near record for all films after 2015 with $273M led by 'Avengers: Doomsday' $118M, and 'Jumanji: Open World' which posted record $26M Christmas Day opening.",
-   "importance": 4.9,
-   "outlets": [
-    "Variety",
-    "Rotten Tomatoes",
-    "Deadline"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-12-27T16:15:00Z",
-   "last_seen": "2026-12-28T07:37:00Z",
-   "ai": false
-  },
-  {
-   "id": "f3522219833a",
-   "topic": "film",
-   "headline": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
-   "outlet": "ABC News",
-   "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
-   "paywalled": false,
-   "summary": "Clint Eastwood has died at 96, ABC News confirmed.",
-   "importance": 4.9,
-   "outlets": [
-    "AFP.com",
-    "ABC News",
-    "ABC News - Breaking News, Latest News and Videos"
-   ],
-   "n_outlets": 3,
-   "first_seen": "2026-12-30T19:25:42Z",
-   "last_seen": "2026-12-31T18:41:55Z",
-   "ai": false
-  },
-  {
    "id": "86b5adfc13df",
    "topic": "arsenal",
    "headline": "Arsenal 'extra men' saga is about to get more complex after Bukayo Saka injury update",
@@ -1172,26 +1078,64 @@
    ],
    "n_outlets": 3,
    "first_seen": "2026-12-29T15:43:19Z",
-   "last_seen": "2026-12-31T12:42:33Z",
+   "last_seen": "2026-12-31T12:41:39Z",
    "ai": false
   },
   {
-   "id": "add5127d222c",
-   "topic": "fertility",
-   "headline": "​Nine FIRs Registered in Telangana Over Alleged Illegal Egg Donation Racket",
-   "outlet": "The 420.in",
-   "url": "https://the420.in/nine-firs-registered-in-telangana-over-alleged-illegal-egg-donation-racket/",
+   "id": "68a975a3bfa8",
+   "topic": "film",
+   "headline": "The Year in Entertainment 2026: Top movies at the domestic box office",
+   "outlet": "Rural Radio Network",
+   "url": "https://ruralradio.com/kneb-tv/abc_news/the-year-in-entertainment-2026-top-movies-at-the-domestic-box-office-abcidc9026485/",
    "paywalled": false,
-   "summary": "Also reported as “Telangana IVF scam: Were Dalit, Adivasi women exploited for egg donation?” (The Federal) and “Explained: The Telangana egg donation racket” (The New Indian Express).",
+   "summary": "Also reported as “Highest-Grossing Movies Of 2026: Spider-Man Leads Box Office Top Five” (Yahoo) and “Highest-Grossing Movies Of 2026: Spider-Man Leads Box Office Top Five” (Forbes).",
    "importance": 4.8,
    "outlets": [
-    "The New Indian Express",
-    "The Federal",
-    "The 420.in"
+    "Forbes",
+    "Yahoo",
+    "Rural Radio Network"
    ],
    "n_outlets": 3,
-   "first_seen": "2026-12-28T19:19:57Z",
-   "last_seen": "2026-12-31T06:43:03Z",
+   "first_seen": "2026-12-29T08:00:00Z",
+   "last_seen": "2026-12-31T23:59:56Z",
+   "ai": false
+  },
+  {
+   "id": "f3522219833a",
+   "topic": "film",
+   "headline": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
+   "paywalled": false,
+   "summary": "Clint Eastwood has died at 96, ABC News confirmed.",
+   "importance": 4.8,
+   "outlets": [
+    "AFP.com",
+    "ABC News",
+    "ABC News - Breaking News, Latest News and Videos"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-12-31T00:47:34Z",
+   "last_seen": "2026-12-31T18:41:55Z",
+   "ai": false
+  },
+  {
+   "id": "80b5ca95d35a",
+   "topic": "film",
+   "headline": "The 4th Annual New York City International Fashion Film Festival",
+   "outlet": "Social Life Magazine",
+   "url": "https://sociallifemagazine.com/events/nycifff/",
+   "paywalled": false,
+   "summary": "The 4th Annual New York City International Fashion Film Festival | Social Life Magazine",
+   "importance": 4.8,
+   "outlets": [
+    "Freeport Journal-Standard",
+    "Oshkosh Northwestern",
+    "Social Life Magazine"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-12-30T03:14:58Z",
+   "last_seen": "2026-12-31T12:48:02Z",
    "ai": false
   },
   {
@@ -1214,6 +1158,104 @@
    "ai": false
   },
   {
+   "id": "931b3062967a",
+   "topic": "blackcaps",
+   "headline": "‘It does look a bit suspicious’: Black Caps respond to viral MCG clip",
+   "outlet": "SMH.com.au",
+   "url": "https://www.smh.com.au/sport/cricket/there-was-no-exchange-black-caps-respond-to-viral-mcg-clip-20261231-p61pht.html",
+   "paywalled": false,
+   "summary": "New Zealand Cricket has moved to quell social media speculation surrounding an interaction between Devon Conway and Nathan Smith in Melbourne.",
+   "importance": 4.7,
+   "outlets": [
+    "SMH.com.au",
+    "Brisbane Times",
+    "The Age"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-12-31T01:50:42Z",
+   "last_seen": "2026-12-31T01:50:42Z",
+   "ai": false
+  },
+  {
+   "id": "add5127d222c",
+   "topic": "fertility",
+   "headline": "​Nine FIRs Registered in Telangana Over Alleged Illegal Egg Donation Racket",
+   "outlet": "The 420.in",
+   "url": "https://the420.in/nine-firs-registered-in-telangana-over-alleged-illegal-egg-donation-racket/",
+   "paywalled": false,
+   "summary": "Police in Telangana have expanded their investigation into an alleged illegal human oocyte collection and egg donation racket, with nine criminal cases",
+   "importance": 4.7,
+   "outlets": [
+    "The New Indian Express",
+    "The Federal",
+    "The 420.in"
+   ],
+   "n_outlets": 3,
+   "first_seen": "2026-12-28T19:19:57Z",
+   "last_seen": "2026-12-31T06:43:03Z",
+   "ai": false
+  },
+  {
+   "id": "f61c1886d5e2",
+   "topic": "warriors",
+   "headline": "New Zealand Warriors v Penrith Panthers Match Round 2 - NRL Score Centre - Live NRL Scores",
+   "outlet": "ABC News (AU)",
+   "url": "https://www.abc.net.au/news/sport/score-centre/nrl/2027-03-14/warriors-panthers/231203377",
+   "paywalled": false,
+   "summary": "NRL Score Centre - Live NRL Scores 2027 live scores, including summary, statistics and ladder. Find the latest stats, tries, conversions and penalties for New Zealand Warriors v Penrith Panthers, Round 2 with the ABC NRL Score Centre - Live NRL Scores.",
+   "importance": 4.5,
+   "outlets": [
+    "ABC News (AU)",
+    "ABC News & Headlines – Australian Broadcasting Corporation"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2027-01-01T00:54:53Z",
+   "last_seen": "2027-01-01T00:54:53Z",
+   "ai": false
+  },
+  {
+   "id": "d00972ddc247",
+   "topic": "datacentres",
+   "headline": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+   "outlet": "Data Center Dynamics",
+   "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+   "paywalled": false,
+   "summary": "Requires $8bn in additional capital spending",
+   "importance": 4.5,
+   "outlets": [
+    "Construction Review",
+    "The Business Journals",
+    "Data Center Dynamics",
+    "Bloomberg.com",
+    "GuruFocus",
+    "Crypto Briefing",
+    "kalkine.com",
+    "Kalkine Media"
+   ],
+   "n_outlets": 8,
+   "first_seen": "2026-12-31T11:06:11Z",
+   "last_seen": "2026-12-31T20:53:07Z",
+   "ai": false
+  },
+  {
+   "id": "596ca6053e4f",
+   "topic": "film",
+   "headline": "Top 10 Genre Films Of 2026",
+   "outlet": "Deadline",
+   "url": "https://deadline.com/lists/top-10-genre-films-2026/",
+   "paywalled": false,
+   "summary": "Deadline's Glenn Garner urges not overlook some of the bold genre titles when compiling year-end lists of the best movies of 2026.",
+   "importance": 4.5,
+   "outlets": [
+    "We Live Entertainment",
+    "Deadline"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-12-31T18:15:00Z",
+   "last_seen": "2027-01-01T00:52:57Z",
+   "ai": false
+  },
+  {
    "id": "604f87db4457",
    "topic": "arsenal",
    "headline": "Arsenal: Gunners fans sing Myles Lewis-Skelly's name as England international left out of the Arsenal squad for a third straight game",
@@ -1221,7 +1263,7 @@
    "url": "https://www.skysports.com/football/video/13628855/arsenal-gunners-fans-sing-myles-lewis-skellys-name-as-england-international-left-out-of-the-arsenal-squad-for-a-third-straight-game",
    "paywalled": false,
    "summary": "Arsenal fans sing Myles Lewis-Skellys name after Mikel Arteta left during thier Premier League clash with Fulham, as the England international was left out of the matchday squad for a third consecutive game.",
-   "importance": 4.5,
+   "importance": 4.4,
    "outlets": [
     "Sky Sports",
     "The Sun"
@@ -1239,7 +1281,7 @@
    "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
    "paywalled": false,
    "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go",
-   "importance": 4.5,
+   "importance": 4.4,
    "outlets": [
     "Arsenal.com",
     "The Guardian"
@@ -1247,30 +1289,6 @@
    "n_outlets": 2,
    "first_seen": "2026-12-31T07:00:46Z",
    "last_seen": "2026-12-31T16:28:57Z",
-   "ai": false
-  },
-  {
-   "id": "d00972ddc247",
-   "topic": "datacentres",
-   "headline": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
-   "outlet": "Data Center Dynamics",
-   "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
-   "paywalled": false,
-   "summary": "Requires $8bn in additional capital spending",
-   "importance": 4.5,
-   "outlets": [
-    "Construction Review",
-    "The Business Journals",
-    "Data Center Dynamics",
-    "Bloomberg",
-    "GuruFocus",
-    "Crypto Briefing",
-    "kalkine.com",
-    "Kalkine Media"
-   ],
-   "n_outlets": 8,
-   "first_seen": "2026-12-31T11:06:11Z",
-   "last_seen": "2026-12-31T20:53:07Z",
    "ai": false
   },
   {
@@ -1292,39 +1310,21 @@
    "ai": false
   },
   {
-   "id": "35b89cbfe279",
-   "topic": "blackcaps",
-   "headline": "Rain forces draw in Black Caps' Boxing Day Test against Australia",
-   "outlet": "RNZ",
-   "url": "https://www.rnz.co.nz/news/sport/3383306/rain-forces-draw-in-black-caps-boxing-day-test-against-australia",
+   "id": "864e82180a82",
+   "topic": "arsenal",
+   "headline": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
    "paywalled": false,
-   "summary": "Australia and New Zealand set up a grandstand finish on day five of the third Test, but late rain at the Melbourne Cricket Ground thwarted both teams' push for victory, leaving the match drawn and the series to be decided in Sydney.",
+   "summary": "Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission",
    "importance": 4.4,
    "outlets": [
-    "懂球帝",
-    "RNZ"
+    "Sky Sports",
+    "The Guardian"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-12-30T06:19:26Z",
-   "last_seen": "2026-12-31T03:33:00Z",
-   "ai": false
-  },
-  {
-   "id": "e5508a611600",
-   "topic": "blackcaps",
-   "headline": "Injured Aussie pair 'touch and go' to face Black Caps in series finale",
-   "outlet": "ABC News (AU)",
-   "url": "https://www.abc.net.au/news/2026-12-31/australia-new-zealand-black-caps-scg-test-starc-renshaw/107547478",
-   "paywalled": false,
-   "summary": "Australia may make two changes for the fourth and final Test against New Zealand, with Mitchell Starc and Matt Renshaw needing to prove their fitness if they are to return.",
-   "importance": 4.4,
-   "outlets": [
-    "ABC News (AU)",
-    "ABC News & Headlines – Australian Broadcasting Corporation"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-12-31T02:20:23Z",
-   "last_seen": "2026-12-31T02:20:23Z",
+   "first_seen": "2026-12-29T14:00:00Z",
+   "last_seen": "2026-12-31T12:57:24Z",
    "ai": false
   },
   {
@@ -1343,6 +1343,42 @@
    "n_outlets": 2,
    "first_seen": "2026-12-30T06:49:07Z",
    "last_seen": "2026-12-30T16:43:25Z",
+   "ai": false
+  },
+  {
+   "id": "35b89cbfe279",
+   "topic": "blackcaps",
+   "headline": "Rain forces draw in Black Caps' Boxing Day Test against Australia",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/sport/3383306/rain-forces-draw-in-black-caps-boxing-day-test-against-australia",
+   "paywalled": false,
+   "summary": "Australia and New Zealand set up a grandstand finish on day five of the third Test, but late rain at the Melbourne Cricket Ground thwarted both teams' push for victory, leaving the match drawn and the series to be decided in Sydney.",
+   "importance": 4.3,
+   "outlets": [
+    "懂球帝",
+    "RNZ"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-12-30T06:19:26Z",
+   "last_seen": "2026-12-31T03:33:00Z",
+   "ai": false
+  },
+  {
+   "id": "e5508a611600",
+   "topic": "blackcaps",
+   "headline": "Injured Aussie pair 'touch and go' to face Black Caps in series finale",
+   "outlet": "ABC News (AU)",
+   "url": "https://www.abc.net.au/news/2026-12-31/australia-new-zealand-black-caps-scg-test-starc-renshaw/107547478",
+   "paywalled": false,
+   "summary": "Australia may make two changes for the fourth and final Test against New Zealand, with Mitchell Starc and Matt Renshaw needing to prove their fitness if they are to return.",
+   "importance": 4.3,
+   "outlets": [
+    "ABC News (AU)",
+    "ABC News & Headlines – Australian Broadcasting Corporation"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-12-31T02:20:23Z",
+   "last_seen": "2026-12-31T02:20:23Z",
    "ai": false
   },
   {
@@ -1382,6 +1418,24 @@
    "ai": false
   },
   {
+   "id": "b097585f0780",
+   "topic": "film",
+   "headline": "Box Office: 'Doomsday' Crossing $1.6B+ WW U.S.; 'Dune 3' Hits $400M+",
+   "outlet": "Deadline",
+   "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-global-milestone-1237260145/",
+   "paywalled": false,
+   "summary": "'Avengers; Doomsday' is the third highest grossing movie in 2026 with $1.6B+ while 'Dune 3' has crossed $400M WW",
+   "importance": 4.3,
+   "outlets": [
+    "Facebook",
+    "Deadline"
+   ],
+   "n_outlets": 2,
+   "first_seen": "2026-12-30T17:17:00Z",
+   "last_seen": "2026-12-30T21:00:20Z",
+   "ai": false
+  },
+  {
    "id": "ae61d0498fd7",
    "topic": "film",
    "headline": "Goteborg unveils lineup for inaugural International Documentary Competition",
@@ -1400,13 +1454,13 @@
    "ai": false
   },
   {
-   "id": "046d34293022",
+   "id": "ca66371f98f3",
    "topic": "clippers",
-   "headline": "GAME RECAP: Clippers 118, Pacers 120",
+   "headline": "LA Clippers vs Indiana Pacers Dec 29, 2026 Game Details",
    "outlet": "NBA.com",
-   "url": "https://www.nba.com/clippers/videos/game-recap-clippers-118-pacers-120",
+   "url": "https://www.nba.com/pacers/game/0022600464/box-score",
    "paywalled": false,
-   "summary": "December 29, 2026 - Keaton Wagler and Baba Miller continue to showcase their growth for the LA Clippers, combining for 40 points against the Indiana Pacers a...",
+   "summary": "LA Clippers vs Indiana Pacers game details for Dec 29, 2026, including tickets, event info, live scores, stats, highlights and recap.",
    "importance": 4.2,
    "outlets": [
     "NBA.com",
@@ -1424,7 +1478,7 @@
    "outlet": "ESPN",
    "url": "https://www.espn.com/nba/story/_/id/50915951",
    "paywalled": false,
-   "summary": "— Kelly Oubre Jr. hit the winning 3-point shot as the Indiana Pacers used a 40-point fourth quarter to erase a 23-point deficit and beat the Los Angeles Clippers 120-118 on Tuesday night.",
+   "summary": "",
    "importance": 4.2,
    "outlets": [
     "Bozeman Daily Chronicle",
@@ -1436,39 +1490,21 @@
    "ai": false
   },
   {
-   "id": "5963142118e2",
-   "topic": "blackcaps",
-   "headline": "Boxing Day test: Black Caps made to wait for chance at series victory as Australia dig in",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/boxing-day-test-live-updates-black-caps-v-australia-third-test-day-four-from-melbourne/XYK3M6JHDJAPRNU5NDCKR6ACRM/",
+   "id": "8730cc88ae84",
+   "topic": "broncos",
+   "headline": "Broncos clinch third straight playoff berth thanks to Patriots' loss to Jets",
+   "outlet": "NFL.com",
+   "url": "https://www.nfl.com/news/broncos-clinch-playoff-berth",
    "paywalled": false,
-   "summary": "The hosts have pushed any hopes of a New Zealand win into a final day in Melbourne.",
-   "importance": 4.2,
-   "outlets": [
-    "NZ Sports Wire",
-    "NZ Herald"
-   ],
-   "n_outlets": 2,
-   "first_seen": "2026-12-29T03:10:34Z",
-   "last_seen": "2026-12-30T07:10:13Z",
-   "ai": false
-  },
-  {
-   "id": "6b6fa5b0a377",
-   "topic": "warriors",
-   "headline": "Ranked: The top 10 tries from Warriors 2026 NRL season",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/sport/rugby-league/warriors/warriors-ranking-their-top-10-tries-from-2026-nrl-season/5JBWWV6PTBA5BGE3EXZXDAWGYA/",
-   "paywalled": false,
-   "summary": "The Warriors scored 130 tries in their 26 games this season.",
+   "summary": "The Denver Broncos earned their third straight postseason appearance thanks to Patriots' loss to the Jets.",
    "importance": 4.0,
    "outlets": [
-    "JournalArta",
-    "NZ Herald"
+    "CBS News",
+    "NFL.com"
    ],
    "n_outlets": 2,
-   "first_seen": "2026-12-28T00:45:57Z",
-   "last_seen": "2026-12-28T19:09:00Z",
+   "first_seen": "2026-12-27T20:57:31Z",
+   "last_seen": "2026-12-27T23:15:00Z",
    "ai": false
   },
   {
@@ -1481,12 +1517,12 @@
    "summary": "The official inactives for Packers-Bears, Bills-Broncos and Rams-Seahawks on Christmas Day.",
    "importance": 4.0,
    "outlets": [
-    "Mile High Report",
+    "Buffalo Bills",
     "NFL.com"
    ],
    "n_outlets": 2,
    "first_seen": "2026-12-25T16:35:13Z",
-   "last_seen": "2026-12-26T00:49:00Z",
+   "last_seen": "2026-12-25T23:17:44Z",
    "ai": false
   },
   {

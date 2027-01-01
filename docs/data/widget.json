@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-31T21:52:58Z",
+ "generated_at": "2027-01-01T03:16:53Z",
  "items": [
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Homicide probe: Man dies, woman injured in Ōpōtiki",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/nz/opotiki-homicide-investigation-after-man-dies-and-woman-is-injured/TAHUCEQEGJHP7LRUJFMMKA3E7U/",
+   "headline": "'Devastating': Annual road deaths increase for first time since 2022",
+   "outlet": "1News",
+   "url": "https://www.1news.co.nz/2027/01/01/devastating-annual-road-deaths-increase-for-first-time-since-2022/",
    "importance": 7.7
   },
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains",
-   "outlet": "AP News",
-   "url": "https://apnews.com/article/california-storm-blizzard-b3f3794cac154266e826daae489be130",
+   "headline": "Rains hit California as a major atmospheric river storm soaks New Year’s Eve",
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/weather/storms/rains-hit-california-major-atmospheric-river-storm-new-years-rcna617158",
    "importance": 7.7
   },
   {
    "group": "Technology",
    "topic": "Technology & Innovation",
-   "headline": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-   "outlet": "Reuters",
-   "url": "https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/",
-   "importance": 7.7
+   "headline": "Millions of iPhones may be vulnerable to hackers, experts say. Here's how to protect your device.",
+   "outlet": "CBS News",
+   "url": "https://www.cbsnews.com/news/iphone-vulnerable-hackers-update-ios-27/",
+   "importance": 7.1
   },
   {
    "group": "Data Centres",
@@ -31,7 +31,7 @@
    "headline": "Hyperscale Data Customer Adds B300 Servers in Michigan",
    "outlet": "StockTitan",
    "url": "https://www.stocktitan.net/news/GPUS/hyperscale-data-s-alliance-cloud-services-announces-existing-4enf3yhy80cw.html",
-   "importance": 6.3
+   "importance": 6.7
   }
  ]
 }
