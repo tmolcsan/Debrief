@@ -1,28 +1,20 @@
 {
- "generated_at": "2027-01-01T22:17:00Z",
+ "generated_at": "2027-01-02T02:56:15Z",
  "items": [
   {
    "group": "US Politics",
    "topic": "US Politics",
-   "headline": "California Supreme Court denies Newsom commutation request after Steinberg recuses himself",
-   "outlet": "Sacramento Bee",
-   "url": "https://www.sacbee.com/news/politics-government/capitol-alert/article318632175.html",
-   "importance": 8.5
-  },
-  {
-   "group": "Data Centres",
-   "topic": "Data Centres",
-   "headline": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control",
-   "outlet": "Reuters",
-   "url": "https://www.reuters.com/world/asia-pacific/australias-nextdc-rebuffs-goodman-digital-realty-proposal-tells-them-pay-up-2026-12-28/",
-   "importance": 8.5
+   "headline": "California Supreme Court blocks Newsom's death sentence commutations",
+   "outlet": "USA Today",
+   "url": "https://www.usatoday.com/story/news/nation/2026/12/31/california-death-sentence-commutations-gavin-newsom-supreme-court/93270639007/",
+   "importance": 8.2
   },
   {
    "group": "New Zealand",
    "topic": "New Zealand",
-   "headline": "Severe weather and thunderstorms forecast for some holiday hotspots overnight",
-   "outlet": "NZ Herald",
-   "url": "https://www.nzherald.co.nz/nz/weather-auckland-coromandel-bay-of-plenty-under-severe-thunderstorms-watches-overnight/3L4JARDXHRCZDISIKFGYXF32FU/",
+   "headline": "Weather: Holidaymakers brace for worst, with heavy rain, thunderstorms forecast",
+   "outlet": "RNZ",
+   "url": "https://www.rnz.co.nz/news/weather/3402302/weather-holidaymakers-brace-for-worst-with-heavy-rain-thunderstorms-forecast",
    "importance": 7.7
   },
   {
@@ -31,7 +23,23 @@
    "headline": "Google raises Pixel 11 prices by up to $350",
    "outlet": "The Verge",
    "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
-   "importance": 7.7
+   "importance": 7.6
+  },
+  {
+   "group": "Sport",
+   "topic": "LA Clippers",
+   "headline": "Donovan Mitchell goes off for 42 points vs. Clippers",
+   "outlet": "NBA.com",
+   "url": "https://www.nba.com/watch/video/donovan-mitchell-goes-off-for-42-points-vs-clippers",
+   "importance": 6.3
+  },
+  {
+   "group": "Data Centres",
+   "topic": "Data Centres",
+   "headline": "Goodman-Digital Realty venture disappointed as NextDC rejects board, asset deal",
+   "outlet": "Reuters",
+   "url": "https://www.reuters.com/legal/transactional/goodman-digital-realty-venture-disappointed-by-nextdc-response-board-asset-2026-12-30/",
+   "importance": 6.2
   }
  ]
 }
